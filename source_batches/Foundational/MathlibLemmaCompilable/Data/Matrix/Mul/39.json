@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma vecMulVec_diag [Mul \u03b1] (w : m \u2192 \u03b1) (v : m \u2192 \u03b1) :\n    Matrix.diag (Matrix.vecMulVec w v) = fun i => w i * v i := by\n  sorry\n", "prompt": null}

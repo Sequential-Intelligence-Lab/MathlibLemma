@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma IsPowMul.map_pow_two {R : Type*} [Monoid R]\n    {f : R \u2192 \u211d} (hf : IsPowMul f) (a : R) :\n    f (a ^ 2) = f a ^ 2 := by\n  sorry\n", "prompt": null}

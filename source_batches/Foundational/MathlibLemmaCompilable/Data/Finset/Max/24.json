@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_eq_max'_image_id {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty) :\n    s.max' hs = (s.image id).max' (hs.image _) := by\n  sorry\n", "prompt": null}

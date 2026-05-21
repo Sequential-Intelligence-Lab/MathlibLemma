@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma gronwallBound_le_of_nonneg_\u03b4 {\u03b4 K \u03b5 x : \u211d} (h\u03b4 : 0 \u2264 \u03b4) :\n    gronwallBound \u03b4 K \u03b5 x \u2264 gronwallBound (max \u03b4 0) K \u03b5 x := by\n  sorry\n", "prompt": null}

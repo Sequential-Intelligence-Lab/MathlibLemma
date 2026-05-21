@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma EuclideanSpace.norm_eq_zero_iff {\ud835\udd5c : Type*} [RCLike \ud835\udd5c]\n    {n : Type*} [Fintype n] (x : EuclideanSpace \ud835\udd5c n) :\n    \u2016x\u2016 = 0 \u2194 x = 0 := by\n  sorry\n", "prompt": null}

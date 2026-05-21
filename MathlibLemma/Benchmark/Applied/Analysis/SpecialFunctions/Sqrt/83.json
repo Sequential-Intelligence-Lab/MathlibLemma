@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_periodic_comp {f : \u211d \u2192 \u211d} (hf : Function.Periodic f T) :\n    Function.Periodic (fun x => \u221a(f x)) T := by\n  sorry\n", "prompt": null}

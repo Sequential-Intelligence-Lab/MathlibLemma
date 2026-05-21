@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.lt_of_val_lt_val {n : \u2115} {i j : Fin n} (h : i.val < j.val) : i < j := by\n  sorry\n", "prompt": null}

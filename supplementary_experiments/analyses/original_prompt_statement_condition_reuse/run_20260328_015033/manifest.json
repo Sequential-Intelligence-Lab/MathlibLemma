@@ -1,0 +1,14 @@
+{
+  "compilable_dir": "mathlib4-lemma/Batch1/MathlibLemmaCompilable",
+  "proved_dir": "mathlib4-lemma/Batch1/MathlibLemmaProvedGPT",
+  "seeds": [
+    0,
+    1
+  ],
+  "sample_size": 30,
+  "max_trials": 3,
+  "timeout": 60,
+  "mode": "original_prompt",
+  "run_root": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033",
+  "note": "No overwrite: each run uses a timestamped output folder."
+}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.image_algEquiv_eq\n    {R A B : Type*} [CommSemiring R] [Ring A] [Ring B]\n    [Algebra R A] [Algebra R B]\n    (e : A \u2243\u2090[R] B) (a : A) :\n    spectrum R (e a) = spectrum R a := by\n  sorry\n", "prompt": null}

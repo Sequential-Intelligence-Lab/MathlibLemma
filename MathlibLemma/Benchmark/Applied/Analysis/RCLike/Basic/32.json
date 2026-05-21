@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.normSq_mul' (K : Type*) [RCLike K] (z w : K) :\n    RCLike.normSq (z * w) = RCLike.normSq z * RCLike.normSq w := by\n  sorry\n", "prompt": null}

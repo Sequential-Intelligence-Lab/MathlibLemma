@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.pred_mono {n : \u2115} {i j : Fin (n + 1)} (hi : i \u2260 0) (hj : j \u2260 0) (hij : i \u2264 j) :\n    i.pred hi \u2264 j.pred hj := by\n  sorry\n", "prompt": null}

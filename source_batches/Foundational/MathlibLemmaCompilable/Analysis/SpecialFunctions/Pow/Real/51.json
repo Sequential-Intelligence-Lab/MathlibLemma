@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.one_le_rpow_iff_of_between (x : \u211d) (hx0 : 0 < x) (hx1 : x < 1) :\n    1 \u2264 x ^ y \u2194 y \u2264 0 := by\n  sorry\n", "prompt": null}

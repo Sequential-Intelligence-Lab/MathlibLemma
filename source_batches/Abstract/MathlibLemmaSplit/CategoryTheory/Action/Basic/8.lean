@@ -1,0 +1,6 @@
+import Mathlib
+
+lemma Action.ρ_map_pow {V : Type*} [Category V]
+    {G : Type*} [Monoid G] (A : Action V G) (g : G) (n : ℕ) :
+    A.ρ (g ^ n) = A.ρ g ^ n := by
+  sorry

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_strictMono : StrictMono fun x : {x : \u211d // 0 < x} => Real.log x := by\n  sorry\n", "prompt": null}

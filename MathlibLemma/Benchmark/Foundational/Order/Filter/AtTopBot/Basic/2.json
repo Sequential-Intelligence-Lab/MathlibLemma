@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.tendsto_atBot_iff_nat {\u03b1} [Preorder \u03b1] {f : \u2115 \u2192 \u03b1} {l : Filter \u03b1} :\n    Filter.Tendsto f Filter.atBot l \u2194\n      \u2200 s \u2208 l, \u2203 N, \u2200 n \u2264 N, f n \u2208 s := by\n  sorry\n", "prompt": null}

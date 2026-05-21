@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Tendsto.pure {\u03b1 \u03b2} {l : Filter \u03b1} {f : \u03b1 \u2192 \u03b2} {b : \u03b2}\n    (h : \u2200\u1da0 x in l, f x = b) :\n    Filter.Tendsto f l (pure b) := by\n  sorry\n", "prompt": null}

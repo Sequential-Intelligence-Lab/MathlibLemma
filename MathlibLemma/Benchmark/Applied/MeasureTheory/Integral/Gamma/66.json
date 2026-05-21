@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A complex version of the Gaussian moment integral. -/\nlemma Complex.integral_norm_sq_exp_neg_norm_sq :\n    \u222b z : \u2102, \u2016z\u2016 ^ 2 * Real.exp (-\u2016z\u2016 ^ 2) =\n      Real.pi := by\n  sorry\n", "prompt": null}

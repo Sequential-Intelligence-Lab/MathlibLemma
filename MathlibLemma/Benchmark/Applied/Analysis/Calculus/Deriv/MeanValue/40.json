@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_comp_affine {f : \u211d \u2192 \u211d} {a b x : \u211d}\n    (hfd : HasDerivAt f (deriv f (a * x + b)) (a * x + b)) :\n    HasDerivAt (fun t => f (a * t + b)) (a * deriv f (a * x + b)) x := by\n  sorry\n", "prompt": null}

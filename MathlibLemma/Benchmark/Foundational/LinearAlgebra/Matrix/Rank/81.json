@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_le_rank_add_rank_mul\n    {R m n o} [CommRing R] [Fintype n] [Fintype o]\n    (A : Matrix m n R) (B : Matrix n o R) :\n    (A * B).rank \u2264 A.rank + B.rank := by\n  sorry\n", "prompt": null}

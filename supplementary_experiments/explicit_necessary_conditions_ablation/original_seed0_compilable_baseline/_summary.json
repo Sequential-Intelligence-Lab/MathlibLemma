@@ -1,0 +1,15 @@
+{
+  "description": "Existing old-experiment compilable outputs copied for the two seed-0 topics, without rerunning the original experiment.",
+  "source_root": "mathlib4-lemma/Batch1/MathlibLemmaCompilable",
+  "selected_topics": [
+    "Data/Fintype/Basic",
+    "Data/Matrix/Diagonal"
+  ],
+  "target_root": "mathlib4-lemma/Batch1/MathlibLemmaCompilableOriginalSeed0Existing",
+  "counts": {
+    "Data/Fintype/Basic": 55,
+    "Data/Matrix/Diagonal": 68,
+    "total": 123
+  },
+  "note": "These are the existing old-experiment outputs currently present under MathlibLemmaCompilable. They are not full-topic copies of MathlibLemmaCorrect."
+}

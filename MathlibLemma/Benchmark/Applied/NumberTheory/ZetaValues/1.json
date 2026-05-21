@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_periodic (k : \u2115) (hk : k \u2260 1) :\n    Function.Periodic (bernoulliFun k) 1 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_cos_pow_on_0_pi_nonneg (n : \u2115) :\n    0 \u2264 \u222b x in 0..Real.pi, Real.cos x ^ (2 * n) := by\n  sorry\n", "prompt": null}

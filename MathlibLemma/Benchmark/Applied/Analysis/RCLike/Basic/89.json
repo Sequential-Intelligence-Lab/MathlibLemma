@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.re_comp_ofReal (K : Type*) [RCLike K] :\n    RCLike.re \u2218 (fun x : \u211d => (x : K)) = id := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma trunc_of_nonempty_fintype_eq_some {\u03b1 : Type*} [Nonempty \u03b1] [Fintype \u03b1] :\n    \u2203 a : \u03b1, truncOfNonemptyFintype \u03b1 = Trunc.mk a := by\n  classical\n  sorry\n", "prompt": null}

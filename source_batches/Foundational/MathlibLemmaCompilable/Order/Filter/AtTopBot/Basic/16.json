@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.eventually_atBot_of_forall {\u03b1} [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2265 \u00b7)]\n    {p : \u03b1 \u2192 Prop} (h : \u2200 a, p a) :\n    (\u2200\u1da0 a in Filter.atBot, p a) := by\n  sorry\n", "prompt": null}

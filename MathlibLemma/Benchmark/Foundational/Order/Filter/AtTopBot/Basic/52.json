@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.tendsto_atTop_iff_seq_tendsto_real {\u03b1}\n    [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2264 \u00b7)]\n    {f : \u03b1 \u2192 \u211d} :\n    Filter.Tendsto f Filter.atTop Filter.atTop \u2194\n      \u2200 M : \u211d, \u2203 a, \u2200 b \u2265 a, M \u2264 f b := by\n  sorry\n", "prompt": null}

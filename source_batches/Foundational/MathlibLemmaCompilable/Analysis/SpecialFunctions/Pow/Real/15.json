@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_le_rpow_of_le_one {x y z : \u211d}\n    (hx\u2080 : 0 \u2264 x) (hx\u2081 : x \u2264 1) (hxy : y \u2264 z) :\n    x ^ z \u2264 x ^ y := by\n  sorry\n", "prompt": null}

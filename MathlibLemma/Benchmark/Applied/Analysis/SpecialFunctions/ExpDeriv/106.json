@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.uniformContinuous_exp_on_compact {s : Set \u211d}\n    (hs : IsCompact s) :\n    UniformContinuousOn Real.exp s := by\n  sorry\n", "prompt": null}

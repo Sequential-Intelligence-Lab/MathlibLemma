@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_eq_zero_of_const_on_Icc {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hconst : \u2200 x \u2208 Set.Icc a b, f x = f a)\n    (hfd : DifferentiableOn \u211d f (Set.Icc a b)) :\n    \u2200 x \u2208 Set.Icc a b, deriv f x = 0 := by\n  sorry\n", "prompt": null}

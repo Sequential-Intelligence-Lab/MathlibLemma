@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.mk_pos_iff {f : CauSeq \u211a abs} :\n    0 < Real.mk f \u2194 CauSeq.Pos f := by\n  sorry\n", "prompt": null}

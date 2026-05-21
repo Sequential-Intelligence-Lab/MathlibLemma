@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma IsPowMul.map_one_eq_one_of_le {R : Type*} [Monoid R]\n    {f : R \u2192 \u211d} (hf : IsPowMul f) (h1 : 1 \u2264 f 1) :\n    f 1 = 1 := by\n  sorry\n", "prompt": null}

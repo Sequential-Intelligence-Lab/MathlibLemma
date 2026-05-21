@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma IsPowMul.one {R : Type*} [Monoid R] :\n    IsPowMul (fun _ : R => (1 : \u211d)) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma exists_cIn_Icc_with_deriv_eq_zero {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hfc : ContinuousOn f (Set.Icc a b))\n    (hfd : DifferentiableOn \u211d f (Set.Ioo a b))\n    (hneq : f a = f b) (hab : a < b) :\n    \u2203 c \u2208 Set.Ioo a b, deriv f c = 0 := by\n  sorry\n", "prompt": null}

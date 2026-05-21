@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-\nInvariant and forward invariant sets\n-/\nlemma IsInvariant_iff_subset_preimage {\u03c4 \u03b1} (\u03d5 : \u03c4 \u2192 \u03b1 \u2192 \u03b1) (s : Set \u03b1) :\n    IsInvariant \u03d5 s \u2194 \u2200 t, s \u2286 (\u03d5 t) \u207b\u00b9' s := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 78. Stopped process at zero equals u 0 (for \u2115-indexed).\nlemma stoppedProcess_nat_zero\n  {\u03a9 \u03b2 : Type*}\n  (u : \u2115 \u2192 \u03a9 \u2192 \u03b2) (\u03c4 : \u03a9 \u2192 \u2115\u221e) :\n  MeasureTheory.stoppedProcess u \u03c4 0 = u 0 := by\n  sorry\n", "prompt": null}

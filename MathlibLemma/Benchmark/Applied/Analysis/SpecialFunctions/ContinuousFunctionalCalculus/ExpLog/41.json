@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma CFC.log_nonpos_of_le_one_real\n  {A : Type*} [NormedRing A] [StarRing A] [PartialOrder A]\n  [StarOrderedRing A] [NormedAlgebra \u211d A]\n  [ContinuousFunctionalCalculus \u211d A IsSelfAdjoint]\n  {a : A} (ha : IsStrictlyPositive a) (h1 : a \u2264 1) :\n  CFC.log a \u2264 0 := by\n  sorry\n", "prompt": null}

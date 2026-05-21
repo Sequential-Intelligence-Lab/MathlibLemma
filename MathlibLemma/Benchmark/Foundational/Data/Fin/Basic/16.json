@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.succ_eq_last_iff {n : \u2115} {i : Fin n} : (i.succ : Fin (n + 1)) = Fin.last n \u2194 i.val = n - 1 := by\n  sorry\n", "prompt": null}

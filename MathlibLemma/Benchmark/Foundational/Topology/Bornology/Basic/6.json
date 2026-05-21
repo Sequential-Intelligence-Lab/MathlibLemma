@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b9 \u03ba : Type*}\n\nopen Set Filter Bornology\nlemma Bornology.isBounded_subtype_iff [Bornology \u03b1] {s : Set \u03b1} :\n    @Bornology.IsBounded {x // x \u2208 s} _ (univ : Set {x // x \u2208 s}) \u2194 IsBounded s := by\n  sorry\n", "prompt": null}

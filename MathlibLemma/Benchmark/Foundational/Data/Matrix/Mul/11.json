@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_smul_right' [Fintype m] [Semiring \u03b1]\n    (a : \u03b1) (v w : m \u2192 \u03b1) :\n    v \u2b1d\u1d65 (fun i => a \u2022 w i) = a \u2022 (v \u2b1d\u1d65 w) := by\n  sorry\n", "prompt": null}

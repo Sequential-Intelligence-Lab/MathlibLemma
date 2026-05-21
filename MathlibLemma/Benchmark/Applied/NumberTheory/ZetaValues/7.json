@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_comp_linear (k : \u2115) (a b : \u211d) :\n    bernoulliFun k (a * b) =\n      (Polynomial.map (algebraMap \u211a \u211d) (Polynomial.bernoulli k)).eval (a * b) := by\n  sorry\n", "prompt": null}

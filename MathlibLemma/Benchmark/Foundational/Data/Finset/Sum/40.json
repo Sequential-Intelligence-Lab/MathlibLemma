@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toLeft_disjoint_toRight {\u03b1 \u03b2} (u : Finset (\u03b1 \u2295 \u03b2)) :\n    Disjoint (u.toLeft.map .inl) (u.toRight.map .inr) := by\n  sorry\n", "prompt": null}

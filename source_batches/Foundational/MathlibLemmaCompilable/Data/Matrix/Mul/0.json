@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_eq_zero_of_forall_ne [Fintype m] [NonUnitalNonAssocSemiring \u03b1]\n    (v w : m \u2192 \u03b1) (h : \u2200 i, v i = 0 \u2228 w i = 0) :\n    v \u2b1d\u1d65 w = 0 := by\n  sorry\n", "prompt": null}

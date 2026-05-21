@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_smul\n    {R : Type*} [CommRing R]\n    {M : Type*} [AddCommGroup M] [Module R M]\n    (r : R) (f : M \u2192\u2097[R] M) :\n    LinearMap.trace R M (r \u2022 f) =\n      r * LinearMap.trace R M f := by\n  sorry\n", "prompt": null}

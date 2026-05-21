@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.mem_scalar_eq\n    {\ud835\udd5c A : Type*} [Field \ud835\udd5c] [Ring A] [Algebra \ud835\udd5c A] [Nontrivial A]\n    (a : \ud835\udd5c) :\n    a \u2208 spectrum \ud835\udd5c (algebraMap \ud835\udd5c A a) := by\n  sorry\n", "prompt": null}

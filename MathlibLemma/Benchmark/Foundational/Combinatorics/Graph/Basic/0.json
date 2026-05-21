@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\n-- Basic incidence / adjacency variations\n\nlemma Graph.IsLink.ne_of_isNonloopAt_left {G : Graph \u03b1 \u03b2}\n    (h : G.IsLink e x y) (hn : G.IsNonloopAt e x) : x \u2260 y := by\n  sorry\n", "prompt": null}

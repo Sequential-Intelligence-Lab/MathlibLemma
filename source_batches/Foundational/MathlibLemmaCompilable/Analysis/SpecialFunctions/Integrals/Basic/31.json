@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_cos_sq_add_sin_sq (a b : \u211d) :\n    \u222b x in a..b, (Real.cos x ^ 2 + Real.sin x ^ 2) = b - a := by\n  sorry\n", "prompt": null}

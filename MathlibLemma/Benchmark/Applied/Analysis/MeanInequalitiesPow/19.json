@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.add_rpow_le_rpow_add_three {p : \u211d} {a b c : \u211d}\n    (ha : 0 \u2264 a) (hb : 0 \u2264 b) (hc : 0 \u2264 c) (hp1 : 1 \u2264 p) :\n    a ^ p + b ^ p + c ^ p \u2264 (a + b + c) ^ p := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.seq_eq {\u03b1 \u03b2} (F : Filter (\u03b1 \u2192 \u03b2)) (G : Filter \u03b1) :\n    Filter.seq F G =\n      Filter.bind F (fun f => Filter.map f G) := by\n  sorry\n", "prompt": null}

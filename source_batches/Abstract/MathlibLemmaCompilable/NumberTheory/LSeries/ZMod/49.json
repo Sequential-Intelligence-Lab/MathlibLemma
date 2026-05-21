@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-!  Brainstormed candidate lemmas for future mathlib extensions.\nThese are *not* proved; all lemmas end with `by sorry`.\n-/\n\n/-! ### General analytic / meromorphic function lemmas -/\nlemma riemannZeta_deriv_at_0 :\n    deriv riemannZeta 0 =\n      -Complex.log (2 * \u03c0) / 2 := by\n  sorry\n", "prompt": null}

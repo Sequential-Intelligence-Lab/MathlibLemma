@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.exists_gcdA_gcdB_unique (x y : \u2115) :\n    \u2200 a b, x * a + y * b = Nat.gcd x y \u2192\n      a \u2261 Nat.gcdA x y [ZMOD y / Nat.gcd x y] \u2227\n      b \u2261 Nat.gcdB x y [ZMOD x / Nat.gcd x y] := by\n  sorry\n", "prompt": null}

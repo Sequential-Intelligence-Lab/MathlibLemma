@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.hasDerivWithinAt_exp {s : Set \u2102} {z : \u2102} :\n    HasDerivWithinAt Complex.exp (Complex.exp z) s z := by\n  sorry\n", "prompt": null}

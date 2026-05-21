@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.mem_of_eq_univ {\u03b1} (f : Filter \u03b1) {s : Set \u03b1} (hs : s \u2208 f) (hsu : s = Set.univ) :\n    Set.univ \u2208 f := by\n  sorry\n", "prompt": null}

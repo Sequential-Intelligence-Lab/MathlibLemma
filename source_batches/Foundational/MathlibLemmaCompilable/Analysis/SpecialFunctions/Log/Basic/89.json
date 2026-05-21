@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_nonnegative_on_ge_one :\n    \u2200 x \u2208 Set.Ici (1 : \u211d), 0 \u2264 Real.log x := by\n  sorry\n", "prompt": null}

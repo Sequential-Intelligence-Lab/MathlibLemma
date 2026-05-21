@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_eq_left {\u03b1 \u03b2} (s : Finset \u03b1) (t : Finset \u03b2) :\n    s.disjSum t = s.map .inl \u2194 t = \u2205 := by\n  sorry\n", "prompt": null}

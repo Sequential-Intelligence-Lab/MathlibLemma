@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_sin_sq_on_0_pi :\n    \u222b x in 0..Real.pi, Real.sin x ^ 2 = Real.pi / 2 := by\n  sorry\n", "prompt": null}

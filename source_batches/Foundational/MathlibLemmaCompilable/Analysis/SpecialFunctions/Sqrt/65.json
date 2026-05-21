@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma range_sqrt :\n    Set.range Real.sqrt = Set.Ici (0 : \u211d) := by\n  sorry\n", "prompt": null}

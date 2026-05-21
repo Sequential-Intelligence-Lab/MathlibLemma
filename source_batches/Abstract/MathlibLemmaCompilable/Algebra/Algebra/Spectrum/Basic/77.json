@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma resolventSet.open_of_closed_spectrum\n    {R A : Type*} [TopologicalSpace R]\n    [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (h : IsClosed (spectrum R a)) :\n    IsOpen (resolventSet R a) := by\n  sorry\n", "prompt": null}

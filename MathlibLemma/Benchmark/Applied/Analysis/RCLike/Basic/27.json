@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.normSq_eq_norm_sq (K : Type*) [RCLike K] (z : K) :\n    RCLike.normSq z = \u2016z\u2016 ^ 2 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_real_mul_self (x : \u211d) :\n    Real.sqrt (x * x) = |x| := by\n  sorry\n", "prompt": null}

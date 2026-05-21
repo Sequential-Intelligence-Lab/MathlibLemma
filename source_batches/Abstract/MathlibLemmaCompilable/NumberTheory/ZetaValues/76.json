@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma zeta_two_series_pos :\n    (0 : \u211d) < \u2211' n : \u2115, (1 : \u211d) / (n+1)^2 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.deriv_exp_mul (c : \u211d) :\n    deriv (fun t => Real.exp (c * t)) = fun t => c * Real.exp (c * t) := by\n  sorry\n", "prompt": null}

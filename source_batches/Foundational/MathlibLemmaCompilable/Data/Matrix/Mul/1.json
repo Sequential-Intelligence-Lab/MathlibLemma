@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_eq_sum_mul [Fintype m] [NonUnitalNonAssocSemiring \u03b1]\n    (v w : m \u2192 \u03b1) :\n    v \u2b1d\u1d65 w = \u2211 i, v i * w i := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_injective_of_pos {x : \u211d} (hx : 0 < x) (hx1 : x \u2260 1) :\n    Function.Injective fun y : \u211d => x ^ y := by\n  sorry\n", "prompt": null}

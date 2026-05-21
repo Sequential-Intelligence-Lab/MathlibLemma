@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_eq_iff_sq_eq {x y : \u211d} (hx : 0 \u2264 x) (hy : 0 \u2264 y) :\n    \u221ax = \u221ay \u2194 x = y := by\n  sorry\n", "prompt": null}

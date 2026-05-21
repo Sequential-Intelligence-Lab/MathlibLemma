@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_div_natCast (x : \u211d) (y : \u211d) (n : \u2115) :\n    x ^ (y / n) = x ^ (y * (n\u207b\u00b9 : \u211d)) := by\n  sorry\n", "prompt": null}

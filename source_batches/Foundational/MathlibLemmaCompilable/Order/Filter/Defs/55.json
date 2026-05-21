@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Eventually.imp {\u03b1} {p q : \u03b1 \u2192 Prop} {f : Filter \u03b1}\n    (hpq : \u2200\u1da0 x in f, p x \u2192 q x) (hp : \u2200\u1da0 x in f, p x) :\n    \u2200\u1da0 x in f, q x := by\n  sorry\n", "prompt": null}

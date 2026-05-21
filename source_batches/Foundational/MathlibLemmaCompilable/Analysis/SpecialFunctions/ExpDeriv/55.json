@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_integral_deriv {\u03b3 : \u211d \u2192 \u2102}\n    (h\u03b3 : Differentiable \u211d \u03b3)\n    (a b : \u211d) :\n    Complex.exp (\u03b3 b) = Complex.exp (\u03b3 a) *\n      Complex.exp (\u222b t in a..b, deriv \u03b3 t) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.EventuallyLE_of_forall {\u03b1 \u03b2} [LE \u03b2] {l : Filter \u03b1}\n    {f g : \u03b1 \u2192 \u03b2}\n    (h : \u2200 x, f x \u2264 g x) :\n    f \u2264\u1da0[l] g := by\n  sorry\n", "prompt": null}

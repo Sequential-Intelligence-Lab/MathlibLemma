@@ -1,0 +1,8 @@
+{
+  "status": "already_compilable",
+  "input_file": "mathlib4-lemma/Batch5/MathlibLemmaCorrect/LinearAlgebra/Matrix/Gershgorin/71.lean",
+  "output_file": "mathlib4-lemma/Batch5/MathlibLemmaCompilableCompleteConditions/LinearAlgebra/Matrix/Gershgorin/71.lean",
+  "num_trials": 0,
+  "compilable_statement": "import Mathlib\n\n\nvariable {α β γ ι κ K R E F G M n m : Type*}\n\n--------------------------------------------------------------------------------\n-- Basic norm / metric / topological lemmas\n--------------------------------------------------------------------------------\n\nvariable [NormedField K]\nlemma Matrix.isDiagonal_of_zero_offDiag\n    {A : Matrix n n K}\n    (h : ∀ i j, i ≠ j → A i j = 0) :\n    ∀ i j, i ≠ j → A i j = 0 := by\n  sorry\n",
+  "attempts": []
+}

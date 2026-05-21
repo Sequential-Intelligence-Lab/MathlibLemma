@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_div_ge_log (x : \u211d) {y : \u211d} (hy : 1 \u2264 y) (hx : 0 < x) :\n    Real.log (x / y) \u2265 Real.log x - Real.log y := by\n  sorry\n", "prompt": null}

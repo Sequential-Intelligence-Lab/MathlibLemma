@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_eq_of_forall_le_iff {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty)\n    {a b : \u03b1} (ha : a \u2208 s) (hb : b \u2208 s)\n    (h : \u2200 x \u2208 s, a \u2264 x \u2194 b \u2264 x) :\n    a = b := by\n  sorry\n", "prompt": null}

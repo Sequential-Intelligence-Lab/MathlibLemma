@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.succ_le_iff {n : \u2115} {i j : Fin n} :\n    i.succ \u2264 j.succ \u2194 i \u2264 j := by\n  sorry\n", "prompt": null}

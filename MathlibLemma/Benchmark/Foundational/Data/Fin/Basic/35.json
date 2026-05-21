@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.min_eq_left {n : \u2115} {i j : Fin n} (h : i \u2264 j) : min i j = i := by\n  sorry\n", "prompt": null}

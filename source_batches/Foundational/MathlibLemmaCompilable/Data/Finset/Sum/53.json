@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toLeft_injective_iff {\u03b1 \u03b2} :\n    Function.Injective (@Finset.toLeft \u03b1 \u03b2) \u2194 (IsEmpty \u03b2) := by\n  sorry\n", "prompt": null}

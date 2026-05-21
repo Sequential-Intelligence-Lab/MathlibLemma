@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma contDiff_sqrt_at {n : WithTop \u2115\u221e} {x : \u211d} (hx : x \u2260 0) :\n    ContDiffAt \u211d n Real.sqrt x := by\n  sorry\n", "prompt": null}

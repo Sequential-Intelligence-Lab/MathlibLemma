@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_congr_right [Fintype m] [NonUnitalNonAssocSemiring \u03b1]\n    {v w w' : m \u2192 \u03b1}\n    (hw : \u2200 i, w i = w' i) :\n    v \u2b1d\u1d65 w = v \u2b1d\u1d65 w' := by\n  sorry\n", "prompt": null}

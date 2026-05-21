@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma derivWithin_unique_of_convex {f : \u211d \u2192 \u211d} {D : Set \u211d} {x : \u211d}\n    (hD : Convex \u211d D)\n    (hx : x \u2208 interior D)\n    {d1 d2 : \u211d}\n    (h1 : HasDerivWithinAt f d1 D x)\n    (h2 : HasDerivWithinAt f d2 D x) :\n    d1 = d2 := by\n  sorry\n", "prompt": null}

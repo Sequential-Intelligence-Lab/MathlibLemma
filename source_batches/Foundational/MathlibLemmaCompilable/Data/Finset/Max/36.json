@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_subset_of_forall_le {\u03b1} [LinearOrder \u03b1]\n    {s t : Finset \u03b1} (hs : s.Nonempty) (ht : t.Nonempty)\n    (hle : \u2200 x \u2208 s, \u2200 y \u2208 t, y \u2264 x) :\n    t.max' ht \u2264 s.min' hs := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.eq_of_mul_left_cancel\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (u : A\u02e3) (a : A) :\n    spectrum R (u * a) = spectrum R a := by\n  sorry\n", "prompt": null}

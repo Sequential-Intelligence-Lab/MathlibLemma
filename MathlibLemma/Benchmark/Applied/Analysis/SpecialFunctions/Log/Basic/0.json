@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_add_one_le_log_succ (n : \u2115) :\n    Real.log (n + 1) \u2264 Real.log (n.succ) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_of_mul_commute\n    {R A : Type*} [CommSemiring R] [Ring A] [Algebra R A]\n    {a b : A} (h : Commute a b) :\n    spectrum R (a * b) \u2286 spectrum R (b * a) := by\n  sorry\n", "prompt": null}

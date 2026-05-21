@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The discriminant of any number field is nonzero, stated without an explicit `[NumberField]`. -/\nlemma discr_ne_zero_of_numberField (K : Type*) [Field K] [NumberField K] :\n    (NumberField.discr K) \u2260 0 := by\n  sorry\n", "prompt": null}

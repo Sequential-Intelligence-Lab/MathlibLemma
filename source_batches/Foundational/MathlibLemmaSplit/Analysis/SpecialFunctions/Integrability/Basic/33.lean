@@ -1,0 +1,6 @@
+import Mathlib
+
+lemma intervalIntegrable_log_abs {μ : Measure ℝ} [IsLocallyFiniteMeasure μ]
+    {a b : ℝ} (h : (0 : ℝ) ∉ [[a, b]]) :
+    IntervalIntegrable (fun x => Real.log |x|) μ a b := by
+  sorry

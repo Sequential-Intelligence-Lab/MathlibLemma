@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.succ_ne_self {n : \u2115} {i : Fin n} : i.succ \u2260 i.castSucc := by\n  sorry\n", "prompt": null}

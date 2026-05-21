@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.im_mul_I (K : Type*) [RCLike K] (z : K) : RCLike.im (z * RCLike.I) = RCLike.re z := by\n  sorry\n", "prompt": null}

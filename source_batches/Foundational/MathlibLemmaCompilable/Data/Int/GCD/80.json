@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.exists_gcdA_eq_one_of_coprime (x y : \u2124) (h : Int.gcd x y = 1) :\n    \u2203 a, x * a + y * Int.gcdB x y = 1 := by\n  sorry\n", "prompt": null}

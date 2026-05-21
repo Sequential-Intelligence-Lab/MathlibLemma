@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma exists_mul_emod_eq_one_of_coprime' {k n : \u2115} (hkn : Nat.Coprime n k) (hk : 1 < k) :\n    \u2203 m : \u2124, (n : \u2124) * m % k = 1 := by\n  sorry\n", "prompt": null}

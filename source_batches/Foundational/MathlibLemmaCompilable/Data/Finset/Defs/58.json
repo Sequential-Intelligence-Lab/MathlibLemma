@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.eq_of_subset_of_injOn {\u03b1} {s t : Finset \u03b1} {f : \u03b1 \u2192 \u03b1}\n    (hsub : s \u2286 t) (hsub' : t \u2286 s) (hinj : Set.InjOn f (s : Set \u03b1)) :\n    s = t := by\n  sorry\n", "prompt": null}

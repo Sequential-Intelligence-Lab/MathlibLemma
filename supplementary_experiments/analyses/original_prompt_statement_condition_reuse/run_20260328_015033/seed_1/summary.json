@@ -1,0 +1,249 @@
+{
+  "seed": 1,
+  "sample_size": 30,
+  "new_compilable_passed": 0,
+  "previously_proved": 7,
+  "both_new_compilable_and_previously_proved": 0,
+  "results": [
+    {
+      "file": "Analysis/InnerProductSpace/l2Space/29.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/InnerProductSpace/l2Space/29.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/InnerProductSpace/l2Space/29.json"
+    },
+    {
+      "file": "Data/Finset/Max/46.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Finset/Max/46.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Finset/Max/46.json"
+    },
+    {
+      "file": "Probability/Kernel/Basic/42.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Probability/Kernel/Basic/42.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Probability/Kernel/Basic/42.json"
+    },
+    {
+      "file": "Order/Filter/AtTopBot/Basic/49.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Order/Filter/AtTopBot/Basic/49.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Order/Filter/AtTopBot/Basic/49.json"
+    },
+    {
+      "file": "MeasureTheory/Function/ConditionalExpectation/Basic/72.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/72.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/72.json"
+    },
+    {
+      "file": "Analysis/Calculus/Gradient/Basic/20.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Gradient/Basic/20.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Gradient/Basic/20.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs/45.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs/45.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs/45.json"
+    },
+    {
+      "file": "Analysis/InnerProductSpace/PiL2/37.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/InnerProductSpace/PiL2/37.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/InnerProductSpace/PiL2/37.json"
+    },
+    {
+      "file": "Data/Fin/Basic/29.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Fin/Basic/29.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Fin/Basic/29.json"
+    },
+    {
+      "file": "MeasureTheory/Function/ConditionalExpectation/Basic/65.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/65.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/65.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Sqrt/0.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Sqrt/0.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Sqrt/0.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Sqrt/68.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Sqrt/68.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Sqrt/68.json"
+    },
+    {
+      "file": "Data/Int/GCD/25.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Int/GCD/25.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Int/GCD/25.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Integrals/Basic/59.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Integrals/Basic/59.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Integrals/Basic/59.json"
+    },
+    {
+      "file": "MeasureTheory/Function/LpSpace/Basic/84.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/LpSpace/Basic/84.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/LpSpace/Basic/84.json"
+    },
+    {
+      "file": "Analysis/RCLike/Basic/1.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/RCLike/Basic/1.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/RCLike/Basic/1.json"
+    },
+    {
+      "file": "Analysis/Calculus/Taylor/68.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Taylor/68.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Taylor/68.json"
+    },
+    {
+      "file": "Data/Fin/Basic/11.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Fin/Basic/11.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Fin/Basic/11.json"
+    },
+    {
+      "file": "Analysis/Calculus/Deriv/Basic/87.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Deriv/Basic/87.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Deriv/Basic/87.json"
+    },
+    {
+      "file": "Probability/Moments/Basic/59.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Probability/Moments/Basic/59.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Probability/Moments/Basic/59.json"
+    },
+    {
+      "file": "Order/Filter/Defs/84.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Order/Filter/Defs/84.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Order/Filter/Defs/84.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Log/Basic/0.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Log/Basic/0.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Log/Basic/0.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Pow/Real/39.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Pow/Real/39.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Pow/Real/39.json"
+    },
+    {
+      "file": "Data/Finset/Sum/6.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Finset/Sum/6.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Finset/Sum/6.json"
+    },
+    {
+      "file": "MeasureTheory/Function/ConditionalExpectation/Basic/68.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/68.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/68.json"
+    },
+    {
+      "file": "MeasureTheory/Function/ConditionalExpectation/Basic/84.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/84.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/MeasureTheory/Function/ConditionalExpectation/Basic/84.json"
+    },
+    {
+      "file": "Analysis/Calculus/Deriv/Basic/12.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Deriv/Basic/12.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/Calculus/Deriv/Basic/12.json"
+    },
+    {
+      "file": "Data/Matrix/Diagonal/86.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Matrix/Diagonal/86.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Data/Matrix/Diagonal/86.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/Pow/Real/85.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": true,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Pow/Real/85.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/Pow/Real/85.json"
+    },
+    {
+      "file": "Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/47.lean",
+      "new_compilable_ok": false,
+      "new_num_trials": -1,
+      "previously_proved": false,
+      "output_lean": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/47.lean",
+      "output_json": "experiments/statement_conditions_reuse_gpt51_v2_original/run_20260328_015033/seed_1/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/47.json"
+    }
+  ]
+}

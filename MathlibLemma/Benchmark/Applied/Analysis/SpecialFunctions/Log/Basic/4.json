@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_natCast_le_log_natCast {m n : \u2115} (hm : 0 < m) (h : m \u2264 n) :\n    Real.log (m : \u211d) \u2264 Real.log (n : \u211d) := by\n  sorry\n", "prompt": null}

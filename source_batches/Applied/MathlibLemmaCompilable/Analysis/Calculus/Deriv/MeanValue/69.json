@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_strictAnti_of_concave {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hfC : ContinuousOn f (Set.Icc a b))\n    (hconc : StrictConcaveOn \u211d (Set.Icc a b) f)\n    (hfd : DifferentiableOn \u211d f (Set.Ioo a b)) :\n    StrictAntiOn (fun x => deriv f x) (Set.Ioo a b) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.eq_of_sq_eq_sq {x y : \u211d} (h : x ^ 2 = y ^ 2) (hx : 0 \u2264 x) (hy : 0 \u2264 y) :\n    x = y := by\n  sorry\n", "prompt": null}

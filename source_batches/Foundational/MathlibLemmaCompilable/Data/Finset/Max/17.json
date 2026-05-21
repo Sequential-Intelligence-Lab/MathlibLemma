@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_unique {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty) {a : \u03b1}\n    (ha : a \u2208 s) (hmin : \u2200 b \u2208 s, a \u2264 b) :\n    s.min' hs = a := by\n  sorry\n", "prompt": null}

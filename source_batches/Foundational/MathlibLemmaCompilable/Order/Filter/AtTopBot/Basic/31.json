@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.atTop_of_subseq_eq {\u03b1}\n    [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2264 \u00b7)]\n    {f : \u2115 \u2192 \u03b1} {g : \u2115 \u2192 \u2115} (hg : StrictMono g)\n    (h : Filter.map f Filter.atTop = Filter.map (fun n => f (g n)) Filter.atTop) :\n    True := by\n  sorry\n", "prompt": null}

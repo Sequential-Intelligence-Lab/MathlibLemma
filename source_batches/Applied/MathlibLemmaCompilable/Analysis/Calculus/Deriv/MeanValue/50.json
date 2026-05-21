@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_log_abs_of_pos {f : \u211d \u2192 \u211d} {x : \u211d}\n    (hpos : 0 < f x)\n    (hfd : HasDerivAt f (deriv f x) x) :\n    HasDerivAt (fun t => Real.log (|f t|)) (deriv f x / f x) x := by\n  sorry\n", "prompt": null}

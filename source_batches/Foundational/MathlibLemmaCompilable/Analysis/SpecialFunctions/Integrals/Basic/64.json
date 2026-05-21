@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_sin_over_x_symm (a : \u211d) :\n    \u222b x in -a..a, Real.sin x / x = 2 * \u222b x in 0..a, Real.sinc x := by\n  sorry\n", "prompt": null}

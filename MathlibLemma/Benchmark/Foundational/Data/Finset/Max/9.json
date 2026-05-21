@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_map_embedding {\u03b1 \u03b2} [LinearOrder \u03b1] [LinearOrder \u03b2]\n    (e : \u03b1 \u21aa \u03b2) {s : Finset \u03b1} (hs : s.Nonempty) :\n    (s.image e).min' (hs.image _) = e (s.min' hs) := by\n  sorry\n", "prompt": null}

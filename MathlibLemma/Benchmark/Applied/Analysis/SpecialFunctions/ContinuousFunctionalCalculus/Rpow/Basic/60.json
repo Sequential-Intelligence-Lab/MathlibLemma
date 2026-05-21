@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma CFC.sqrt_nnrpow_real {A} [PartialOrder A] [Ring A] [TopologicalSpace A]\n  [StarRing A] [StarOrderedRing A] [Algebra \u211d A]\n  [ContinuousFunctionalCalculus \u211d A IsSelfAdjoint] [NonnegSpectrumClass \u211d A]\n  (a : A) :\n    CFC.sqrt a = a ^ (1 / 2 : \u211d) := by\n  sorry\n", "prompt": null}

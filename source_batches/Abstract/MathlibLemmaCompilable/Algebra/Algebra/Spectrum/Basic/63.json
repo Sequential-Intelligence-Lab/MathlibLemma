@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_singleton_of_isIdempotent\n    {R A : Type*} [Field R] [Ring A] [Algebra R A]\n    (a : A) (h : a * a = a) :\n    spectrum R a \u2286 {0, 1} := by\n  sorry\n", "prompt": null}

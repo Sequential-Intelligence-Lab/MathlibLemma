@@ -1,0 +1,9 @@
+import Mathlib
+
+theorem HilbertBasis.restrict_scalars
+    {ι 𝕜 𝕜' : Type*} [IsROrC 𝕜] [IsROrC 𝕜']
+    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace 𝕜 E]
+    [NormedSpace 𝕜' E] [IsScalarTower 𝕜' 𝕜 E]
+    (b : HilbertBasis ι 𝕜 E) :
+    True := by
+  sorry

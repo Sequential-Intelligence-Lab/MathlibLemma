@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_image_Ioi : Real.log '' Set.Ioi (0 : \u211d) = Set.univ := by\n  sorry\n", "prompt": null}

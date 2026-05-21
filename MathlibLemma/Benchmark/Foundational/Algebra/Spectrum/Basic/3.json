@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.eq_empty_iff_isUnit_subsingleton\n    {R A : Type*} [CommSemiring R] [Ring A] [Algebra R A]\n    (a : A) :\n    spectrum R a = \u2205 \u2194 (\u2200 r : R, IsUnit (algebraMap R A r - a)) := by\n  sorry\n", "prompt": null}

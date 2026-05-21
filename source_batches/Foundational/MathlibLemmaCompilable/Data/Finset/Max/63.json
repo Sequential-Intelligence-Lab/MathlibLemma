@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_ge_of_forall {s : Finset \u2115} (hs : s.Nonempty) {k : \u2115}\n    (h : \u2200 n \u2208 s, k \u2264 n) :\n    k \u2264 s.min' hs := by\n  sorry\n", "prompt": null}

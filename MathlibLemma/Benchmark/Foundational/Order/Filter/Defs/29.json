@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.principal_injective {\u03b1} :\n    Function.Injective (Filter.principal : Set \u03b1 \u2192 Filter \u03b1) := by\n  sorry\n", "prompt": null}

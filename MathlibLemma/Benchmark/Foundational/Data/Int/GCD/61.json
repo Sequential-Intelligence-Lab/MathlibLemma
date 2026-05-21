@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcdB_neg_right (x y : \u2124) :\n    Int.gcdB x (-y) = -Int.gcdB x y := by\n  sorry\n", "prompt": null}

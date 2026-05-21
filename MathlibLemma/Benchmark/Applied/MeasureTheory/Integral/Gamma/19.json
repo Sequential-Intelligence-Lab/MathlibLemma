@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Positivity of `Gamma (x)` for `x > 0` re-expressed via an integral inequality. -/\nlemma Real.Gamma_pos_of_integral\n    {x : \u211d} (hx : 0 < x) :\n    0 < \u222b t in Set.Ioi (0 : \u211d), t ^ (x - 1) * Real.exp (-t) := by\n  sorry\n", "prompt": null}

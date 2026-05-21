@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.integrable_on_log_Icc_one {a b : \u211d}\n    (h\u2081 : 1 \u2264 a) (h\u2082 : a < b) :\n    MeasureTheory.IntegrableOn Real.log (Set.Icc a b) := by\n  sorry\n", "prompt": null}

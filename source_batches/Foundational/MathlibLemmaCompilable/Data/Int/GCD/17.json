@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.gcdB_coprime (x y : \u2115) (h : Nat.Coprime x y) :\n    y * Nat.gcdB x y \u2261 1 [ZMOD x] := by\n  sorry\n", "prompt": null}

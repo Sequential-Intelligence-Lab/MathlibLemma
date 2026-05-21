@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.range_eq_univ {n : \u2115} : (Set.range (fun k : Fin n => k) : Set (Fin n)) = Set.univ := by\n  sorry\n", "prompt": null}

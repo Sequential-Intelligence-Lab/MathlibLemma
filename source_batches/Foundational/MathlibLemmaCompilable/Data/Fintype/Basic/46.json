@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.map_univ_injective {\u03b1 \u03b2 : Type*} [Fintype \u03b1] [DecidableEq \u03b2]\n    (f : \u03b1 \u21aa \u03b2) :\n    (Finset.univ.map f).card = Fintype.card \u03b1 := by\n  sorry\n", "prompt": null}

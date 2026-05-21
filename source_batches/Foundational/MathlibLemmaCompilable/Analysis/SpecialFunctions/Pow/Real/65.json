@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_add_log_exp (x y : \u211d) :\n    exp x ^ y = exp (x * y) := by\n  sorry\n", "prompt": null}

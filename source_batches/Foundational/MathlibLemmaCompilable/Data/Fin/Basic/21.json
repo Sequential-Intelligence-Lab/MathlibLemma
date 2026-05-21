@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.succ_mono {n : \u2115} {i j : Fin n} (hij : i \u2264 j) : i.succ \u2264 j.succ := by\n  sorry\n", "prompt": null}

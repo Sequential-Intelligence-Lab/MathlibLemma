@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma pow_eq_one_mod {M : Type*} [Monoid M] {x : M} {m n : \u2115}\n    (hm : x ^ m = 1) (hdiv : m \u2223 n) :\n    x ^ n = 1 := by\n  sorry\n", "prompt": null}

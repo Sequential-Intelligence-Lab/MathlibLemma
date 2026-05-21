@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_exp_comp (a b : \u211d) (f : \u211d \u2192 \u211d)\n    (hderiv : \u2200 x \u2208 Set.Icc a b, HasDerivAt f (Real.exp x) x)\n    (hf : ContinuousOn f (Set.Icc a b)) :\n    \u222b x in a..b, Real.exp x = f b - f a := by\n  sorry\n", "prompt": null}

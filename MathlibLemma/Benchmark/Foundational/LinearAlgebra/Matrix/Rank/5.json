@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_smul_le {R m n} [CommRing R] [Fintype n]\n    (r : R) (A : Matrix m n R) :\n    (r \u2022 A).rank \u2264 A.rank := by\n  sorry\n", "prompt": null}

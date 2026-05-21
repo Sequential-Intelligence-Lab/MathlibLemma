@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.comap_comp {\u03b1 \u03b2 \u03b3} (f : Filter \u03b3) (g : \u03b2 \u2192 \u03b3) (h : \u03b1 \u2192 \u03b2) :\n    Filter.comap h (Filter.comap g f) = Filter.comap (fun x => g (h x)) f := by\n  sorry\n", "prompt": null}

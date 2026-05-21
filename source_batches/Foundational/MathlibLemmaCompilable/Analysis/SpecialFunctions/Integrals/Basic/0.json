@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_id_sq (a b : \u211d) :\n    \u222b x in a..b, x^2 = (b^3 - a^3) / 3 := by\n  sorry\n", "prompt": null}

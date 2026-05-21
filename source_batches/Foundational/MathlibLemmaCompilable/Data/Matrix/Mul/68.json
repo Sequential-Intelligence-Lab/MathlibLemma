@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_pow_self [Fintype n] [Semiring \u03b1]\n    (v : n \u2192 \u03b1) (k : \u2115) :\n    v \u2b1d\u1d65 (fun i => v i ^ k) = \u2211 i, v i * v i ^ k := by\n  sorry\n", "prompt": null}

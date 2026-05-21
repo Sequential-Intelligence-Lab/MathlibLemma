@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_eq_card_univ (\u03b1 : Type*) [Fintype \u03b1] :\n    Fintype.card \u03b1 = (Finset.univ : Finset \u03b1).card := by\n  sorry\n", "prompt": null}

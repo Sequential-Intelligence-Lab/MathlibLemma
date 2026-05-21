@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.NeBot_iff_frequently {\u03b1} (f : Filter \u03b1) :\n    Filter.NeBot f \u2194 \u2200 s, s \u2208 f \u2192 \u2203 x \u2208 s, True := by\n  sorry\n", "prompt": null}

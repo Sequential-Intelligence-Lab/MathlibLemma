@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_zero_eq_one :\n    bernoulliFun 0 = fun _ : \u211d => 1 := by\n  sorry\n", "prompt": null}

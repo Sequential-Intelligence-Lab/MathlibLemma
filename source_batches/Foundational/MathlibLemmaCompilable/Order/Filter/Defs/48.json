@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.comap_le_iff_le_map {\u03b1 \u03b2} (f : Filter \u03b1) (g : Filter \u03b2) (m : \u03b1 \u2192 \u03b2) :\n    Filter.comap m g \u2264 f \u2194 g \u2264 Filter.map m f := by\n  sorry\n", "prompt": null}

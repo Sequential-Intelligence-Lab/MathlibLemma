@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.im_add (K : Type*) [RCLike K] (z w : K) :\n    RCLike.im (z + w) = RCLike.im z + RCLike.im w := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_half (x : \u211d) (hx : 0 \u2264 x) : x ^ (1 / 2 : \u211d) = \u221ax := by\n  sorry\n", "prompt": null}

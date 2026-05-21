@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.isSelfAdjoint_iff_real (K : Type*) [RCLike K] (z : K) :\n    IsSelfAdjoint z \u2194 \u2203 r : \u211d, (r : K) = z := by\n  sorry\n", "prompt": null}

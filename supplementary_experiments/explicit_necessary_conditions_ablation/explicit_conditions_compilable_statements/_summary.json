@@ -1,0 +1,665 @@
+{
+  "input_dir": "mathlib4-lemma/Batch1/MathlibLemmaCorrect",
+  "output_dir": "mathlib4-lemma/Batch1/MathlibLemmaCompilableCompleteConditions",
+  "model": "gpt-5.1",
+  "base_url": null,
+  "reasoning_effort": null,
+  "max_completion_tokens": 50000,
+  "kimina_url": "http://localhost:8004",
+  "max_trials": 10,
+  "timeout": 6000,
+  "workers": 4,
+  "num_topics": 2,
+  "topic_seed": 0,
+  "selected_topics": [
+    "Data/Fintype/Basic",
+    "Data/Matrix/Diagonal"
+  ],
+  "limit": null,
+  "overwrite": false,
+  "counts": {
+    "skipped_existing": 160
+  },
+  "processed": [
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/0.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/1.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/10.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/11.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/14.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/13.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/12.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/15.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/16.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/17.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/18.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/19.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/20.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/21.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/22.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/23.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/24.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/25.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/26.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/27.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/29.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/3.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/31.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/30.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/32.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/33.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/34.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/35.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/36.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/37.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/38.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/39.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/4.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/41.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/45.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/43.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/46.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/47.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/49.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/48.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/5.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/50.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/51.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/52.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/53.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/56.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/54.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/55.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/57.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/58.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/59.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/6.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/60.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/62.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/63.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/64.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/65.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/66.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/67.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/69.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/70.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/72.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/71.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/74.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/73.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/75.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/77.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/78.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/80.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/79.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/81.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/83.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/82.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/84.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/85.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/87.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/86.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/88.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/89.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/9.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Fintype/Basic/90.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/0.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/10.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/11.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/13.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/12.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/14.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/15.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/16.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/18.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/17.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/2.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/20.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/21.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/25.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/22.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/26.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/27.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/28.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/29.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/3.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/30.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/31.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/33.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/32.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/34.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/35.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/38.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/39.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/37.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/4.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/41.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/40.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/43.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/42.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/44.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/45.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/46.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/48.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/47.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/49.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/5.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/51.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/50.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/52.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/53.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/54.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/55.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/56.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/58.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/6.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/60.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/61.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/62.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/63.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/64.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/65.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/66.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/67.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/68.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/7.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/69.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/70.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/71.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/72.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/74.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/73.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/75.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/76.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/78.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/79.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/80.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/81.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/82.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/83.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/85.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/86.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/87.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/88.lean",
+      "status": "skipped_existing"
+    },
+    {
+      "file": "mathlib4-lemma/Batch1/MathlibLemmaCorrect/Data/Matrix/Diagonal/84.lean",
+      "status": "skipped_existing"
+    }
+  ]
+}

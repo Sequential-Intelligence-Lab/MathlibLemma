@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma norm_sq_add_norm_sq_eq_2_real_inner_self_add_sub {E : Type*}\n    [NormedAddCommGroup E] [InnerProductSpace \u211d E]\n    (x y : E) :\n    \u2016x\u2016 ^ 2 + \u2016y\u2016 ^ 2 =\n      1 / 2 * (\u2016x + y\u2016 ^ 2 + \u2016x - y\u2016 ^ 2) := by\n  sorry\n", "prompt": null}

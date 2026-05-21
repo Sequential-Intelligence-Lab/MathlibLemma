@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma zeta_two_le_pi_sq (x : \u211d) :\n    (\u2211' n : \u2115, (1 : \u211d) / (n+1)^2) \u2264 Real.pi^2 := by\n  sorry\n", "prompt": null}

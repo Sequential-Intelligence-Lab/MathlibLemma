@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_strictMono_large (k : \u2115) (hk : 2 \u2264 k) :\n    \u2203 R, StrictMonoOn (bernoulliFun k) (Set.Ici R) := by\n  sorry\n", "prompt": null}

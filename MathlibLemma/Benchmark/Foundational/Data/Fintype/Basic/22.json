@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_pfun_prop (p : Prop) [Decidable p] (\u03b1 : p \u2192 Type*) [\u2200 hp, Fintype (\u03b1 hp)] :\n    Fintype.card (\u2200 hp : p, \u03b1 hp) =\n      if h : p then Fintype.card (\u03b1 h) else 1 := by\n  sorry\n", "prompt": null}

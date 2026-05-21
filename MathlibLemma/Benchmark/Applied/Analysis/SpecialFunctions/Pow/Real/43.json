@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_strictMonoOn_Ici {r : \u211d} (hr : 0 < r) :\n    StrictMonoOn (fun x : \u211d => x ^ r) (Set.Ici 0) := by\n  sorry\n", "prompt": null}

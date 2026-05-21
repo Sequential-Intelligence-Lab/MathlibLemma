@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b9 \u03ba : Type*}\n\nopen Set Filter Bornology\nlemma Bornology.isBounded_inter_union [Bornology \u03b1]\n    {s t u : Set \u03b1} (hs : IsBounded s) (ht : IsBounded t) (hu : IsBounded u) :\n    IsBounded ((s \u2229 t) \u222a u) := by\n  sorry\n", "prompt": null}

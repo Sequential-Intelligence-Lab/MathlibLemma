@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma StrictMono.succDiff_pos {u : \u2115 \u2192 \u2115} (hu : StrictMono u) :\n    \u2200 n, 0 < u (n + 1) - u n := by\n  sorry\n", "prompt": null}

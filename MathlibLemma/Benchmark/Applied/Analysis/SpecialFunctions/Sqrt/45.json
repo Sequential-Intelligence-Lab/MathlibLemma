@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_sqrt_at_pos {x : \u211d} (hx : 0 < x) :\n    deriv Real.sqrt x = 1 / (2 * \u221ax) := by\n  sorry\n", "prompt": null}

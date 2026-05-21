@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_attach_sum {\u03b1 \u03b2}\n    [AddCommMonoid \u03b1] [AddCommMonoid \u03b2]\n    (s : Finset \u03b1) (t : Finset \u03b2) :\n    (s.disjSum t).card =\n      s.card + t.card := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_one_div_nat_rpow_iff_decay_rate {p : \u211d} :\n    Summable (fun n : \u2115 => 1 / (n : \u211d) ^ p) \u2194\n      (\u2203 c > 1, p = c) := by\n  sorry\n", "prompt": null}

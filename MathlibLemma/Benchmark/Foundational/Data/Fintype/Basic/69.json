@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.exists_bijective_iff_card_eq {\u03b1 \u03b2 : Type*} [Fintype \u03b1] [Fintype \u03b2] :\n    (\u2203 f : \u03b1 \u2192 \u03b2, Function.Bijective f) \u2194 Fintype.card \u03b1 = Fintype.card \u03b2 := by\n  classical\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_injOn_Icc (a b : \u211d) (ha : 0 < a) (hab : a \u2264 b) :\n    Set.InjOn Real.log (Set.Icc a b) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.eq_iff_mk_eq {f g : CauSeq \u211a abs} :\n    Real.mk f = Real.mk g \u2194 f \u2248 g := by\n  sorry\n", "prompt": null}

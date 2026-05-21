@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A sequence of reals with summable absolute differences is Cauchy. -/\nlemma CauchySeq_of_summable_abs_sub (u : \u2115 \u2192 \u211d)\n    (h : Summable (fun n => |u (n+1) - u n|)) :\n    CauchySeq u := by\n  sorry\n", "prompt": null}

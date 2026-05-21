@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_bddBelow_Icc (k : \u2115) :\n    \u2200 a b : \u211d, a \u2264 b \u2192 \u2203 M, \u2200 x \u2208 Set.Icc a b, bernoulliFun k x \u2265 M := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_eq_empty_iff {\u03b1 \u03b2} {u : Finset (\u03b1 \u2295 \u03b2)} :\n    u.toRight = (\u2205 : Finset \u03b2) \u2194 \u2200 b, Sum.inr b \u2209 u := by\n  sorry\n", "prompt": null}

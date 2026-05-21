@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.subsingleton_iff {n : \u2115} : Subsingleton (Fin n) \u2194 n \u2264 1 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.pred_val {n : \u2115} {i : Fin (n + 1)} (h : i \u2260 0) : i.pred h = \u27e8i.val - 1, by sorry\u27e9 := by\n  sorry\n", "prompt": null}

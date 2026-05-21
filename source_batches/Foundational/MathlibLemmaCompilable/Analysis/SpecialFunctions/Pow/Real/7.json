@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_pow {x : \u211d} (hx : 0 \u2264 x) (y : \u211d) (n : \u2115) :\n    (x ^ y) ^ n = x ^ (y * n) := by\n  sorry\n", "prompt": null}

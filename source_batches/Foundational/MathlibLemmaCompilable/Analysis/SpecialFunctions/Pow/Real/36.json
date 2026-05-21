@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_natCast_strictAnti_of_lt_one {x : \u211d} (hx0 : 0 < x) (hx1 : x < 1) :\n    StrictAnti fun n : \u2115 => x ^ (n : \u211d) := by\n  sorry\n", "prompt": null}

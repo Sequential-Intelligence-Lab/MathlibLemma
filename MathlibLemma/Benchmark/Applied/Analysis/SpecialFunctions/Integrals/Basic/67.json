@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_inv_one_add_sq_shift (a b c : \u211d) :\n    \u222b x in a..b, 1 / (1 + (x - c)^2) = Real.arctan (b - c) - Real.arctan (a - c) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A relation between Gamma values at `(q + 1)/p` and `(q + p + 1)/p`. -/\nlemma Real.Gamma_shifted_fraction\n    {p q : \u211d} (hp : 0 < p) (hq : -1 < q) :\n    Real.Gamma ((q + p + 1) / p) =\n      ((q + 1) / p) * Real.Gamma ((q + 1) / p) := by\n  sorry\n", "prompt": null}

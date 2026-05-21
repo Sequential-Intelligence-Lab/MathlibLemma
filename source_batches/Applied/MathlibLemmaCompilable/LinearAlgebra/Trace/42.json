@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_diagMatrix\n    {R : Type*} [CommRing R]\n    {\u03b9 : Type*} [Fintype \u03b9] [DecidableEq \u03b9]\n    (d : \u03b9 \u2192 R) :\n    (Matrix.diagonal d).trace = \u2211 i, d i := by\n  sorry\n", "prompt": null}

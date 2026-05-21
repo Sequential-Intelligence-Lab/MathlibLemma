@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.eq_empty_of_subset_empty {\u03b1} {s : Finset \u03b1}\n    (h : s \u2286 (\u2205 : Finset \u03b1)) : s = \u2205 := by\n  sorry\n", "prompt": null}

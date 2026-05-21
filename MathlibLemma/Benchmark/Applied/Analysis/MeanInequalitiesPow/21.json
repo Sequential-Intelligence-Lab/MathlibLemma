@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_sum_le {p : \u211d} (hp1 : 1 \u2264 p)\n    (x : \u03b9 \u2192 \u211d) (hx : \u2200 i \u2208 s, 0 \u2264 x i) :\n    (\u2211 i \u2208 s, x i) ^ p \u2264\n      (Nat.card s : \u211d) ^ (p - 1) * \u2211 i \u2208 s, (x i) ^ p := by\n  sorry\n", "prompt": null}

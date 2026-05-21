@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_le_rank_of_span_cols_le\n    {R m n} [CommRing R] [Fintype n]\n    (A B : Matrix m n R)\n    (h : Submodule.span R (Set.range A.col) \u2264\n         Submodule.span R (Set.range B.col)) :\n    A.rank \u2264 B.rank := by\n  sorry\n", "prompt": null}

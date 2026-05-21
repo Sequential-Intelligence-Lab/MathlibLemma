@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.castLE_strictMono {m n : \u2115} (h : m \u2264 n) :\n    StrictMono (Fin.castLE h) := by\n  sorry\n", "prompt": null}

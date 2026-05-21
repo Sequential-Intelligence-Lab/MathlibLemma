@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.hasDerivAt_log_comp {f : \u211d \u2192 \u211d} {x : \u211d}\n    (hf : HasDerivAt f f' x) (hx : f x \u2260 0) :\n    HasDerivAt (fun t => Real.log (f t)) (f' / f x) x := by\n  sorry\n", "prompt": null}

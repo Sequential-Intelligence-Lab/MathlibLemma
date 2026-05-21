@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_quotient_eq [Fintype \u03b1] (s : Setoid \u03b1)\n    [DecidableRel (fun x y : \u03b1 => x \u2248 y)] :\n    Fintype.card (Quotient s) \u2264 Fintype.card \u03b1 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_tendsto_atTop_ratio (k : \u2115) :\n    Filter.Tendsto (fun x : \u211d => bernoulliFun k x / x^(k+1))\n      Filter.atTop (Filter.principal {0}) := by\n  sorry\n", "prompt": null}

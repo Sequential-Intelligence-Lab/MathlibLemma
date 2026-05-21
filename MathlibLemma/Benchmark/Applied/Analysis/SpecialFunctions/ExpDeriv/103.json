@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.integral_exp (a b : \u211d) :\n    \u222b x in a..b, Real.exp x = Real.exp b - Real.exp a := by\n  sorry\n", "prompt": null}

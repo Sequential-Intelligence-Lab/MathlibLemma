@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_insert_of_le {\u03b1} [LinearOrder \u03b1] {a : \u03b1} {s : Finset \u03b1}\n    (hs : s.Nonempty) (h : \u2200 x \u2208 s, x \u2264 a) :\n    (insert a s).max' (s.insert_nonempty a) = a := by\n  sorry\n", "prompt": null}

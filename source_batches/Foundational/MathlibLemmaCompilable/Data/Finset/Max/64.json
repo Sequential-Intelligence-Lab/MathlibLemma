@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.exists_mem_eq_min' {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty) :\n    \u2203 a \u2208 s, a = s.min' hs := by\n  sorry\n", "prompt": null}

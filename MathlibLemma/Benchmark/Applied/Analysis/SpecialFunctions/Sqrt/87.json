@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma contDiffOn_sqrt_compl {n : WithTop \u2115\u221e} :\n    ContDiffOn \u211d n Real.sqrt {x : \u211d | x \u2260 0} := by\n  sorry\n", "prompt": null}

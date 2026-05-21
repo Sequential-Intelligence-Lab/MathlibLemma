@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.differentiable_exp_comp_real :\n    Differentiable \u211d (fun t : \u211d => Complex.exp (t : \u2102)) := by\n  sorry\n", "prompt": null}

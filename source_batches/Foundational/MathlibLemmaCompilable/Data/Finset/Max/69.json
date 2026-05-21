@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_mem_of_subset {\u03b1} [LinearOrder \u03b1] {s t : Finset \u03b1}\n    (hs : s.Nonempty) (hst : s \u2286 t) :\n    s.min' hs \u2208 t := by\n  sorry\n", "prompt": null}

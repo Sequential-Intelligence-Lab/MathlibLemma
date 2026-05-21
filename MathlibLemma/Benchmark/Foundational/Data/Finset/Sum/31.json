@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_subset {\u03b1 \u03b2} {u v : Finset (\u03b1 \u2295 \u03b2)} :\n    u \u2286 v \u2192 u.toRight \u2286 v.toRight := by\n  sorry\n", "prompt": null}

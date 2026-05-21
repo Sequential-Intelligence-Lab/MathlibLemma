@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.cauchy_nsmul (x : \u211d) (n : \u2115) :\n    (n \u2022 x : \u211d).cauchy = n \u2022 x.cauchy := by\n  sorry\n", "prompt": null}

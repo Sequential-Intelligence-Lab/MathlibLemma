@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem HilbertBasis.repr_norm_eq_l2_norm\n    {\u03b9 \ud835\udd5c : Type*} [RCLike \ud835\udd5c]\n    (E : Type*) [NormedAddCommGroup E] [InnerProductSpace \ud835\udd5c E]\n    (b : HilbertBasis \u03b9 \ud835\udd5c E) (x : E) :\n    \u2016b.repr x\u2016 = \u2016x\u2016 := by\n  sorry\n", "prompt": null}

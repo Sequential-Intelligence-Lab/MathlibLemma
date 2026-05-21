@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcd_eq_gcd_mul_right {a b c : \u2124} (hc : c \u2223 a) (hc' : c \u2223 b) :\n    Int.gcd a b = |c| * Int.gcd (a / c) (b / c) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_pow_ge (x : \u211d) {n : \u2115} (hx : 1 \u2264 x) :\n    Real.log (x ^ n) \u2265 n * Real.log x := by\n  sorry\n", "prompt": null}

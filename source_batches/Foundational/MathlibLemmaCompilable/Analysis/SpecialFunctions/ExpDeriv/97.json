@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.exp_involutive_on_log_image :\n    Function.LeftInverse Real.log Real.exp := by\n  sorry\n", "prompt": null}

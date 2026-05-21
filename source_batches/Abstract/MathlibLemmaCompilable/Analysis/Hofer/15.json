@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- If a sequence of reals is antitone and bounded, then it is Cauchy. -/\nlemma CauchySeq_of_antitone_bounded {u : \u2115 \u2192 \u211d}\n    (hmono : Antitone u) (hb : \u2203 M, \u2200 n, |u n| \u2264 M) :\n    CauchySeq u := by\n  sorry\n", "prompt": null}

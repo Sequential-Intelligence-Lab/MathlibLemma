@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma resolventSet.nonempty_of_closed_spectrum\n    {R A : Type*} [TopologicalSpace R]\n    [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (hclosed : IsClosed (spectrum R a)) :\n    (resolventSet R a).Nonempty \u2228 spectrum R a = Set.univ := by\n  sorry\n", "prompt": null}

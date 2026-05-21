@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.ssubset_of_subset_ne {\u03b1} {s t : Finset \u03b1}\n    (h\u2081 : s \u2286 t) (h\u2082 : s \u2260 t) : s \u2282 t := by\n  sorry\n", "prompt": null}

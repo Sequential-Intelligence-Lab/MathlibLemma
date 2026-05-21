@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.sum_arith_mean_pow_le_l2_norm_sq\n    (w z : \u03b9 \u2192 \u211d) (hw : \u2200 i \u2208 s, 0 \u2264 w i) (hw' : \u2211 i \u2208 s, w i = 1) :\n    (\u2211 i \u2208 s, w i * z i) ^ 2 \u2264 \u2211 i \u2208 s, w i * (z i) ^ 2 := by\n  sorry\n", "prompt": null}

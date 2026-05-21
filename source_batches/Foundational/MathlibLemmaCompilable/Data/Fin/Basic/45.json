@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.card (n : \u2115) : Fintype.card (Fin n) = n := by\n  sorry\n", "prompt": null}

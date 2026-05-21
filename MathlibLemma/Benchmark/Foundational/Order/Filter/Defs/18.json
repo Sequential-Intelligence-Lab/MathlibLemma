@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.le_sSup {\u03b1} (S : Set (Filter \u03b1)) (f : Filter \u03b1) (hf : f \u2208 S) :\n    f \u2264 sSup S := by\n  sorry\n", "prompt": null}

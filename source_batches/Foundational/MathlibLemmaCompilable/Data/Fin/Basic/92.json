@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.mul_val_eq_val_mul {n : \u2115} (i j : Fin n) :\n    (i * j).val = (i.val * j.val) % n := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.ssubset_iff_exists_insert_subset {\u03b1} [DecidableEq \u03b1] {s t : Finset \u03b1} :\n    s \u2282 t \u2194 \u2203 a \u2208 t, s \u2286 t.erase a := by\n  sorry\n", "prompt": null}

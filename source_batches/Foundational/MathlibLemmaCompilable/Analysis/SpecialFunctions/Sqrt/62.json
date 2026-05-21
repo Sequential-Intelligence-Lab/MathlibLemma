@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_image_Ici :\n    Real.sqrt '' Set.Ici (0 : \u211d) = Set.Ici 0 := by\n  sorry\n", "prompt": null}

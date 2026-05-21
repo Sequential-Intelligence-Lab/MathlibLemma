@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b9 \u03ba : Type*}\n\nopen Set Filter Bornology\nlemma Bornology.isBounded_Union_heterogeneous [Bornology \u03b1]\n    {s : \u03b9 \u2192 Set \u03b1} (hfinite : (\u22c3 i, s i).Finite) :\n    IsBounded (\u22c3 i, s i) := by\n  sorry\n", "prompt": null}

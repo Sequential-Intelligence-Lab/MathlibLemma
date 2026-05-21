@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_comp (f : \u211d \u2192 \u211d) :\n    Real.sqrt \u2218 f = fun x => \u221a(f x) := by\n  sorry\n", "prompt": null}

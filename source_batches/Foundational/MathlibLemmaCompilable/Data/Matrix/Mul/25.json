@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_stdBasis [Fintype m] [DecidableEq m] [NonAssocSemiring \u03b1]\n    (i j : m) :\n    (Pi.single i 1 : m \u2192 \u03b1) \u2b1d\u1d65 (Pi.single j 1 : m \u2192 \u03b1)\n      = if i = j then 1 else 0 := by\n  sorry\n", "prompt": null}

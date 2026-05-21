@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.preimage_resolventSet_eq\n    {R A : Type*} [CommSemiring R] [Ring A] [Algebra R A]\n    (a : A) :\n    (fun r : R => algebraMap R A r - a) \u207b\u00b9' {x | IsUnit x} = resolventSet R a := by\n  sorry\n", "prompt": null}

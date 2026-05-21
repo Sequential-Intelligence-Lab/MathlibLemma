@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.iteratedDeriv_exp (n : \u2115) :\n    iteratedDeriv n Complex.exp = Complex.exp := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,14 @@
+[project]
+name = "lemma-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "weave==0.52.17",
+    "wandb==0.23.0",
+    "persist-queue==1.1.0",
+    "vllm",
+    "huggingface-hub",
+    "kimina-client==0.2.1",
+]

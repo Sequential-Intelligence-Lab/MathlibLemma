@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.image_val_univ {n : \u2115} :\n    (Set.image (fun i : Fin n => (i.val : \u2115)) Set.univ) = {k | k < n} := by\n  sorry\n", "prompt": null}

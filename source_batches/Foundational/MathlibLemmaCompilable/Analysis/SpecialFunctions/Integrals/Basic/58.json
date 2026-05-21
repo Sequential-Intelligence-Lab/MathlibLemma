@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_abs_le_integral_abs (a b : \u211d) (f : \u211d \u2192 \u211d)\n    (hf : IntervalIntegrable f volume a b) :\n    |\u222b x in a..b, f x| \u2264 \u222b x in a..b, |f x| := by\n  sorry\n", "prompt": null}

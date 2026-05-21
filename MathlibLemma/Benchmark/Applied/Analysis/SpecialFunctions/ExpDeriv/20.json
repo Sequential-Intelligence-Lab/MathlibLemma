@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.isClosed_preimage_exp {s : Set \u2102} (hs : IsClosed s) :\n    IsClosed (Complex.exp \u207b\u00b9' s) := by\n  sorry\n", "prompt": null}

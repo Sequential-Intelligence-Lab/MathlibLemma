@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_symm_half (k : \u2115) :\n    bernoulliFun k (1 - (1 / 2 : \u211d)) = (-1 : \u211d)^k * bernoulliFun k (1/2) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.NeBot_iff_eventually {\u03b1} (f : Filter \u03b1) :\n    Filter.NeBot f \u2194 \u2200 p : \u03b1 \u2192 Prop, (\u2200\u1da0 x in f, p x) \u2192 \u2203 x, p x := by\n  sorry\n", "prompt": null}

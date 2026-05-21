@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.hasDerivAt_exp_sub (x a : \u211d) :\n    HasDerivAt (fun t => Real.exp (t - a)) (Real.exp (x - a)) x := by\n  sorry\n", "prompt": null}

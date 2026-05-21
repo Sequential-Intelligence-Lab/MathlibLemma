@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma one_le_sqrt_iff {x : \u211d} :\n    1 \u2264 \u221ax \u2194 1 \u2264 x := by\n  sorry\n", "prompt": null}

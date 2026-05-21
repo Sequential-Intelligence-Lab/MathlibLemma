@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_pow_div_add_complex_iff (x : \u2102) (q k : \u2115) (hq : 1 < q) :\n    Summable fun n : \u2115 => \u2016x / (n + k : \u2102) ^ q\u2016 := by\n  sorry\n", "prompt": null}

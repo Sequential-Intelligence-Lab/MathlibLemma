@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_lt_log_of_nonneg {x y : \u211d} (hx : 0 \u2264 x) (hy : 0 \u2264 y)\n    (hxy : x < y) (hx\u2080 : x \u2260 0) (hy\u2080 : y \u2260 0) :\n    Real.log x < Real.log y := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.mem_univ (n : \u2115) (i : Fin n) : i \u2208 (Set.univ : Set (Fin n)) := by\n  sorry\n", "prompt": null}

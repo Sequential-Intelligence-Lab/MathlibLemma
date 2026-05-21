@@ -1,0 +1,14 @@
+{
+  "stage": "split",
+  "counts": {
+    "topics": 1,
+    "lemmas": 88
+  },
+  "results": [
+    {
+      "topic": "LinearAlgebra/Matrix/Gershgorin",
+      "output_folder": "mathlib4-lemma/Batch5/MathlibLemmaSplit/LinearAlgebra/Matrix/Gershgorin",
+      "num_lemmas": 88
+    }
+  ]
+}

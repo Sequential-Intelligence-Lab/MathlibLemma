@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.gcdA_mod_right (x y : \u2115) :\n    Nat.gcdA x (y % x) = Nat.gcdA x y + (y / x) * Nat.gcdB x y := by\n  sorry\n", "prompt": null}

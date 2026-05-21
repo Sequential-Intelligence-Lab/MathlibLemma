@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_cos_shift_pi (a b : \u211d) :\n    \u222b x in a..b, Real.cos (x + Real.pi) = - \u222b x in a..b, Real.cos x := by\n  sorry\n", "prompt": null}

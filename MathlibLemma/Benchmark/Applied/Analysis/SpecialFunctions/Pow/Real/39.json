@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_natCast_tendsto_atTop_of_gt_one {x : \u211d} (hx : 1 < x) :\n    Filter.Tendsto (fun n : \u2115 => x ^ (n : \u211d)) Filter.atTop Filter.atTop := by\n  sorry\n", "prompt": null}

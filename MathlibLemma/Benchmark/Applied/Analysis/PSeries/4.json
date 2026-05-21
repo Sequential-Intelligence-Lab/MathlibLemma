@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma SuccDiffBounded_mono_of_strictMono {C : \u2115} {u : \u2115 \u2192 \u2115}\n    (h : SuccDiffBounded C u) (hu : StrictMono u) :\n    Monotone u := by\n  sorry\n", "prompt": null}

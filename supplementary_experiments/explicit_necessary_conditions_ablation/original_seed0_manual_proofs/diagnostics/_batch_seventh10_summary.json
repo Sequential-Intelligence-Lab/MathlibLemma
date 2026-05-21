@@ -1,0 +1,15 @@
+{
+  "batch": "seventh10_remaining_from_original_existing",
+  "paths": [
+    { "path": "Data/Matrix/Diagonal/54.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/55.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/56.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/58.lean", "status": "commented_unproved", "reason": "missing assumptions: arbitrary `[SMul R (Matrix n n α)]` is too weak; need compatibility with pointwise matrix scalar action" },
+    { "path": "Data/Matrix/Diagonal/6.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/60.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/62.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/63.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/64.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/66.lean", "status": "proved" }
+  ]
+}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma vecMulVec_eq_zero_iff_left [MulZeroOneClass \u03b1] [NoZeroDivisors \u03b1]\n    (w : m \u2192 \u03b1) (v : n \u2192 \u03b1) :\n    Matrix.vecMulVec w v = 0 \u2194 (w = 0 \u2228 v = 0) := by\n  sorry\n", "prompt": null}
