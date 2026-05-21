@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 \u03b9 \u03ba D C R S : Type*}\nvariable [DecidableEq \u03b1] [DecidableEq \u03b2]\n\n/-! ### Order / lattice related lemmas -/\nlemma min_eq_left_iff_le' [LinearOrder \u03b1] {a b : \u03b1} : min a b = a \u2194 a \u2264 b := by\n  sorry\n", "prompt": null}

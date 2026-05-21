@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_affine_id (a b c d : \u211d) :\n    \u222b x in a..b, (c * x + d) = c * (b^2 - a^2) / 2 + d * (b - a) := by\n  sorry\n", "prompt": null}

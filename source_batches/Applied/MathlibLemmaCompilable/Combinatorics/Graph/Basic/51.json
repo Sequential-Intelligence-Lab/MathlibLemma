@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.incidenceSet_mono_of_vertexSubset {G : Graph \u03b1 \u03b2}\n    {x y : \u03b1} (hxy : x = y) :\n    G.incidenceSet x \u2286 G.incidenceSet y := by\n  sorry\n", "prompt": null}

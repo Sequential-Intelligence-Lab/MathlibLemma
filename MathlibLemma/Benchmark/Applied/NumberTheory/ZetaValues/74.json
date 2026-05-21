@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_Lipschitz_on_Icc (k : \u2115) (a b : \u211d) :\n    \u2203 K, LipschitzOnWith K (fun x : \u211d => bernoulliFun k x) (Set.Icc a b) := by\n  sorry\n", "prompt": null}

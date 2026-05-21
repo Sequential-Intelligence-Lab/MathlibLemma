@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_sqrt_at_neg {x : \u211d} (hx : x < 0) :\n    deriv Real.sqrt x = 0 := by\n  sorry\n", "prompt": null}

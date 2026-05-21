@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma differentiableAt_sqrt' {x : \u211d} (hx : x \u2260 0) :\n    DifferentiableAt \u211d Real.sqrt x := by\n  sorry\n", "prompt": null}

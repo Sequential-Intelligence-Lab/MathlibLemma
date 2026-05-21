@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_subset_iff {\u03b1} [LinearOrder \u03b1] {s t : Finset \u03b1}\n    (hs : s.Nonempty) (ht : t.Nonempty) :\n    s.max' hs \u2264 t.max' ht \u2194 \u2200 a \u2208 s, \u2203 b \u2208 t, a \u2264 b := by\n  sorry\n", "prompt": null}

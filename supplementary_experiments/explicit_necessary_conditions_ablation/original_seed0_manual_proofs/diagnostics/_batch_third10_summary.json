@@ -1,0 +1,15 @@
+{
+  "batch": "third10_remaining_from_original_existing",
+  "paths": [
+    { "path": "Data/Fintype/Basic/81.lean", "status": "proved" },
+    { "path": "Data/Fintype/Basic/84.lean", "status": "proved" },
+    { "path": "Data/Fintype/Basic/89.lean", "status": "commented_unproved" },
+    { "path": "Data/Fintype/Basic/9.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/0.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/10.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/11.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/12.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/13.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/14.lean", "status": "proved" }
+  ]
+}

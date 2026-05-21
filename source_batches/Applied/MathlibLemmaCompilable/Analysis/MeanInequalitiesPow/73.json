@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.norm_rpow_le_rpow_norm {p : \u211d} (x : \u211d) (hp : 1 \u2264 p) :\n    \u2016x\u2016 ^ p \u2264 (\u2016x\u2016 + 1) ^ p := by\n  sorry\n", "prompt": null}

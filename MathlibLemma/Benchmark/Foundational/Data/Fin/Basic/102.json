@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.cast_val {n m : \u2115} (h : n = m) (i : Fin n) :\n    (Fin.cast h i).val = i.val := by\n  sorry\n", "prompt": null}

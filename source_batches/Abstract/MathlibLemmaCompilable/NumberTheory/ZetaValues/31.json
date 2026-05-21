@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulli_neg_one (k : \u2115) :\n    bernoulliFun k (-1) =\n      (Polynomial.map (algebraMap \u211a \u211d) (Polynomial.bernoulli k)).eval (-1) := by\n  sorry\n", "prompt": null}

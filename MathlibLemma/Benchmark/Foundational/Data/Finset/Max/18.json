@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_eq_of_mem {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty)\n    {a b : \u03b1} (ha : a \u2208 s) (hb : b \u2208 s) (hle : \u2200 x \u2208 s, x \u2264 a \u2194 x \u2264 b) :\n    s.max' hs = a \u2194 s.max' hs = b := by\n  sorry\n", "prompt": null}

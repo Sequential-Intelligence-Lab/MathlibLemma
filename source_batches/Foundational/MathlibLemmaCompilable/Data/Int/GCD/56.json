@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcdA_zero_right (x : \u2124) (hx : x \u2260 0) :\n    Int.gcdA x 0 = sign x := by\n  sorry\n", "prompt": null}

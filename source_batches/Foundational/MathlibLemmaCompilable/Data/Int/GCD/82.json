@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.exists_inv_mod_of_coprime_nat {a n : \u2124} (h : Int.gcd a n = 1) :\n    \u2203 b : \u2124, a * b \u2261 1 [ZMOD n] := by\n  sorry\n", "prompt": null}

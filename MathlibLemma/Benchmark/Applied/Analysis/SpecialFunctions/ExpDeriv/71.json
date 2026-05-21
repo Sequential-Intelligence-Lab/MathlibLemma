@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_preimage_ball (R : \u211d) :\n    Complex.exp \u207b\u00b9' Metric.ball (0 : \u2102) R =\n      {z : \u2102 | Real.exp z.re < R} := by\n  sorry\n", "prompt": null}

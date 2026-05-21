@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_lt_rpow_of_pos {x y z : \u211d}\n    (hx : 0 < x) (hxy : x < y) (hz : 0 < z) :\n    x ^ z < y ^ z := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_pos_on_gt_one :\n    \u2200 x \u2208 Set.Ioi (1 : \u211d), 0 < Real.log x := by\n  sorry\n", "prompt": null}

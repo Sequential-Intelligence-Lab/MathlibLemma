@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.zero_ne_one_cauchy :\n    (0 : \u211d).cauchy \u2260 (1 : \u211d).cauchy := by\n  sorry\n", "prompt": null}

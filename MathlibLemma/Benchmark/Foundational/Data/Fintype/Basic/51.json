@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.eq_of_subsingleton_card {\u03b1 : Type*} [Fintype \u03b1]\n    (h : Fintype.card \u03b1 = 1) :\n    \u2200 x y : \u03b1, x = y := by\n  sorry\n", "prompt": null}

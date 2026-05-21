@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_monotoneOn_Ioi : MonotoneOn Real.log (Set.Ioi (0 : \u211d)) := by\n  sorry\n", "prompt": null}

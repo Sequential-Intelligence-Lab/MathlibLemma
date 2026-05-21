@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-! 1. Variants / complements around AM-GM and Jensen-style results -/\ntheorem Real.young_inequality_strict\n    {a b p q : \u211d} (ha : 0 < a) (hb : 0 < b)\n    (hpq : p.HolderConjugate q) (hne : a ^ p \u2260 b ^ q) :\n    a * b < a ^ p / p + b ^ q / q := by\n  sorry\n", "prompt": null}

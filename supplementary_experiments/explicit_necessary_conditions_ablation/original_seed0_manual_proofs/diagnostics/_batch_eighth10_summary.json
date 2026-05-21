@@ -1,0 +1,15 @@
+{
+  "batch": "eighth10_remaining_from_original_existing",
+  "paths": [
+    { "path": "Data/Matrix/Diagonal/67.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/68.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/69.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/7.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/70.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/71.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/72.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/73.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/74.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/75.lean", "status": "proved" }
+  ]
+}

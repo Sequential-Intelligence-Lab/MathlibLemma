@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.mem_atTop_sets_iff_nat {s : Set \u2115} :\n    s \u2208 (Filter.atTop : Filter \u2115) \u2194 \u2203 N, \u2200 n \u2265 N, n \u2208 s := by\n  sorry\n", "prompt": null}

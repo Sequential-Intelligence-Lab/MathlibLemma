@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_neg_on_between_zero_one :\n    \u2200 x \u2208 Set.Ioo (0 : \u211d) 1, Real.log x < 0 := by\n  sorry\n", "prompt": null}

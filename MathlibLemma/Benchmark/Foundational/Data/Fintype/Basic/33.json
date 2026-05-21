@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_fun_fin {n : \u2115} (\u03b2 : Type*) [Fintype \u03b2] :\n    Fintype.card (Fin n \u2192 \u03b2) = (Fintype.card \u03b2)^n := by\n  sorry\n", "prompt": null}

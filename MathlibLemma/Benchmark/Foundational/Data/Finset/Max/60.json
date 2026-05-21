@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_coe_nat {s : Finset \u2115} (hs : s.Nonempty) :\n    (s.max' hs : WithBot \u2115) = s.max := by\n  sorry\n", "prompt": null}

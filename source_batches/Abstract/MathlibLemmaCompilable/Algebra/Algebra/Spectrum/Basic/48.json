@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_roots_charpoly_matrix\n    {R : Type*} [Field R]\n    {n : Type*} [Fintype n] [DecidableEq n]\n    (A : Matrix n n R) :\n    spectrum R A \u2286 {r : R | (Matrix.charpoly A).IsRoot r} := by\n  sorry\n", "prompt": null}

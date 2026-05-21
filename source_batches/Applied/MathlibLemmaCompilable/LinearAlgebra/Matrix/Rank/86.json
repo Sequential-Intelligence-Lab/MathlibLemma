@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_tr {R n} [Field R] [Fintype n] [DecidableEq n]\n    (A : Matrix n n R) :\n    A.rank \u2264 Fintype.card n := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.re_finsupp_sum {K : Type*} [RCLike K]\n    {\u03b9 : Type*} {M : Type*} [Zero M] (f : \u03b9 \u2192\u2080 M) (g : \u03b9 \u2192 M \u2192 K) :\n    RCLike.re (f.sum fun a b => g a b) =\n      f.sum fun a b => RCLike.re (g a b) := by\n  sorry\n", "prompt": null}

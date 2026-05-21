@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.tendsto_atBot_of_antitone_nat {f : \u2115 \u2192 \u2124}\n    (hf : Antitone f)\n    (h_unbounded : \u2200 M : \u2124, \u2203 n, f n \u2264 M) :\n    Filter.Tendsto f Filter.atTop Filter.atBot := by\n  sorry\n", "prompt": null}

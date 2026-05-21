@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_continuous_at_int (k : \u2115) (hk : k \u2260 1) (m : \u2124) :\n    ContinuousAt (bernoulliFun k) m := by\n  sorry\n", "prompt": null}

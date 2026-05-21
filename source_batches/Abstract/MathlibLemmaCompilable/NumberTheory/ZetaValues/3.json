@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_L1_loc (k : \u2115) :\n    MeasureTheory.AEStronglyMeasurable (fun x : \u211d => bernoulliFun k x) :=\nby\n  sorry\n", "prompt": null}

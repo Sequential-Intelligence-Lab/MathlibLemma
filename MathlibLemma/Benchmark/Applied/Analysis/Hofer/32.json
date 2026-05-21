@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A continuous function on a compact metric space is uniformly continuous, via sequences. -/\nlemma Continuous.uniformContinuous_of_compact_seq\n    {X Y : Type*} [MetricSpace X] [CompactSpace X] [MetricSpace Y]\n    {f : X \u2192 Y} (hf : Continuous f) :\n    UniformContinuous f := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_preimage_of_alg_hom\n    {R A B : Type*} [CommSemiring R] [Ring A] [Ring B]\n    [Algebra R A] [Algebra R B]\n    (f : A \u2192\u2090[R] B) (a : A) :\n    spectrum R (f a) \u2286 spectrum R a := by\n  sorry\n", "prompt": null}

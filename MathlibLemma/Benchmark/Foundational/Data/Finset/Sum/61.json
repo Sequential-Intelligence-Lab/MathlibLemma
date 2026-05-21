@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma map_toLeft_inl {\u03b1 \u03b2} (u : Finset (\u03b1 \u2295 \u03b2)) :\n    u.toLeft.map (.inl : \u03b1 \u21aa \u03b1 \u2295 \u03b2) \u2286 u := by\n  sorry\n", "prompt": null}

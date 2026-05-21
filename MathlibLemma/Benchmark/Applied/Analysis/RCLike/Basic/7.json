@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.im_ofReal (K : Type*) [RCLike K] (x : \u211d) :\n    RCLike.im (RCLike.ofReal x : K) = 0 := by\n  sorry\n", "prompt": null}

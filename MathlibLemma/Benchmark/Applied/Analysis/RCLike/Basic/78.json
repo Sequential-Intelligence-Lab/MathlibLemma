@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.re_summable_iff {K : Type*} [RCLike K]\n    {\u03b1 : Type*} {f : \u03b1 \u2192 K} :\n    Summable f \u2192 Summable (fun a => (RCLike.re (f a) : \u211d)) := by\n  sorry\n", "prompt": null}

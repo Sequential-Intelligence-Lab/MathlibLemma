@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_injOn_Ioi (x : \u211d) (hx0 : 0 < x) (hx1 : x \u2260 1) :\n    Set.InjOn (fun y : \u211d => x ^ y) (Set.Ioi 0) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_mul_eq_zero_of_localExtrema {f : \u211d \u2192 \u211d} {x : \u211d}\n    (hmax : IsLocalMax f x \u2228 IsLocalMin f x)\n    (hfd : HasDerivAt f (deriv f x) x) :\n    deriv f x = 0 := by\n  sorry\n", "prompt": null}

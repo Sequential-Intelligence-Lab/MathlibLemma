@@ -1,0 +1,10 @@
+import Mathlib
+
+
+variable {α β γ : Type*} {x y z u v w : α} {e f g : β}
+
+open Set
+lemma Graph.card_loopSet_pos_iff {G : Graph α β} (x : α) :
+    0 < Fintype.card (↥(G.loopSet x)) ↔
+      (G.loopSet x).Nonempty := by
+  sorry

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_eq_tsum (z : \u2102) :\n    Complex.exp z = \u2211' n : \u2115, z ^ n / Nat.factorial n := by\n  sorry\n", "prompt": null}

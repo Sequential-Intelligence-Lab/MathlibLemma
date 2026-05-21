@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_uniformContinuous_on_Icc (k : \u2115) (a b : \u211d) :\n    UniformContinuousOn (fun x : \u211d => bernoulliFun k x) (Set.Icc a b) := by\n  sorry\n", "prompt": null}

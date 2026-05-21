@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.im_smul_real {K E : Type*} [RCLike K] [NormedAddCommGroup E] [NormedSpace K E]\n    (x : \u211d) (z : K) :\n    RCLike.im (x \u2022 z : K) = x * RCLike.im z := by\n  sorry\n", "prompt": null}

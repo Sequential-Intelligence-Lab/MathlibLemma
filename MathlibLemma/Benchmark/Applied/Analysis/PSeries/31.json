@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.not_summable_nat_rpow_inv_le_one {p : \u211d} (hp : p \u2264 1) :\n    \u00ac Summable (fun n : \u2115 => ((n : \u211d) ^ p)\u207b\u00b9) := by\n  sorry\n", "prompt": null}

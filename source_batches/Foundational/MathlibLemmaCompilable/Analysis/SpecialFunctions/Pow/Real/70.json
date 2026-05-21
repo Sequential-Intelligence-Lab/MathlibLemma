@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_mem_Icc {x : \u211d} (hx : 0 \u2264 x) (y : \u211d) :\n    x ^ y \u2208 Set.Icc 0 (max 1 (x ^ y)) := by\n  sorry\n", "prompt": null}

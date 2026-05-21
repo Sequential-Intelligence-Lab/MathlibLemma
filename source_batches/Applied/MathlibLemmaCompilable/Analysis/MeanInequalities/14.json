@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-! 1. Variants / complements around AM-GM and Jensen-style results -/\ntheorem Real.young_inequality_eq_iff\n    {a b p q : \u211d} (ha : 0 \u2264 a) (hb : 0 \u2264 b)\n    (hpq : p.HolderConjugate q) :\n    a * b = a ^ p / p + b ^ q / q \u2194\n      a ^ p = b ^ q := by\n  sorry\n", "prompt": null}

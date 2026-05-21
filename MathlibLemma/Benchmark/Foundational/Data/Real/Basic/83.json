@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma IsPowMul.map_pow_le {R : Type*} [Monoid R]\n    {f : R \u2192 \u211d} (hf : IsPowMul f) (a : R) (n : \u2115) (hn : 1 \u2264 n) :\n    |f (a ^ n)| = |f a ^ n| := by\n  sorry\n", "prompt": null}

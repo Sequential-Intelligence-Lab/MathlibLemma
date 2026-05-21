@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_sinc (a b : \u211d) :\n    IntervalIntegrable Real.sinc volume a b := by\n  sorry\n", "prompt": null}

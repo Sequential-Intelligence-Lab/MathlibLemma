@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_intCast_le_log_intCast {m n : \u2124} (hm : 0 < m) (h : m \u2264 n) :\n    Real.log (m : \u211d) \u2264 Real.log (n : \u211d) := by\n  sorry\n", "prompt": null}

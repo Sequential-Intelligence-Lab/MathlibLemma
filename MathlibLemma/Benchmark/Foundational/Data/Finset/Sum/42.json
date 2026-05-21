@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_subset_of_forall {\u03b1 \u03b2} {u : Finset (\u03b1 \u2295 \u03b2)} {t : Finset \u03b2}\n    (h : \u2200 b, Sum.inr b \u2208 u \u2192 b \u2208 t) :\n    u.toRight \u2286 t := by\n  sorry\n", "prompt": null}

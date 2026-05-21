@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sq_comp_sqrt (f : \u211d \u2192 \u211d) :\n    (fun x => (\u221a(f x)) ^ 2) = fun x => max 0 (f x) := by\n  sorry\n", "prompt": null}

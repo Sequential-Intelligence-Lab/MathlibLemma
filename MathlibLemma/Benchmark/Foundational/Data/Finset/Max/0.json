@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max_eq_coe_max' {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1} (hs : s.Nonempty) :\n    s.max = (s.max' hs : WithBot \u03b1) := by\n  sorry\n", "prompt": null}

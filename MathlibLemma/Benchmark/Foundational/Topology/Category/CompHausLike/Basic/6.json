@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nuniverse u v w\n\nvariable {P P' P'' : TopCat.{u} \u2192 Prop}\n\nstructure Dummy := mk ::\n  (X : Type)\n\n/-! ### Basic coercion / equality lemmas for `CompHausLike` -/\nlemma CompHausLike.t2Space_iff {P : TopCat.{u} \u2192 Prop} (X : CompHausLike P) :\n    T2Space X \u2194 True := by\n  sorry\n", "prompt": null}

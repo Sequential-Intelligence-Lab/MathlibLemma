@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma SuccDiffBounded.comp_succ {C : \u2115} {u : \u2115 \u2192 \u2115} (h : SuccDiffBounded C u) :\n    SuccDiffBounded C fun n => u (n + 1) := by\n  sorry\n", "prompt": null}

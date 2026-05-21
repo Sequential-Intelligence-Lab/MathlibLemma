@@ -1,0 +1,8 @@
+{
+  "status": "already_compilable",
+  "input_file": "mathlib4-lemma/Batch5/MathlibLemmaCorrect/LinearAlgebra/Matrix/Gershgorin/4.lean",
+  "output_file": "mathlib4-lemma/Batch5/MathlibLemmaCompilableCompleteConditions/LinearAlgebra/Matrix/Gershgorin/4.lean",
+  "num_trials": 0,
+  "compilable_statement": "import Mathlib\n\n\nvariable {α β γ ι κ K R E F G M n m : Type*}\n\n--------------------------------------------------------------------------------\n-- Basic norm / metric / topological lemmas\n--------------------------------------------------------------------------------\n\nvariable [NormedField K]\nlemma closedBall_subset_closedBall_add {E : Type*} [PseudoMetricSpace E]\n    (x : E) {r s : ℝ} (hrs : r ≤ s) :\n    Metric.closedBall x r ⊆ Metric.closedBall x s := by\n  sorry\n",
+  "attempts": []
+}

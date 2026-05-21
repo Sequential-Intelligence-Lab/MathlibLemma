@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_strictAntiOn_Ioi {r : \u211d} (hr : r < 0) :\n    StrictAntiOn (fun x : \u211d => x ^ r) (Set.Ioi 0) := by\n  sorry\n", "prompt": null}

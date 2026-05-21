@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma resolventSet.nonempty_iff\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A] :\n    \u2200 a : A, (resolventSet R a).Nonempty \u2194 spectrum R a \u2260 Set.univ := by\n  intro a; sorry\n", "prompt": null}

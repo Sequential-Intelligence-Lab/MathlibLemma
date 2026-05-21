@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_sin_sq_mul (a b c : \u211d) :\n    \u222b x in a..b, Real.sin (c * x) ^ 2 =\n      (b - a) / 2 - (Real.sin (2 * c * b) - Real.sin (2 * c * a)) / (4 * c) := by\n  sorry\n", "prompt": null}

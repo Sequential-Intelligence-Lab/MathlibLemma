@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-\nInvariant and forward invariant sets\n-/\nlemma IsInvariant.comp_left {\u03c4 \u03c3 \u03b1} (\u03d5 : \u03c4 \u2192 \u03b1 \u2192 \u03b1) (\u03c8 : \u03c3 \u2192 \u03c4)\n    (s : Set \u03b1) (h : IsInvariant \u03d5 s) :\n    IsInvariant (fun t => \u03d5 (\u03c8 t)) s := by\n  sorry\n", "prompt": null}

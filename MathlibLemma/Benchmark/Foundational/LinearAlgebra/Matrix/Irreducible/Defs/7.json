@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Concatenating paths increases length additively. -/\nlemma Quiver.Path.length_comp'\n    {V : Type*} [Quiver V] {a b c : V}\n    (p\u2081 : Quiver.Path a b) (p\u2082 : Quiver.Path b c) :\n    (p\u2081.comp p\u2082).length = p\u2081.length + p\u2082.length := by\n  sorry\n", "prompt": null}

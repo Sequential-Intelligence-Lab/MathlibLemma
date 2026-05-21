@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.pow_strict_mono_on_pos (n : \u2115) (hn : 2 \u2264 n) :\n    StrictMonoOn (fun x : \u211d => x ^ n) {x | 0 < x} := by\n  sorry\n", "prompt": null}

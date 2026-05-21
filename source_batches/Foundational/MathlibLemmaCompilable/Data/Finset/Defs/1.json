@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.subset_antisymm {\u03b1} {s t : Finset \u03b1} : s \u2286 t \u2192 t \u2286 s \u2192 s = t := by\n  sorry\n", "prompt": null}

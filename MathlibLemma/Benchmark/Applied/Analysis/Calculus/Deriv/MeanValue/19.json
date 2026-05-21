@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma monotoneOn_of_deriv_nonneg_closure {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hfc : ContinuousOn f (Set.Icc a b))\n    (hfd : DifferentiableOn \u211d f (Set.Ioo a b))\n    (hf' : \u2200 x \u2208 Set.Ioo a b, 0 \u2264 deriv f x) :\n    MonotoneOn f (Set.Icc a b) := by\n  sorry\n", "prompt": null}

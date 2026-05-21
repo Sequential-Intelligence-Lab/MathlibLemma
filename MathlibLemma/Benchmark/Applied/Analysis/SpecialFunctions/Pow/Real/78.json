@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_monotoneOn_Icc {r : \u211d} (hr : 0 \u2264 r) :\n    MonotoneOn (fun x : \u211d => x ^ r) (Set.Icc 0 1) := by\n  sorry\n", "prompt": null}

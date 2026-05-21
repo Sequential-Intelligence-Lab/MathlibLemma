@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toLeft_image_inr {\u03b1 \u03b2} [DecidableEq (\u03b1 \u2295 \u03b2)] (t : Finset \u03b2) :\n    (t.image Sum.inr : Finset (\u03b1 \u2295 \u03b2)).toLeft = \u2205 := by\n  sorry\n", "prompt": null}

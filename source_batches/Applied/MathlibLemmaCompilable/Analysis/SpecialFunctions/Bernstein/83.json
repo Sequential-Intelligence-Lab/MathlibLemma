@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 84. A lemma about differentiability of Bernstein polynomials in `x`\nlemma differentiable_bernstein_in_x\n    (n k : \u2115) :\n    Differentiable \u211d fun x : \u211d =>\n      (n.choose k : \u211d) * x ^ k * (1 - x) ^ (n - k) := by\n  sorry\n", "prompt": null}

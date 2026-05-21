@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.differentiableWithinAt_exp {s : Set \u2102} {z : \u2102} :\n    DifferentiableWithinAt \u2102 Complex.exp s z := by\n  sorry\n", "prompt": null}

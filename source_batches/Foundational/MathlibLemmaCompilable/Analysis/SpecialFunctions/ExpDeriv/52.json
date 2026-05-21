@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_periodic_im :\n    Function.Periodic (fun z : \u2102 => Complex.exp z) (2 * Real.pi * Complex.I) := by\n  sorry\n", "prompt": null}

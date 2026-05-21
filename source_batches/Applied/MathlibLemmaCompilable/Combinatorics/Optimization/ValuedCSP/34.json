@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 \u03b9 \u03ba D C R S : Type*}\nvariable [DecidableEq \u03b1] [DecidableEq \u03b2]\n\n/-! ### Order / lattice related lemmas -/\nlemma Finset.card_product_eq_mul (s : Finset \u03b1) (t : Finset \u03b2) :\n    (s.product t).card = s.card * t.card := by\n  sorry\n", "prompt": null}

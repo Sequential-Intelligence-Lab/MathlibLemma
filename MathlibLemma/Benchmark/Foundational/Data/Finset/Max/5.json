@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_subset_antisymm {\u03b1} [LinearOrder \u03b1] {s t : Finset \u03b1}\n    (hs : s.Nonempty) (ht : t.Nonempty) (hst : s \u2286 t) (hts : t \u2286 s) :\n    s.min' hs = t.min' ht := by\n  sorry\n", "prompt": null}

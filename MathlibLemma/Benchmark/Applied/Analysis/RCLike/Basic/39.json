@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.re_pow_two (K : Type*) [RCLike K] (z : K) :\n    RCLike.re (z ^ 2) =\n      RCLike.re z * RCLike.re z - RCLike.im z * RCLike.im z := by\n  sorry\n", "prompt": null}

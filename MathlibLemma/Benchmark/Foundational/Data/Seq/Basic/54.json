@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 : Type _}\n\nopen Stream'\nopen Stream'.Seq\n\n/-\nLemmas about length, length', Terminates, TerminatedAt\n-/\nlemma Seq1.toSeq_length'\n    (s : Seq1 \u03b1) :\n    (Seq1.toSeq s).length' = (s.2 : Seq \u03b1).length' + 1 := by\n  sorry\n", "prompt": null}

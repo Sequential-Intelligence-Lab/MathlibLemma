@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The `map` of a probability measure under the identity is itself. -/\nlemma ProbabilityMeasure.map_id\n    {\u03a9 : Type*} [MeasurableSpace \u03a9]\n    (\u03bc : MeasureTheory.ProbabilityMeasure \u03a9) :\n    \u03bc.map (aemeasurable_id) = \u03bc := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_le_rpow_of_nonpos_exponent {x y z : \u211d}\n    (hx : 0 < x) (hxy : x \u2264 y) (hz : z \u2264 0) :\n    y ^ z \u2264 x ^ z := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 45. A lemma bounding the sup norm of Bernstein basis functions\nlemma bernstein_supNorm_le\n    (n : \u2115) :\n    \u2200 k : Fin (n+1),\n      \u2016bernstein n k\u2016 \u2264 1 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_one_right [Fintype n] [MulOneClass \u03b1] [AddCommMonoid \u03b1]\n    (v : n \u2192 \u03b1) :\n    v \u2b1d\u1d65 (fun _ => (1 : \u03b1)) = \u2211 i, v i := by\n  sorry\n", "prompt": null}

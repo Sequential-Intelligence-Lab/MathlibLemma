@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_nonempty_iff {\u03b1 \u03b2} {u : Finset (\u03b1 \u2295 \u03b2)} :\n    u.toRight.Nonempty \u2194 \u2203 b, Sum.inr b \u2208 u := by\n  sorry\n", "prompt": null}

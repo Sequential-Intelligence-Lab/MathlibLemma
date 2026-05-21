@@ -1,0 +1,22 @@
+import Mathlib
+
+
+variable {α β γ δ E F G ι ι' : Type*}
+variable {m : MeasurableSpace α} {mβ : MeasurableSpace β} {mγ : MeasurableSpace γ}
+variable {μ ν : MeasureTheory.Measure α} {ρ : MeasureTheory.Measure β}
+variable [NormedAddCommGroup E] [NormedAddCommGroup F] [NormedAddCommGroup G]
+variable [NormedSpace ℝ E] [NormedSpace ℝ F]
+variable [TopologicalSpace E] [TopologicalSpace F]
+variable [MeasureTheory.σFinite μ] [MeasureTheory.σFinite ν]
+variable {p q r : ℝ≥0∞} {qR : ℝ}
+variable {f g h : α → E} {k : α → F}
+
+/-! ### Scaling and linear maps with eLpNorm -/
+
+open MeasureTheory
+lemma MemLp_tsum_of_summable_eLpNorm
+    {fₙ : ℕ → α → E}
+    (hfₙ : ∀ n, MeasureTheory.AEStronglyMeasurable (fₙ n) μ)
+    (h_summable : Summable fun n => MeasureTheory.eLpNorm (fₙ n) p μ) :
+    MeasureTheory.MemLp (fun x => ∑' n, fₙ n x) p μ := by
+  sorry

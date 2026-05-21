@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Frequently_iff {\u03b1} {f : Filter \u03b1} {p : \u03b1 \u2192 Prop} :\n    (\u2203\u1da0 x in f, p x) \u2194 \u00ac \u2200\u1da0 x in f, \u00ac p x := by\n  sorry\n", "prompt": null}

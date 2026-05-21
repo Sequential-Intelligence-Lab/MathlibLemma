@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma derivWithin_pos_of_strictMonoOn {f : \u211d \u2192 \u211d} {D : Set \u211d}\n    (hmono : StrictMonoOn f D)\n    (hopen : IsOpen D)\n    (hfd : DifferentiableOn \u211d f D) :\n    \u2200 x \u2208 D, 0 \u2264 deriv f x := by\n  sorry\n", "prompt": null}

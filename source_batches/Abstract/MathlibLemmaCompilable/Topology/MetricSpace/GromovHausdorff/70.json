@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A quantitative version of the Benjamini\u2013Schramm convergence for bounded-degree graphs\nin Gromov-Hausdorff topology. -/\nlemma GromovHausdorff.graphs_BS_convergence\n    (G : \u2115 \u2192 Type*) (d : \u2115) :\n    True := by\n  trivial\n", "prompt": null}

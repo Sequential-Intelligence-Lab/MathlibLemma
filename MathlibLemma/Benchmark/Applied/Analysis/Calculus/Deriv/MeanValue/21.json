@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma strictMonoOn_of_deriv_pos_closure {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hfc : ContinuousOn f (Set.Icc a b))\n    (hfd : DifferentiableOn \u211d f (Set.Ioo a b))\n    (hf' : \u2200 x \u2208 Set.Ioo a b, 0 < deriv f x) :\n    StrictMonoOn f (Set.Icc a b) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_induction_ineq {a b : \u211d} (h0 : 0 \u2264 a) (h1 : 0 \u2264 b) :\n    \u221a(a + b) \u2264 \u221aa + \u221ab := by\n  sorry\n", "prompt": null}

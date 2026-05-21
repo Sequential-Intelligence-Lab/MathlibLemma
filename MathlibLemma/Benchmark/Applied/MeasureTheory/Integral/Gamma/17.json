@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Gaussian integral over `\u211d` for a power times exponential. -/\nlemma Real.integral_abs_rpow_mul_gaussian_univ\n    {q : \u211d} (hq : -1 < q) :\n    \u222b x : \u211d, |x| ^ q * Real.exp (-x ^ 2) =\n      Real.Gamma ((q + 1) / 2) := by\n  sorry\n", "prompt": null}

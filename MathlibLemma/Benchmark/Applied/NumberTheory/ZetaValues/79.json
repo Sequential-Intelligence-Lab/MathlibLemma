@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_zero_iff_const (f : \u211d \u2192 \u211d) :\n    (\u2203 k, f = bernoulliFun k) \u2192 (\u2200 x, deriv f x = 0) \u2192 \u2200 x, f x = f 0 := by\n  sorry\n", "prompt": null}

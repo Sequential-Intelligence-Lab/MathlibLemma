@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma convexOn_of_deriv_mono_Icc {f : \u211d \u2192 \u211d} {a b : \u211d}\n    (hf : ContinuousOn f (Set.Icc a b))\n    (hfd : DifferentiableOn \u211d f (Set.Ioo a b))\n    (hmono : MonotoneOn (fun x \u21a6 deriv f x) (Set.Ioo a b)) :\n    ConvexOn \u211d (Set.Icc a b) f := by\n  sorry\n", "prompt": null}

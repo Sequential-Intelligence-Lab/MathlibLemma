@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.castSucc_lt_iff {n : \u2115} {i j : Fin n} :\n    (Fin.castSucc i : Fin (n + 1)) < Fin.castSucc j \u2194 i < j := by\n  sorry\n", "prompt": null}

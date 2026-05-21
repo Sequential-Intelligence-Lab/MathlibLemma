@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.deriv_exp_neg :\n    deriv (fun z => Complex.exp (-z)) = fun z => -Complex.exp (-z) := by\n  sorry\n", "prompt": null}

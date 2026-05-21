@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.univ_fin_image_val (n : \u2115) :\n    (Finset.univ : Finset (Fin n)).image (fun i : Fin n => (i : \u2115)) = Finset.range n := by\n  sorry\n", "prompt": null}

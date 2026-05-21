@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.smul_mem_smul_iff'\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (c : R) (hc : IsUnit c) (r : R) :\n    c * r \u2208 spectrum R (algebraMap R A c * a) \u2194 r \u2208 spectrum R a := by\n  sorry\n", "prompt": null}

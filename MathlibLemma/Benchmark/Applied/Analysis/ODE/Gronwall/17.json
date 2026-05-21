@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma gronwallBound_continuous_x (\u03b4 K \u03b5 : \u211d) :\n    Continuous (fun x => gronwallBound \u03b4 K \u03b5 x) := by\n  sorry\n", "prompt": null}

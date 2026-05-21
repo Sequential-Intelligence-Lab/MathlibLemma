@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.isLittleO_log_exp_atTop :\n    Real.log =o[Filter.atTop] (fun x : \u211d => Real.exp x) := by\n  sorry\n", "prompt": null}

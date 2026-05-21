@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.ker_subset_ker {\u03b1} {f g : Filter \u03b1} (hfg : f \u2264 g) :\n    g.ker \u2286 f.ker := by\n  sorry\n", "prompt": null}

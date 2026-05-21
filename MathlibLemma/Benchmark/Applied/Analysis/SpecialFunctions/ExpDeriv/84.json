@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.hasDerivWithinAt_exp {s : Set \u211d} {x : \u211d} :\n    HasDerivWithinAt Real.exp (Real.exp x) s x := by\n  sorry\n", "prompt": null}

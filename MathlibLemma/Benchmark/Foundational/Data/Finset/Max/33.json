@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.min'_insert_of_ge {\u03b1} [LinearOrder \u03b1] {a : \u03b1} {s : Finset \u03b1}\n    (hs : s.Nonempty) (h : \u2200 x \u2208 s, a \u2264 x) :\n    (insert a s).min' (s.insert_nonempty a) = a := by\n  sorry\n", "prompt": null}

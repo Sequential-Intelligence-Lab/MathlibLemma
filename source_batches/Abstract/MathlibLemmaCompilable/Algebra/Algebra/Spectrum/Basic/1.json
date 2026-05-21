@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.finite_of_finiteDimensional\n    {R A : Type*} [Field R] [Ring A] [Algebra R A] [FiniteDimensional R A]\n    (a : A) :\n    (spectrum R a).Finite := by\n  sorry\n", "prompt": null}

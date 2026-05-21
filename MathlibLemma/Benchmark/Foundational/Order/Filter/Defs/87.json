@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.sprod_pure_pure {\u03b1 \u03b2} (a : \u03b1) (b : \u03b2) :\n    (pure a : Filter \u03b1) \u00d7\u02e2 (pure b : Filter \u03b2) =\n      pure (a, b) := by\n  sorry\n", "prompt": null}

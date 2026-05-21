@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.mk_add_mk (f g : CauSeq \u211a abs) :\n    Real.mk f + Real.mk g = Real.mk (f + g) := by\n  sorry\n", "prompt": null}

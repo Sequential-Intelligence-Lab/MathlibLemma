@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_log_one_plus (a b : \u211d) (h : \u2200 x \u2208 Set.Icc a b, -1 < x) :\n    \u222b x in a..b, Real.log (1 + x) =\n      (1 + b) * Real.log (1 + b) - (1 + a) * Real.log (1 + a) - (b - a) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.neg_mem_neg_iff'\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (r : R) :\n    -r \u2208 spectrum R (-a) \u2194 r \u2208 spectrum R a := by\n  sorry\n", "prompt": null}

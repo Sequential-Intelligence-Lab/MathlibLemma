@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_image_sumComm {\u03b1 \u03b2} (s : Finset \u03b1) (t : Finset \u03b2) :\n    (s.disjSum t).map (Equiv.sumComm _ _).toEmbedding =\n      t.disjSum s := by\n  sorry\n", "prompt": null}

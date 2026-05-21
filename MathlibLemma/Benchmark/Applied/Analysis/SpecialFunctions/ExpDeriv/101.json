@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.exp_eq_tsum (x : \u211d) :\n    Real.exp x = \u2211' n : \u2115, x ^ n / Nat.factorial n := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_pos_iff' {x : \u211d} :\n    0 < \u221ax \u2194 0 < x := by\n  sorry\n", "prompt": null}

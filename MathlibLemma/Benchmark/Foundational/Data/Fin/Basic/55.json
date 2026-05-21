@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.inf_univ_eq_zero {n : \u2115} [NeZero n] :\n    sInf (Set.univ : Set (Fin n)) = 0 := by\n  sorry\n", "prompt": null}

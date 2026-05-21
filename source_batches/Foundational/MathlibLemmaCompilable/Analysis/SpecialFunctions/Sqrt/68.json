@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_preimage_Ioi (s : Set \u211d) :\n    Real.sqrt \u207b\u00b9' (s \u2229 Set.Ioi 0) = {x | 0 < x \u2227 \u221ax \u2208 s} := by\n  sorry\n", "prompt": null}

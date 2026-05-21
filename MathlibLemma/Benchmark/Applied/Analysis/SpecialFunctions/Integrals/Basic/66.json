@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_pow_comp (a b : \u211d) (n : \u2115) :\n    \u222b x in a..b, (x^n)^2 = (b^(2*n + 1) - a^(2*n + 1)) / (2*n + 1) := by\n  sorry\n", "prompt": null}

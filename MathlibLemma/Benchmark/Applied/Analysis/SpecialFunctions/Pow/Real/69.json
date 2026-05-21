@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_mem_Ioi (x : \u211d) (hx : 0 < x) (y : \u211d) :\n    x ^ y \u2208 Set.Ioi 0 := by\n  sorry\n", "prompt": null}

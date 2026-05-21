@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.exp_bound_sq' (x y : \u211d) (h : \u2016y\u2016 \u2264 1) :\n    \u2016Real.exp (x + y)\u2016 \u2264 Real.exp x * Real.exp 1 := by\n  sorry\n", "prompt": null}

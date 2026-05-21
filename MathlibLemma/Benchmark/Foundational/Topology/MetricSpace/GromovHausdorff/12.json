@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Every closed and totally bounded subset of `GHSpace` is compact. -/\nlemma GromovHausdorff.compact_of_closed_totallyBounded\n    (s : Set GromovHausdorff.GHSpace)\n    (hs_closed : IsClosed s)\n    (hs_tb : TotallyBounded s) :\n    IsCompact s := by\n  sorry\n", "prompt": null}

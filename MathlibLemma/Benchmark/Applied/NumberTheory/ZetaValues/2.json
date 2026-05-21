@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_integral_Icc (k : \u2115) (a b : \u211d) (h : b - a = 1) (hk : k \u2260 0) :\n    \u222b x in a..b, bernoulliFun k x = 0 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.NeBot.nonempty_ker {\u03b1} {f : Filter \u03b1} [Filter.NeBot f] :\n    f.ker.Nonempty := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- If `f : \u211d \u2192 \u211d` is differentiable and its derivative is bounded, then `f` is Lipschitz. -/\nlemma Lipschitz_of_deriv_bounded'\n    {f : \u211d \u2192 \u211d}\n    (hf : Differentiable \u211d f)\n    (hderiv : \u2200 x, |deriv f x| \u2264 1) :\n    LipschitzWith 1 f := by\n  sorry\n", "prompt": null}

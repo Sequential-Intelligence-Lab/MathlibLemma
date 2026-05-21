@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.coe_ssubset_univ_iff {\u03b1} [Fintype \u03b1] {s : Finset \u03b1} :\n    (s : Set \u03b1) \u2282 (Set.univ : Set \u03b1) \u2194 s \u2282 (Finset.univ : Finset \u03b1) := by\n  sorry\n", "prompt": null}

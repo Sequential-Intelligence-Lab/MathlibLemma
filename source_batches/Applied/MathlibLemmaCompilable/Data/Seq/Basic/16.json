@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 : Type _}\n\nopen Stream'\nopen Stream'.Seq\n\n/-\nLemmas about length, length', Terminates, TerminatedAt\n-/\nlemma Seq.cons_injective_left {x y : \u03b1} {s t : Seq \u03b1}\n    (h : Seq.cons x s = Seq.cons y t) :\n    x = y := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma gronwallBound_nonneg {\u03b4 K \u03b5 x : \u211d} (h\u03b4 : 0 \u2264 \u03b4) (h\u03b5 : 0 \u2264 \u03b5) (hKx : 0 \u2264 K * x) :\n    0 \u2264 gronwallBound \u03b4 K \u03b5 x := by\n  sorry\n", "prompt": null}

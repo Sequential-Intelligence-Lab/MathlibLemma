@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_series_summable (z : \u2102) :\n    Summable fun n : \u2115 => z ^ n / Nat.factorial n := by\n  sorry\n", "prompt": null}

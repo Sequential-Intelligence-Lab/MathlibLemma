@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.dvd_of_gcd_eq_one_right {a b c : \u2124} (hab : Int.gcd a b = 1)\n    (h : b \u2223 a * c) : b \u2223 c := by\n  sorry\n", "prompt": null}

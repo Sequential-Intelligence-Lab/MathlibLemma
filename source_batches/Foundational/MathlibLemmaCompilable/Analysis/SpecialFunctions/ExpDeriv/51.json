@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_injective_on_strip :\n    Set.InjOn Complex.exp {z : \u2102 | z.im \u2208 Set.Ioc (-Real.pi) Real.pi} := by\n  sorry\n", "prompt": null}

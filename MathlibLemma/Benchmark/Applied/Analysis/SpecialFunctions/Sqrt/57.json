@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_mul_sq (x y : \u211d) :\n    \u221a(x ^ 2 * y) = |x| * \u221ay := by\n  sorry\n", "prompt": null}

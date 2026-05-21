@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma derivWithin_id_singleton\n    (x : \u211d) :\n    derivWithin (fun y : \u211d => y) ({x} : Set \u211d) x = (0 : \u211d) := by\n  sorry\n", "prompt": null}

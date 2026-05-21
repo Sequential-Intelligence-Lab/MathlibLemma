@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_log_abs_of_neg {a b : \u211d} (ha : a < 0) (hb : b < 0) :\n    \u222b x in a..b, Real.log (-x) =\n      (-b) * Real.log (-b) - (-a) * Real.log (-a) - (b - a) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_ssubset_iff_right {\u03b1 \u03b2} {s : Finset \u03b1} {t\u2081 t\u2082 : Finset \u03b2} :\n    s.disjSum t\u2081 \u2282 s.disjSum t\u2082 \u2194 t\u2081 \u2282 t\u2082 := by\n  sorry\n", "prompt": null}

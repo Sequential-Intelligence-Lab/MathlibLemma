@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b9 \u03ba : Type*}\n\nopen Set Filter Bornology\nlemma Bornology.isBounded_range_finite [Bornology \u03b1]\n    {f : \u03b2 \u2192 \u03b1} (hfin : (Set.range f).Finite) :\n    IsBounded (Set.range f) := by\n  sorry\n", "prompt": null}

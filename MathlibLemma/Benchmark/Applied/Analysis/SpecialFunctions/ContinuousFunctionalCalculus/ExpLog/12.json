@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma CFC.log_commute_of_commute\n  {A : Type*} [NormedRing A] [StarRing A] [NormedAlgebra \u211d A]\n  [ContinuousFunctionalCalculus \u211d A IsSelfAdjoint]\n  {a b : A} (h : a * b = b * a) :\n  CFC.log a * CFC.log b = CFC.log b * CFC.log a := by\n  sorry\n", "prompt": null}

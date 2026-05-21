@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma isClosed_range_sqrt :\n    IsClosed (Set.range Real.sqrt) := by\n  sorry\n", "prompt": null}

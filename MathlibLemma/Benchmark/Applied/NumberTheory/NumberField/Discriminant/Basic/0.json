@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The discriminant of `\u211a` as a number field is `1`. -/\nlemma discr_rat : (NumberField.discr \u211a) = (1 : \u2124) := by\n  sorry\n", "prompt": null}

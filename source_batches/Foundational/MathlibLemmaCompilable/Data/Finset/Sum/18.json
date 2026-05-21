@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_biUnion_left {\u03b1 \u03b2 \u03b3} [DecidableEq (\u03b1 \u2295 \u03b2)]\n    (f : \u03b3 \u2192 Finset \u03b1) (s : Finset \u03b3) (t : Finset \u03b2) :\n    (s.biUnion fun i => (f i).disjSum t) =\n      (s.biUnion fun i => (f i).map .inl) \u222a t.map .inr := by\n  sorry\n", "prompt": null}

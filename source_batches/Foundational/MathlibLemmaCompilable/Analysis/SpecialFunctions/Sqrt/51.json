@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_mem_closure_image_Ici (x : \u211d) :\n    \u221ax \u2208 closure (Real.sqrt '' Set.Ici 0) := by\n  sorry\n", "prompt": null}

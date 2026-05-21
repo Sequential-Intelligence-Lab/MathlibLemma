@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_nat_rpow_inv_of_lt_two {p : \u211d} (hp : 1 < p) :\n    Summable fun n : \u2115 => ((n + 1 : \u211d) ^ p)\u207b\u00b9 := by\n  sorry\n", "prompt": null}

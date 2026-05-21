@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_map_inf {\u03b1} {f g : \u03b1 \u2192 \u211d} :\n    (fun x => \u221a(min (f x) (g x))) = fun x => min (\u221a(f x)) (\u221a(g x)) := by\n  sorry\n", "prompt": null}

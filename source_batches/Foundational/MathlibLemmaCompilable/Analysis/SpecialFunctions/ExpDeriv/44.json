@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.hasDerivAt_exp_im (x : \u211d) :\n    HasDerivAt (fun t : \u211d => Complex.exp (Complex.I * t)) (Complex.I * Complex.exp (Complex.I * x)) x := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.analyticWithinAt_exp {s : Set \u211d} {x : \u211d} :\n    AnalyticWithinAt \u211d Real.exp s x := by\n  sorry\n", "prompt": null}

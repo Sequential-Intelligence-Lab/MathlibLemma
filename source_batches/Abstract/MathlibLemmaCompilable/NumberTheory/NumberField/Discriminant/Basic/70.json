@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A lemma asserting that any number field with discriminant `1` is isomorphic to `\u211a`. -/\nlemma isRat_of_discr_eq_one\n    (K : Type*) [Field K] [NumberField K]\n    (h : NumberField.discr K = 1) :\n    Nonempty (K \u2243\u2090[\u211a] \u211a) := by\n  sorry\n", "prompt": null}

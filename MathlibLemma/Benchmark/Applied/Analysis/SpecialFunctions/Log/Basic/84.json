@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_real_toNNReal (x : \u211d) (hx : 0 \u2264 x) :\n    Real.log (Real.toNNReal x) = Real.log x := by\n  sorry\n", "prompt": null}

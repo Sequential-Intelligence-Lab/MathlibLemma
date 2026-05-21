@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_npow (x : \u211d) (n : \u2115) :\n    Real.log (Nat.iterate (fun y => y * x) n 1) =\n      Real.log (x ^ n) := by\n  sorry\n", "prompt": null}

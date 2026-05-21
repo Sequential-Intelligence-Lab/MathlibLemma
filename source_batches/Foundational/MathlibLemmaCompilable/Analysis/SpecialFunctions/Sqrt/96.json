@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_monotone :\n    Monotone Real.sqrt := by\n  sorry\n", "prompt": null}

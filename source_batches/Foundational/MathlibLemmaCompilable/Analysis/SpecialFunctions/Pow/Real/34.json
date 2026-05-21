@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_natCast_lt_rpow_natCast {x : \u211d} (hx : 1 < x) {m n : \u2115} (hmn : m < n) :\n    x ^ (m : \u211d) < x ^ (n : \u211d) := by\n  sorry\n", "prompt": null}

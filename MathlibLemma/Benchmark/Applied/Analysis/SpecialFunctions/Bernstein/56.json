@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 57. A lemma comparing gauge distances for nested convex sets\nlemma gauge_le_of_subset\n    {E : Type*} [AddCommGroup E] [Module \u211d E] [TopologicalSpace E]\n    {U V : Set E} (hUV : U \u2286 V) :\n    \u2200 x, gauge V x \u2264 gauge U x := by\n  sorry\n", "prompt": null}

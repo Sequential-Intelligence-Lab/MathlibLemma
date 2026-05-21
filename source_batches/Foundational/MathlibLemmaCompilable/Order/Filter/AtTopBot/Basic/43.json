@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.atTop_comp_strictMono_nat {f : \u2115 \u2192 \u2115}\n    (hf : StrictMono f) :\n    Filter.comap f Filter.atTop = Filter.atTop := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,23 @@
+import Mathlib
+
+
+variable {𝕜 B B' F M M' : Type*} {E : B → Type*} {E₁ E₂ : B → Type*}
+variable {EB : Type*} {EM : Type*} {HB : Type*} {HM : Type*}
+variable {IB : ModelWithCorners 𝕜 EB HB} {IM : ModelWithCorners 𝕜 EM HM}
+variable {n : WithTop ℕ∞}
+
+open scoped Manifold Bundle Topology ContDiff
+-- 77. Smoothness of horizontal lift for a given connection (formal)
+lemma Bundle.contMDiff_horizontal_lift_connection
+    [NontriviallyNormedField 𝕜]
+    [TopologicalSpace B]
+    [ChartedSpace HB B] [IsManifold IB (⊤ : WithTop ℕ∞) B]
+    [NormedAddCommGroup F] [NormedSpace 𝕜 F]
+    (E : B → Type*) [∀ x, TopologicalSpace (E x)]
+    [TopologicalSpace (TotalSpace F E)]
+    [FiberBundle F E] [VectorBundle 𝕜 F E]
+    [ContMDiffVectorBundle (⊤ : WithTop ℕ∞) F E IB]
+    (∇ : Connection 𝕜 F E) :
+    ContMDiff IB.tangent (IB.prod 𝓘(𝕜, F)) ⊤
+      (fun v : Tangent B ↦ ∇.horizontalLift v) := by
+  sorry

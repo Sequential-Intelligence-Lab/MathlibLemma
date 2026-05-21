@@ -1,0 +1,98 @@
+{
+  "candidate_roots": [
+    "mathlib4-lemma/Batch1/MathlibLemmaCompilable",
+    "mathlib4-lemma/Batch2/MathlibLemmaCompilable"
+  ],
+  "mathlib_root": "mathlib4-lemma/.lake/packages/mathlib/Mathlib",
+  "sample_size": null,
+  "random_seed": 0,
+  "num_candidate_files_seen": 3106,
+  "num_candidates_analyzed": 3106,
+  "num_candidates_skipped_missing_seed": 0,
+  "aggregate": {
+    "num_candidates": 3106,
+    "true_seed_summary": {
+      "namespace_jaccard": {
+        "count": 3106,
+        "mean": 0.19114668640391935,
+        "median": 0.14285714285714285
+      },
+      "namespace_precision": {
+        "count": 3106,
+        "mean": 0.84374865851041,
+        "median": 1.0
+      },
+      "typeclass_f1": {
+        "count": 3106,
+        "mean": 0.1203529528202011,
+        "median": 0.05714285714285715
+      },
+      "typeclass_jaccard": {
+        "count": 3106,
+        "mean": 0.07468811705793199,
+        "median": 0.029411764705882353
+      },
+      "typeclass_precision": {
+        "count": 3106,
+        "mean": 0.8961697045888933,
+        "median": 1.0
+      },
+      "name_token_jaccard": {
+        "count": 3106,
+        "mean": 0.43386929036478294,
+        "median": 0.4
+      },
+      "name_char3_cosine": {
+        "count": 3106,
+        "mean": 0.5521774342959654,
+        "median": 0.5720775535473553
+      }
+    },
+    "random_control_summary": {
+      "namespace_jaccard": {
+        "count": 3106,
+        "mean": 0.032623701126337314,
+        "median": 0.0
+      },
+      "namespace_precision": {
+        "count": 3106,
+        "mean": 0.3271195535522644,
+        "median": 0.0
+      },
+      "typeclass_f1": {
+        "count": 3106,
+        "mean": 0.03061393946708551,
+        "median": 0.0
+      },
+      "typeclass_jaccard": {
+        "count": 3106,
+        "mean": 0.020657267856072345,
+        "median": 0.0
+      },
+      "typeclass_precision": {
+        "count": 3106,
+        "mean": 0.5098739441141245,
+        "median": 0.5
+      },
+      "name_token_jaccard": {
+        "count": 3106,
+        "mean": 0.09601725575097546,
+        "median": 0.1
+      },
+      "name_char3_cosine": {
+        "count": 3106,
+        "mean": 0.14500206672205723,
+        "median": 0.11903198364276169
+      }
+    },
+    "true_seed_beats_random_count": {
+      "namespace_jaccard": 1996,
+      "namespace_precision": 1786,
+      "typeclass_f1": 1520,
+      "typeclass_jaccard": 1520,
+      "typeclass_precision": 1446,
+      "name_token_jaccard": 2856,
+      "name_char3_cosine": 2901
+    }
+  }
+}

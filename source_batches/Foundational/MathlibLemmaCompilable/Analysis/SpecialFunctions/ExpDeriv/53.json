@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_eq_exp_iff_eq_add_period (z w : \u2102) :\n    Complex.exp z = Complex.exp w \u2194 \u2203 k : \u2124, z = w + (2 * Real.pi * Complex.I) * k := by\n  sorry\n", "prompt": null}

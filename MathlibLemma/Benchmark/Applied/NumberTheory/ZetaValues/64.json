@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulli_even_values_nonzero (k : \u2115) (hk : k \u2260 0) :\n    bernoulli (2*k) \u2260 0 := by\n  sorry\n", "prompt": null}

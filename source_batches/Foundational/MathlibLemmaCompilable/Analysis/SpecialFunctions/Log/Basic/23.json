@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_lt_log_of_abs_lt_abs {x y : \u211d}\n    (hx : 0 < |x|) (hy : 0 < |y|) (hxy : |x| < |y|) :\n    Real.log |x| < Real.log |y| := by\n  sorry\n", "prompt": null}

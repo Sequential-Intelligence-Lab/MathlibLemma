@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.image_isUnit_sub_eq_empty\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (r : R) (h : IsUnit (algebraMap R A r - a)) :\n    spectrum R a \u2229 {r} = \u2205 := by\n  sorry\n", "prompt": null}

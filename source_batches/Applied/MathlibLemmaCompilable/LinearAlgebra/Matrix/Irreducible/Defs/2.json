@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- In a finite strongly connected quiver, every vertex lies on a directed cycle. -/\nlemma Quiver.IsSStronglyConnected.exists_cycle_through\n    {V : Type*} [Quiver V] [Fintype V] (h : Quiver.IsSStronglyConnected V) (v : V) :\n    \u2203 p : Quiver.Path v v, 0 < p.length := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_kroneckerMul {R m n m' n'} [Field R]\n    [Fintype m] [Fintype n] [Fintype m'] [Fintype n']\n    (A : Matrix m n R) (B : Matrix m' n' R) :\n    (Matrix.kronecker A B).rank = A.rank * B.rank := by\n  sorry\n", "prompt": null}

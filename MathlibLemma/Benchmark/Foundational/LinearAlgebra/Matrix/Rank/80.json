@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Matrix.rank_eq_rank_of_vecMul_eq\n    {R m n} [CommRing R] [Fintype n]\n    (A B : Matrix m n R)\n    (h : \u2200 v, A.mulVec v = B.mulVec v) :\n    A.rank = B.rank := by\n  sorry\n", "prompt": null}

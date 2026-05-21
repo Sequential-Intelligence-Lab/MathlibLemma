@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_sub_sq (x y : \u211d) (hxy : y \u2264 x) :\n    \u221a(x - y) ^ 2 = x - y := by\n  sorry\n", "prompt": null}

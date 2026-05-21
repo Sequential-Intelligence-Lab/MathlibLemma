@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.atBot_eq_iInf_principal_int :\n    (Filter.atBot : Filter \u2124) = \u2a05 N : \u2124, Filter.principal {n | n \u2264 N} := by\n  sorry\n", "prompt": null}

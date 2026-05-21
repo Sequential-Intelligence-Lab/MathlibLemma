@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.exists_val_eq {n : \u2115} (k : \u2115) (hk : k < n) : \u2203 i : Fin n, i.val = k := by\n  sorry\n", "prompt": null}

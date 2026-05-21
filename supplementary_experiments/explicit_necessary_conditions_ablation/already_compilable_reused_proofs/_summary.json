@@ -1,0 +1,220 @@
+{
+  "run": "run_20260329_191859_seed_0",
+  "kind": "already_compilable_reused_proofs",
+  "total_already_compilable_seen": 42,
+  "reused_count": 42,
+  "missing_count": 0,
+  "missing": [],
+  "results": [
+    {
+      "path": "Data/Fintype/Basic/1.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/1.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/11.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/11.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/12.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/12.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/13.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/13.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/14.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/14.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/18.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/18.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/22.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/22.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/25.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/25.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/32.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/32.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/33.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fifth5/Data/Fintype/Basic/33.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/36.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/36.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/38.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/38.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/39.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/39.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/43.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/43.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/45.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/45.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/46.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/46.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/47.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fifth5/Data/Fintype/Basic/47.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/48.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/48.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/50.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fifth5/Data/Fintype/Basic/50.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/51.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/51.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/55.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_second10/Data/Fintype/Basic/55.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/56.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/56.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/57.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/57.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/58.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/58.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/59.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fifth5/Data/Fintype/Basic/59.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/60.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/60.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/65.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/65.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/67.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/67.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/69.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/69.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/70.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_first10/Data/Fintype/Basic/70.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/71.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/71.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/72.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/72.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/73.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/73.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/75.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/75.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/77.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_third10/Data/Fintype/Basic/77.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/80.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/80.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/83.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/83.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/85.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/85.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/86.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fifth5/Data/Fintype/Basic/86.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/88.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/88.lean"
+    },
+    {
+      "path": "Data/Fintype/Basic/90.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedCompleteConditionsManualAlreadyCompilable/run_20260329_191859_seed_0_fourth10/Data/Fintype/Basic/90.lean"
+    },
+    {
+      "path": "Data/Matrix/Diagonal/34.lean",
+      "status": "reused_proof",
+      "source": "mathlib4-lemma/Batch1/MathlibLemmaProvedOriginalSeed0ExistingManual/Data/Matrix/Diagonal/34.lean"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_geometric_of_abs_lt_one (r : \u211d) (hr : |r| < 1) :\n    Summable fun n : \u2115 => r ^ n := by\n  sorry\n", "prompt": null}

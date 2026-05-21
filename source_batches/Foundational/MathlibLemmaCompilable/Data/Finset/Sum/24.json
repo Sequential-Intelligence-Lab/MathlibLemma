@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_nonempty_iff {\u03b1 \u03b2} {s : Finset \u03b1} {t : Finset \u03b2} :\n    (s.disjSum t).Nonempty \u2194 s.Nonempty \u2228 t.Nonempty := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma pow_coprime_periodic {M : Type*} [Monoid M] {x : M} {m n k : \u2115}\n    (hm : x ^ m = 1) (hk : Nat.Coprime m k) :\n    x ^ (m * k + n) = x ^ n := by\n  sorry\n", "prompt": null}

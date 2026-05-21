@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.univ_filter_false {\u03b1 : Type*} [Fintype \u03b1] :\n    (Finset.univ.filter fun _ : \u03b1 => False) = \u2205 := by\n  sorry\n", "prompt": null}

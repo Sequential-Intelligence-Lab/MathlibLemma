@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_inv_intCast (x : \u211d) (n : \u2124) :\n    x ^ (n\u207b\u00b9 : \u211d) = (x ^ (1 : \u211d)) ^ (n\u207b\u00b9 : \u211d) := by\n  sorry\n", "prompt": null}

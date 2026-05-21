@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_hasFDerivAt_real (x : \u2102) :\n    HasFDerivAt Complex.exp (Complex.exp x \u2022 (1 : \u2102 \u2192L[\u211d] \u2102)) x := by\n  sorry\n", "prompt": null}

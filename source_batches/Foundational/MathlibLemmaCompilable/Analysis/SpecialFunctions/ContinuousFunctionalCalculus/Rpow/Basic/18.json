@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma CFC.continuous_rpow_right {A} [PartialOrder A] [Ring A] [StarRing A] [TopologicalSpace A]\n    [StarOrderedRing A] [Algebra \u211d A]\n    [ContinuousFunctionalCalculus \u211d A IsSelfAdjoint] [NonnegSpectrumClass \u211d A]\n    (a : A) : Continuous fun y : \u211d => CFC.rpow a y := by\n  sorry\n", "prompt": null}

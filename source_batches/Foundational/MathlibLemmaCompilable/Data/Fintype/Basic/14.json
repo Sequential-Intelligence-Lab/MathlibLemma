@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.univ_fin_product_univ_fin (m n : \u2115) :\n    (Finset.univ : Finset (Fin m \u00d7 Fin n)) =\n      (Finset.univ : Finset (Fin m)).product (Finset.univ : Finset (Fin n)) := by\n  sorry\n", "prompt": null}

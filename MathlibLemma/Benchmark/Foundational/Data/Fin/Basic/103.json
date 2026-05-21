@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.cast_mono {m n : \u2115} (h : m \u2264 n) :\n    (Fin.castLE h : Fin m \u2192 Fin n) = fun i => \u27e8i.val, Nat.lt_of_lt_of_le i.isLt h\u27e9 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_pow_mul_comm\n    {R : Type*} [CommSemiring R]\n    {M : Type*} [AddCommMonoid M] [Module R M] [Module.Free R M] [Module.Finite R M]\n    (f : M \u2192\u2097[R] M) (n : \u2115) :\n    LinearMap.trace R M (f ^ (n + 1)) =\n      LinearMap.trace R M (f ^ n * f) := by\n  sorry\n", "prompt": null}

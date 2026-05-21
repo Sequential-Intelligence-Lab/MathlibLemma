@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Strict positivity of `klFun` away from 1. -/\nlemma InformationTheory.klFun_pos_of_ne_one {x : \u211d} (hx : 0 < x) (hne : x \u2260 1) :\n    0 < InformationTheory.klFun x := by\n  sorry\n", "prompt": null}

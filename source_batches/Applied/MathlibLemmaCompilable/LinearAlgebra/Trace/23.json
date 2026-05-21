@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_eq_trace_of_eq_on_submodule_top\n    {R : Type*} [CommSemiring R]\n    {M : Type*} [AddCommMonoid M] [Module R M]\n    (f g : M \u2192\u2097[R] M)\n    (h : \u2200 x, f x = g x) :\n    LinearMap.trace R M f = LinearMap.trace R M g := by\n  sorry\n", "prompt": null}

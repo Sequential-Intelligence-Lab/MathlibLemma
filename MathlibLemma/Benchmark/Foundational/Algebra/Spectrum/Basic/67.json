@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_iff\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    {a b : A} :\n    spectrum R a \u2286 spectrum R b \u2194\n      \u2200 r : R, IsUnit (algebraMap R A r - b) \u2192 IsUnit (algebraMap R A r - a) := by\n  sorry\n", "prompt": null}

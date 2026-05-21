@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_preimage_closedBall (R : \u211d) :\n    Complex.exp \u207b\u00b9' Metric.closedBall (0 : \u2102) R =\n      {z : \u2102 | Real.exp z.re \u2264 R} := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.mem_of_minpoly_dvd\n    {R A : Type*} [Field R] [Ring A] [Algebra R A] [FiniteDimensional R A]\n    (a : A) (r : R)\n    (h : (Polynomial.X - Polynomial.C r) \u2223 minpoly R a) :\n    r \u2208 spectrum R a := by\n  sorry\n", "prompt": null}

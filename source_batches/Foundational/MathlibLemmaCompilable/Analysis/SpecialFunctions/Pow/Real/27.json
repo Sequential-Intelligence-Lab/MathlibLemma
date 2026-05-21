@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_eq_iff_eq_log {x y z : \u211d} (hx : 0 < x) (hy : 0 < y) :\n    x ^ z = y \u2194 z * log x = log y := by\n  sorry\n", "prompt": null}

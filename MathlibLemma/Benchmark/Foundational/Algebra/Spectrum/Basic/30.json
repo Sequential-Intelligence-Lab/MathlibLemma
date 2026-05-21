@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.eq_of_eq_on_resolventSet\n    {R A : Type*} [CommSemiring R] [Ring A] [Algebra R A]\n    {a b : A}\n    (h : \u2200 r : R, r \u2208 resolventSet R a \u2194 r \u2208 resolventSet R b) :\n    spectrum R a = spectrum R b := by\n  sorry\n", "prompt": null}

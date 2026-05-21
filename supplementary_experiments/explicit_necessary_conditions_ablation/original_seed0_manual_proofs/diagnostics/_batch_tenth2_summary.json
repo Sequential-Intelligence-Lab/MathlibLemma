@@ -1,0 +1,16 @@
+{
+  "batch_name": "tenth2",
+  "batch_size": 2,
+  "results": [
+    {
+      "path": "Data/Matrix/Diagonal/87.lean",
+      "status": "proved",
+      "reason": null
+    },
+    {
+      "path": "Data/Matrix/Diagonal/88.lean",
+      "status": "proved",
+      "reason": null
+    }
+  ]
+}

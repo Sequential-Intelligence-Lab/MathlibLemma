@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_succ_le_of_forall {s : Finset \u2115} (hs : s.Nonempty) {k : \u2115}\n    (h : \u2200 n \u2208 s, n \u2264 k) :\n    s.max' hs \u2264 k := by\n  sorry\n", "prompt": null}

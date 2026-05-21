@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_log_abs_of_pos {a b : \u211d} (ha : 0 < a) (hb : 0 < b) :\n    \u222b x in a..b, Real.log x = b * Real.log b - a * Real.log a - (b - a) := by\n  sorry\n", "prompt": null}

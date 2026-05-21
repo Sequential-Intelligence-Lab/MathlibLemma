@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma derivWithin_eq_deriv_of_isOpen {f : \u211d \u2192 \u211d} {s : Set \u211d} {x : \u211d}\n    (hs : IsOpen s) (hx : x \u2208 s)\n    (hfd : HasDerivWithinAt f (deriv f x) s x) :\n    derivWithin f s x = deriv f x := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_real_adjoint_eq_trace\n    {M : Type*} [NormedAddCommGroup M] [InnerProductSpace \u211d M]\n    [FiniteDimensional \u211d M]\n    (f : M \u2192\u2097[\u211d] M) :\n    LinearMap.trace \u211d M f.adjoint = LinearMap.trace \u211d M f := by\n  sorry\n", "prompt": null}

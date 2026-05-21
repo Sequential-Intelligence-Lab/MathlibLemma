@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.ssubset_trans_right {\u03b1} {s t u : Finset \u03b1}\n    (h\u2081 : s \u2286 t) (h\u2082 : t \u2282 u) : s \u2282 u := by\n  sorry\n", "prompt": null}

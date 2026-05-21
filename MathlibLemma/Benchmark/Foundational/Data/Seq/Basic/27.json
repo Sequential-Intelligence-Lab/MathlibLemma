@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 : Type _}\n\nopen Stream'\nopen Stream'.Seq\n\n/-\nLemmas about length, length', Terminates, TerminatedAt\n-/\nlemma Seq.drop_eq_self_of_le_zero\n    (s : Seq \u03b1) {n : \u2115} (h : n = 0) :\n    s.drop n = s := by\n  sorry\n", "prompt": null}

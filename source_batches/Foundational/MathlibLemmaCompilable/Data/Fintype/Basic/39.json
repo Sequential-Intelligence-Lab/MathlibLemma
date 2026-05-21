@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.image_univ_eq_range (f : \u2115 \u2192 \u2115) (n : \u2115)\n    (hf : \u2200 i < n, f i < n) (hinj : Set.InjOn f {i | i < n}) :\n    (Finset.univ : Finset (Fin n)).image (fun i : Fin n => Fin.mk (f i) (hf i i.2)) =\n      Finset.univ := by\n  sorry\n", "prompt": null}

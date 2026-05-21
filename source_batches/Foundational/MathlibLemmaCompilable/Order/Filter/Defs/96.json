@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.curry_eq_seq_map {\u03b1 \u03b2}\n    (f : Filter \u03b1) (g : Filter \u03b2) :\n    Filter.curry f g =\n      Filter.seq (Filter.map Prod.mk f) g := by\n  sorry\n", "prompt": null}

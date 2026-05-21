@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_div (x : \u211d) (y z : \u211d) :\n    x ^ (y / z) = x ^ (y * z\u207b\u00b9) := by\n  sorry\n", "prompt": null}

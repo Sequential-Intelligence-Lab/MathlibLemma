@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.gcdB_pos_of_pos_right (x y : \u2115) (hy : 0 < y) :\n    Nat.gcdB x y \u2265 0 := by\n  sorry\n", "prompt": null}

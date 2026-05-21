@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.map_atTop_le_iff {\u03b1 \u03b2}\n    [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2264 \u00b7)]\n    {f : \u03b1 \u2192 \u03b2} {l : Filter \u03b2} :\n    Filter.map f Filter.atTop \u2264 l \u2194\n      \u2200 s \u2208 l, \u2203 a, \u2200 b \u2265 a, f b \u2208 s := by\n  sorry\n", "prompt": null}

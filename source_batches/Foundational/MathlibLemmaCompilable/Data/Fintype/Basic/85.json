@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.card_univ_sum {\u03b1 \u03b2 : Type*} [Fintype \u03b1] [Fintype \u03b2] :\n    (Finset.univ : Finset (\u03b1 \u2295 \u03b2)).card =\n      (Finset.univ : Finset \u03b1).card + (Finset.univ : Finset \u03b2).card := by\n  sorry\n", "prompt": null}

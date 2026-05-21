@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.continuousAt_log_abs {x : \u211d} (hx : x \u2260 0) :\n    ContinuousAt (fun t => Real.log |t|) x := by\n  sorry\n", "prompt": null}

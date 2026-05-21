@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_odd_comp_sq {f : \u211d \u2192 \u211d} (hf : Function.Odd f) :\n    Function.Even (fun x => \u221a(f x ^ 2)) := by\n  sorry\n", "prompt": null}

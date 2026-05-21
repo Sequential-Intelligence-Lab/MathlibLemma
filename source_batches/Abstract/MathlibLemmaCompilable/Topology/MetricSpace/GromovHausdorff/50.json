@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- In `GHSpace`, closed balls are totally bounded. -/\nlemma GromovHausdorff.totallyBounded_closedBall\n    (p : GromovHausdorff.GHSpace) (r : \u211d) :\n    TotallyBounded (Metric.closedBall p r) := by\n  sorry\n", "prompt": null}

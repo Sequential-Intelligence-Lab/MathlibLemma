@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma hasSum_zeta_nat_continuous (k : \u2115) (hk : k \u2260 0) :\n    Continuous (fun x : \u211d =>\n      \u2211' n : \u2115, 1 / (n : \u211d)^(2*k) * Real.cos (2*Real.pi*n*x)) := by\n  sorry\n", "prompt": null}

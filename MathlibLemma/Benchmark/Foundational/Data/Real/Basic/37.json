@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.ringEquivCauchy_symm_apply\n    (x : CauSeq.Completion.Cauchy (abs : \u211a \u2192 \u211a)) :\n    Real.ringEquivCauchy.symm x = Real.ofCauchy x := by\n  sorry\n", "prompt": null}

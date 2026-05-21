@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_inv_two (x : \u211d) (hx : 0 \u2264 x) : x ^ (2\u207b\u00b9 : \u211d) = \u221ax := by\n  sorry\n", "prompt": null}

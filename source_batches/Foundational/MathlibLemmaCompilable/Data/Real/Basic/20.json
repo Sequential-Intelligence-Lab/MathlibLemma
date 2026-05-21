@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.mk_const_nat (n : \u2115) :\n    Real.mk (CauSeq.const abs n) = (n : \u211d) := by\n  sorry\n", "prompt": null}

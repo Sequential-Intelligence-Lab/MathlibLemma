@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.sub_mem_sub_iff\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (r s : R) :\n    r - s \u2208 spectrum R (a - algebraMap R A s) \u2194 r \u2208 spectrum R a := by\n  sorry\n", "prompt": null}

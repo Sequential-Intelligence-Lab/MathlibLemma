@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_exp_neg_mul_sq (a b c : \u211d) :\n    IntervalIntegrable (fun x : \u211d => Real.exp (-c * x^2)) volume a b := by\n  sorry\n", "prompt": null}

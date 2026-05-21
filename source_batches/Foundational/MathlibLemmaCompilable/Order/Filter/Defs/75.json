@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Tendsto.const {\u03b1 \u03b2}\n    {l\u2081 : Filter \u03b1} {l\u2082 : Filter \u03b2} (b : \u03b2) :\n    Filter.Tendsto (fun _ : \u03b1 => b) l\u2081 (pure b) := by\n  sorry\n", "prompt": null}

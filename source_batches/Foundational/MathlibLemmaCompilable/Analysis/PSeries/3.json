@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma SuccDiffBounded_of_le {C D : \u2115} {u : \u2115 \u2192 \u2115}\n    (hC : SuccDiffBounded C u) (hCD : C \u2264 D) :\n    SuccDiffBounded D u := by\n  sorry\n", "prompt": null}

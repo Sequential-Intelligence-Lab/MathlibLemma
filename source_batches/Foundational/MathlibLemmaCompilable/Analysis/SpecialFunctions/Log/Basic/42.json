@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_nat_factorial (n : \u2115) :\n    Real.log (Nat.factorial n : \u211d) =\n      (Nat.factorization (Nat.factorial n)).sum\n        (fun p t => t * Real.log p) := by\n  sorry\n", "prompt": null}

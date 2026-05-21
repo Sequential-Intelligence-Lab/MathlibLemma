@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 : Type _}\n\nopen Stream'\nopen Stream'.Seq\n\n/-\nLemmas about length, length', Terminates, TerminatedAt\n-/\nlemma Seq.drop_take_le\n    (s : Seq \u03b1) {n m : \u2115} (hmn : m \u2264 n) :\n    (s.take n).drop m = (s.drop m).take (n - m) := by\n  sorry\n", "prompt": null}

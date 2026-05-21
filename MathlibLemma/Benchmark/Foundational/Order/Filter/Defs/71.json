@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Tendsto.eventually_eq {\u03b1 \u03b2} {l\u2081 : Filter \u03b1} {l\u2082 : Filter \u03b2}\n    {f g : \u03b1 \u2192 \u03b2} (h : Filter.Tendsto f l\u2081 l\u2082)\n    (hg : g =\u1da0[l\u2081] f) :\n    Filter.Tendsto g l\u2081 l\u2082 := by\n  sorry\n", "prompt": null}

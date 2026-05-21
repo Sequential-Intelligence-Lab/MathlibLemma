@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_eq_toRight_iff {\u03b1 \u03b2} {u v : Finset (\u03b1 \u2295 \u03b2)} :\n    u.toRight = v.toRight \u2194 \u2200 b, .inr b \u2208 u \u2194 .inr b \u2208 v := by\n  sorry\n", "prompt": null}

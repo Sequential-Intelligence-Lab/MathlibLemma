@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_comp_mul {f : \u211d \u2192 \u211d} {g : \u211d \u2192 \u211d} {x : \u211d}\n    (hf : HasDerivAt f (deriv f (g x)) (g x))\n    (hg : HasDerivAt g (deriv g x) x) :\n    HasDerivAt (fun t => f (g t)) (deriv f (g x) * deriv g x) x := by\n  sorry\n", "prompt": null}

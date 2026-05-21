@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_multiset (s : Multiset \u03b1) [DecidableEq \u03b1] :\n    Fintype.card {x // x \u2208 s} = s.toFinset.card := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_eq_iff_forall_le {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1}\n    (hs : s.Nonempty) {a : \u03b1} :\n    s.max' hs = a \u2194 a \u2208 s \u2227 \u2200 b \u2208 s, b \u2264 a := by\n  sorry\n", "prompt": null}
