@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.sum_arith_mean_le_sup\n    (w z : \u03b9 \u2192 \u211d) (hs : s.Nonempty)\n    (hw : \u2200 i \u2208 s, 0 \u2264 w i) (hw' : \u2211 i \u2208 s, w i = 1)\n    (hz : \u2200 i \u2208 s, 0 \u2264 z i) :\n    \u2211 i \u2208 s, w i * z i \u2264 s.sup' hs z := by\n  sorry\n", "prompt": null}

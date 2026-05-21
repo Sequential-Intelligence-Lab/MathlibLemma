@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.gcdB_add_right (x y z : \u2115) :\n    Nat.gcdB x (y + z * x) = Nat.gcdB x y := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_surjective_le {\u03b1 \u03b2 : Type*} [Fintype \u03b1] [Fintype \u03b2]\n    (f : \u03b1 \u2192 \u03b2) (hf : Function.Surjective f) :\n    Fintype.card \u03b2 \u2264 Fintype.card \u03b1 := by\n  classical\n  sorry\n", "prompt": null}

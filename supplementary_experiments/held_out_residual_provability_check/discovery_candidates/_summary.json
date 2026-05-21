@@ -1,0 +1,12 @@
+{
+  "stage": "generate",
+  "counts": {
+    "success": 1
+  },
+  "results": [
+    {
+      "topic": "LinearAlgebra/Matrix/Gershgorin.lean",
+      "status": "success"
+    }
+  ]
+}

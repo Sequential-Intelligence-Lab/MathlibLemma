@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.cauchy_sub_ratCast (x : \u211d) (q : \u211a) :\n    (x - q : \u211d).cauchy = x.cauchy - q := by\n  sorry\n", "prompt": null}

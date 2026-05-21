@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma isDiag_iff [Zero \u03b1] [DecidableEq n] (A : Matrix n n \u03b1) :\n    Matrix.IsDiag A \u2194 \u2200 i j, i \u2260 j \u2192 A i j = 0 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_max_le (a b : \u211d) (f g : \u211d \u2192 \u211d)\n    (hf : IntervalIntegrable f volume a b)\n    (hg : IntervalIntegrable g volume a b)\n    (hfg : \u2200 x \u2208 Set.Icc a b, f x \u2264 g x) :\n    \u222b x in a..b, f x \u2264 \u222b x in a..b, g x := by\n  sorry\n", "prompt": null}

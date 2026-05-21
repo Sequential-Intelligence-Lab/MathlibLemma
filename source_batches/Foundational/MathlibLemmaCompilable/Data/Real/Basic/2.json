@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.cauchy_injective : Function.Injective (fun x : \u211d => x.cauchy) := by\n  sorry\n", "prompt": null}

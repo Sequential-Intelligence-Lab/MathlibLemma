@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.Tendsto.map_left {\u03b1 \u03b2 \u03b3}\n    {l\u2081 : Filter \u03b1} {l\u2082 : Filter \u03b2} {f : \u03b1 \u2192 \u03b2} {g : \u03b2 \u2192 \u03b3}\n    (h : Filter.Tendsto f l\u2081 l\u2082) :\n    Filter.Tendsto (fun x => g (f x)) l\u2081 (Filter.map g l\u2082) := by\n  sorry\n", "prompt": null}

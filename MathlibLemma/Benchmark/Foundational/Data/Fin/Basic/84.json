@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.add_right_cancel {n : \u2115} {i j k : Fin n} (h : i + k = j + k) : i = j := by\n  sorry\n", "prompt": null}

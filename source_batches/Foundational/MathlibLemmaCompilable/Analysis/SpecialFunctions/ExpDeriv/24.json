@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.tendsto_exp_atTop_real :\n    Filter.Tendsto (fun x : \u211d => Real.exp x) Filter.atTop Filter.atTop := by\n  sorry\n", "prompt": null}

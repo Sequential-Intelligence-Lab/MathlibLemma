@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 1. A version of Bernstein probability for arbitrary `x : \u211d` restricted to `[0,1]` range\nlemma bernstein_sum_eq_one_of_mem_Icc (n : \u2115) {x : \u211d} (hx : x \u2208 Set.Icc (0 : \u211d) 1) :\n    (\u2211 k : Fin (n + 1), (bernstein n k \u27e8x, hx\u27e9 : \u211d)) = 1 := by\n  sorry\n", "prompt": null}

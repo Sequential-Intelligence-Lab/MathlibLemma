@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_L2_norm (k : \u2115) :\n    \u222b x in 0..1, (bernoulliFun k x)^2 =\n      \u2211' n : \u2124, \u2016bernoulliFourierCoeff k n\u2016^2 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.frequently_atTop_iff_forall_ge {\u03b1}\n    [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2264 \u00b7)]\n    {p : \u03b1 \u2192 Prop} :\n    (\u2203\u1da0 a in Filter.atTop, p a) \u2194\n      \u2200 a\u2080, \u2203 a \u2265 a\u2080, p a := by\n  sorry\n", "prompt": null}

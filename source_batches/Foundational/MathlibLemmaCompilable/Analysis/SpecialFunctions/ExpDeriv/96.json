@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.exp_surjective_on_Icc (a b : \u211d) :\n    Set.SurjOn Real.exp (Set.Icc a b) (Set.Icc (Real.exp a) (Real.exp b)) := by\n  sorry\n", "prompt": null}

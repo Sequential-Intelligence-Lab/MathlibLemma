@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_ne_zero' {x : \u211d} (hx : 0 < x) :\n    \u221ax \u2260 0 := by\n  sorry\n", "prompt": null}

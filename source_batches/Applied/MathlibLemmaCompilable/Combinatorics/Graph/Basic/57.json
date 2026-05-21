@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.loopSet_eq_incidenceSet_of_all_loops {G : Graph \u03b1 \u03b2} (x : \u03b1)\n    (h : \u2200 e, G.Inc e x \u2192 G.IsLoopAt e x) :\n    G.loopSet x = G.incidenceSet x := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_sub_left [Fintype m] [NonUnitalNonAssocRing \u03b1]\n    (u v w : m \u2192 \u03b1) :\n    (u - v) \u2b1d\u1d65 w = u \u2b1d\u1d65 w - v \u2b1d\u1d65 w := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_add_lt_log_add {x y z : \u211d}\n    (hx : 0 < x) (hy : 0 < y) (hz : 0 < z) (hxy : x < y) :\n    Real.log (x + z) < Real.log (y + z) := by\n  sorry\n", "prompt": null}

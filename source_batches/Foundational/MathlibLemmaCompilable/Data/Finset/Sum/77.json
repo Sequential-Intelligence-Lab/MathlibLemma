@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma toRight_fold_add {\u03b1 \u03b2} [DecidableEq (\u03b1 \u2295 \u03b2)]\n    [AddCommMonoid \u03b2] (u : Finset (\u03b1 \u2295 \u03b2)) :\n    (u.toRight).sum (fun b => b) =\n      u.sum (fun x => match x with | .inl _ => 0 | .inr b => b) := by\n  sorry\n", "prompt": null}

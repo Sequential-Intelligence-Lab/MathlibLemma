@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_sin_add (a b c : \u211d) :\n    \u222b x in a..b, Real.sin (x + c) = Real.cos (a + c) - Real.cos (b + c) := by\n  sorry\n", "prompt": null}

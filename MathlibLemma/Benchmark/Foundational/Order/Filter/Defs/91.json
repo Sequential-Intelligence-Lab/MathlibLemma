@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.IsBounded.map {\u03b1 \u03b2} {r : \u03b2 \u2192 \u03b2 \u2192 Prop}\n    (f : Filter \u03b1) (g : \u03b1 \u2192 \u03b2)\n    (hb : Filter.IsBounded (fun x y => r (g x) (g y)) f) :\n    Filter.IsBounded r (Filter.map g f) := by\n  sorry\n", "prompt": null}

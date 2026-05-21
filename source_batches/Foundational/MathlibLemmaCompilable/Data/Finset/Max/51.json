@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.card_filter_gt_min'_succ {\u03b1} [LinearOrder \u03b1] [DecidableEq \u03b1]\n    {s : Finset \u03b1} (hs : s.Nonempty) :\n    (s.filter fun x \u21a6 s.min' hs < x).card + 1 = s.card := by\n  sorry\n", "prompt": null}

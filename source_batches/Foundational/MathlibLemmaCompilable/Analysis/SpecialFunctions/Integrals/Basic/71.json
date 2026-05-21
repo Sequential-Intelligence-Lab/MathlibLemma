@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_tan (a b : \u211d) (h : \u2200 x \u2208 Set.Icc a b, Real.cos x \u2260 0) :\n    \u222b x in a..b, Real.tan x = -Real.log |Real.cos b| + Real.log |Real.cos a| := by\n  sorry\n", "prompt": null}

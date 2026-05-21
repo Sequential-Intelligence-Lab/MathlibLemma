@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.mem_of_isEigenvalue\n    {R A : Type*} [Field R] [Ring A] [Algebra R A]\n    {a : A} {v : A} {r : R}\n    (hv : v \u2260 0)\n    (h : a * v = algebraMap R A r * v) :\n    r \u2208 spectrum R a := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_nat_rpow_iff' {p : \u211d} :\n    Summable (fun n : \u2115 => (n : \u211d) ^ p) \u2194 p < -1 := by\n  sorry\n", "prompt": null}

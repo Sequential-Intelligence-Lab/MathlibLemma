@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.mk_neg_mk (f : CauSeq \u211a abs) :\n    -Real.mk f = Real.mk (-f) := by\n  sorry\n", "prompt": null}

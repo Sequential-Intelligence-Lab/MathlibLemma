@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_uniformContinuousOn_compact {s : Set \u2102}\n    (hs : IsCompact s) :\n    UniformContinuousOn Complex.exp s := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fintype.card_pi_fin {n : \u2115} (\u03b1 : Fin n \u2192 Type*)\n    [\u2200 i, Fintype (\u03b1 i)] :\n    Fintype.card (\u2200 i, \u03b1 i) = \u220f i, Fintype.card (\u03b1 i) := by\n  sorry\n", "prompt": null}

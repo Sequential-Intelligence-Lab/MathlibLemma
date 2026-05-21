@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.atTop_isBoundedUnder_lt_iff_nat {f : \u2115 \u2192 \u2115} :\n    (Filter.atTop.IsBoundedUnder (\u00b7 < \u00b7) f) \u2194 \u2203 M, \u2200 n, f n < M := by\n  sorry\n", "prompt": null}

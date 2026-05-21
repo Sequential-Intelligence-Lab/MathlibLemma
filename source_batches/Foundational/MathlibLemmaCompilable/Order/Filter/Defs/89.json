@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.pi_le_iff {\u03b9 : Type*} {\u03b1 : \u03b9 \u2192 Type*}\n    (F : \u2200 i, Filter (\u03b1 i)) (G : Filter (\u2200 i, \u03b1 i)) :\n    G \u2264 Filter.pi F \u2194 \u2200 i, Filter.map (fun f : (\u2200 i, \u03b1 i) => f i) G \u2264 F i := by\n  sorry\n", "prompt": null}

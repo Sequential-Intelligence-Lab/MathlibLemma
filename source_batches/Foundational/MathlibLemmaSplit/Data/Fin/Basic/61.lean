@@ -1,0 +1,7 @@
+import Mathlib
+
+lemma Fin.induction_on' {n : ℕ} {P : Fin (n + 1) → Prop}
+    (h0 : P 0)
+    (hs : ∀ i : Fin (n + 1), P i → i.succ ≤ Fin.last n → P i.succ) :
+    ∀ i, P i := by
+  sorry

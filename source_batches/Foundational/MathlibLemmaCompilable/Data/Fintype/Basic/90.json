@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.univ_filter_card {\u03b1 : Type*} [Fintype \u03b1]\n    (p : \u03b1 \u2192 Prop) [DecidablePred p] :\n    (Finset.univ.filter fun x : \u03b1 => p x).card =\n      Fintype.card {x // p x} := by\n  sorry\n", "prompt": null}

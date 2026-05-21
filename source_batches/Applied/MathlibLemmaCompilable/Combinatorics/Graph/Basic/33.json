@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.IsLink.sym2_ends_unique {G : Graph \u03b1 \u03b2}\n    (h : G.IsLink e x y) (h' : G.IsLink e z w) :\n    s(x, y) = s(z, w) \u2227 s(z, w) = s(x, y) := by\n  sorry\n", "prompt": null}

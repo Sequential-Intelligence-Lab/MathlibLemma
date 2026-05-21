@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_le_sqrt_of_le' {x y : \u211d} (hx : 0 \u2264 x) (hy : 0 \u2264 y) (hxy : x \u2264 y) :\n    \u221ax \u2264 \u221ay := by\n  sorry\n", "prompt": null}

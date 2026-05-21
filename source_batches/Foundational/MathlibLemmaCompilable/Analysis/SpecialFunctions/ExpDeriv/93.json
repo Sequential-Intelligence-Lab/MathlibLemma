@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.deriv_exp_neg :\n    deriv (fun t => Real.exp (-t)) = fun t => -Real.exp (-t) := by\n  sorry\n", "prompt": null}

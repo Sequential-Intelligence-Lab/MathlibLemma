@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.strict_convexOn_rpow {p : \u211d} (hp1 : 1 < p) :\n    StrictConvexOn \u211d (Set.Ici (0 : \u211d)) (fun x => x ^ p) := by\n  sorry\n", "prompt": null}

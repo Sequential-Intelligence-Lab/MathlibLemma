@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_comp_pow_two :\n    Real.sqrt \u2218 (fun x : \u211d => x ^ 2) = fun x => |x| := by\n  sorry\n", "prompt": null}

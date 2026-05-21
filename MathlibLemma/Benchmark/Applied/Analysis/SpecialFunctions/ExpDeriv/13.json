@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.analyticAt_exp_const_mul {c : \u2102} {z : \u2102} :\n    AnalyticAt \u2102 (fun w => Complex.exp (c * w)) z := by\n  sorry\n", "prompt": null}

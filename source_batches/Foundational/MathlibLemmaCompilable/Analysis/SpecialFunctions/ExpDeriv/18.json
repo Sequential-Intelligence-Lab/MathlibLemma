@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.analyticOn_iterate_exp (n : \u2115) :\n    AnalyticOn \u2102 (fun z => (fun w => Complex.exp w)^[n] z) univ := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.cauchy_natCast_inj {m n : \u2115} :\n    (m : \u211d).cauchy = n \u2194 m = n := by\n  sorry\n", "prompt": null}

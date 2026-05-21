@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.exists_mem_of_ssubset {\u03b1} {s t : Finset \u03b1}\n    (h : s \u2282 t) : \u2203 a, a \u2208 t \u2227 a \u2209 s := by\n  sorry\n", "prompt": null}

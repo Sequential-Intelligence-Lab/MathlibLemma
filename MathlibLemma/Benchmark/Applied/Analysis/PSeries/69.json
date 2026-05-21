@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.not_summable_one_div_natCast_from (k : \u2115) :\n    \u00ac Summable fun n : \u2115 => 1 / (n + k : \u211d) := by\n  sorry\n", "prompt": null}

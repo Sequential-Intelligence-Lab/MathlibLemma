@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.bot_sets {\u03b1} :\n    (\u22a5 : Filter \u03b1).sets = {s : Set \u03b1 | True} := by\n  sorry\n", "prompt": null}

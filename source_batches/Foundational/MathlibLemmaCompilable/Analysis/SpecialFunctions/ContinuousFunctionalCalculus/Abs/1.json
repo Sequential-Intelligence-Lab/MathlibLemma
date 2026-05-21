@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma CFC.abs_sub (\ud835\udd5c A : Type*) {a b : A} : True := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.convexOn_nnnorm_rpow {p : \u211d} (hp1 : 1 \u2264 p) :\n    ConvexOn \u211d (Set.univ : Set (\u211d \u2192L[\u211d] \u211d)) fun f =>\n      \u2016f\u2016 ^ p := by\n  sorry\n", "prompt": null}

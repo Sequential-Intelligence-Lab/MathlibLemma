@@ -1,0 +1,15 @@
+{
+  "batch": "ninth10_remaining_from_original_existing",
+  "paths": [
+    { "path": "Data/Matrix/Diagonal/76.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/78.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/79.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/80.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/81.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/82.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/83.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/84.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/85.lean", "status": "proved" },
+    { "path": "Data/Matrix/Diagonal/86.lean", "status": "proved" }
+  ]
+}

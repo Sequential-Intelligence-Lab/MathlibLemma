@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.analyticOn_exp_mul {f : \u2102 \u2192 \u2102} {s : Set \u2102}\n    (hf : AnalyticOn \u2102 f s) :\n    AnalyticOn \u2102 (fun z => Complex.exp (f z) * f z) s := by\n  sorry\n", "prompt": null}

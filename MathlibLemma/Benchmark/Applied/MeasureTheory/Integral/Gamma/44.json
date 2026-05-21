@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Expression of `Gamma (1/2)` by the Gaussian integral. -/\nlemma Real.Gamma_one_half_eq_gaussian :\n    Real.Gamma (1 / 2 : \u211d) =\n      \u222b x : \u211d, Real.exp (-x ^ 2) := by\n  sorry\n", "prompt": null}

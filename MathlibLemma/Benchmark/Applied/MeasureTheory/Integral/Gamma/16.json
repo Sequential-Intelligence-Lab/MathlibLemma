@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Explicit expression of the integral of a power times a Gaussian on `(0,\u221e)`. -/\nlemma Real.integral_rpow_mul_gaussian_Ioi\n    {q : \u211d} (hq : -1 < q) :\n    \u222b x in Set.Ioi (0 : \u211d), x ^ q * Real.exp (-x ^ 2) =\n      (1 / 2) * Real.Gamma ((q + 1) / 2) := by\n  sorry\n", "prompt": null}

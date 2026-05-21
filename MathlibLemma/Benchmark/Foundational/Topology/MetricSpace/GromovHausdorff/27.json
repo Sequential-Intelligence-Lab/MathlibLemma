@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The range of the Kuratowski embedding of a compact metric space is compact. -/\nlemma kuratowskiEmbedding_isCompact_range\n    (X : Type*) [MetricSpace X] [CompactSpace X] :\n    IsCompact (Set.range (kuratowskiEmbedding X)) := by\n  sorry\n", "prompt": null}

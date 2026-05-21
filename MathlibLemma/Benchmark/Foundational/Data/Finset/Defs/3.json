@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.not_ssubset_self {\u03b1} (s : Finset \u03b1) : \u00ac s \u2282 s := by\n  sorry\n", "prompt": null}

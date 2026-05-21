@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.forall_coe_iff {\u03b1} (s : Finset \u03b1) (p : \u03b1 \u2192 Prop) :\n    (\u2200 x : s, p x) \u2194 \u2200 a \u2208 s, p a := by\n  sorry\n", "prompt": null}

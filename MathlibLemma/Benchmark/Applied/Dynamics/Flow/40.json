@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-\nInvariant and forward invariant sets\n-/\nlemma Flow.fromIter_orbit_eq {\u03b1} [TopologicalSpace \u03b1]\n    (g : \u03b1 \u2192 \u03b1) (hg : Continuous g) (x : \u03b1) :\n    (Flow.orbit (Flow.fromIter (\u03b1:=\u03b1) hg) x) = {y | \u2203 n, g^[n] x = y} := by\n  sorry\n", "prompt": null}

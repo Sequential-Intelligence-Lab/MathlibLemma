@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The total mass of the sum of two finite measures is the sum of their masses. -/\nlemma FiniteMeasure.mass_add\n    {\u03a9 : Type*} [MeasurableSpace \u03a9]\n    (\u03bc \u03bd : MeasureTheory.FiniteMeasure \u03a9) :\n    (\u03bc + \u03bd).mass = \u03bc.mass + \u03bd.mass := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_add_eq_one_iff {x y : \u211d} (hx : 0 < x) (hx1 : x \u2260 1) :\n    x ^ y + x ^ (-y) = 2 \u2194 y = 0 := by\n  sorry\n", "prompt": null}

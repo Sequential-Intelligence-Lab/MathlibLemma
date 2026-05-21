@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.not_summable_one_div_int_add_rpow_le_one (a : \u211d) {s : \u211d} (hs : s \u2264 1) :\n    \u00ac Summable (fun n : \u2124 => 1 / |n + a| ^ s) := by\n  sorry\n", "prompt": null}

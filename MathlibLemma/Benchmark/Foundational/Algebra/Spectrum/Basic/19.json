@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.disjoint_resolventSet\n    {R A : Type*} [CommSemiring R] [Ring A] [Algebra R A]\n    (a : A) :\n    Disjoint (spectrum R a) (resolventSet R a) := by\n  sorry\n", "prompt": null}

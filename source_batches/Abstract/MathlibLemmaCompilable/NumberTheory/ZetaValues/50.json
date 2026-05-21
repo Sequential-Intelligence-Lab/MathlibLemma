@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_isPoly (k : \u2115) :\n    \u2203 p : Polynomial \u211d, \u2200 x, bernoulliFun k x = p.eval x := by\n  sorry\n", "prompt": null}

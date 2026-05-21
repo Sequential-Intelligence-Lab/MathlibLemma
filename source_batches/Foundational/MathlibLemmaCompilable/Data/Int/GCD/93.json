@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcd_mul_right_cancel {a b c : \u2124} (hc : c \u2260 0) :\n    Int.gcd (a * c) (b * c) = |c| * Int.gcd a b := by\n  sorry\n", "prompt": null}

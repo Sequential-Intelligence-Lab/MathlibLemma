@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_pow_on_unit_interval (n : \u2115) :\n    \u222b x in (0 : \u211d)..1, x^n = 1 / (n + 1) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_id_on_interval\n    (a b : \u211d) :\n    derivWithin (fun x : \u211d => x) (Set.Icc a b) =\n      fun _ => (1 : \u211d) := by\n  sorry\n", "prompt": null}

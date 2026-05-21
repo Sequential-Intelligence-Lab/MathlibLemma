@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- If `f : \u211d \u2192 \u211d` is convex and differentiable, then its derivative is monotone. -/\nlemma monotone_deriv_of_convex\n    {f : \u211d \u2192 \u211d}\n    (hconv : Convex \u211d (Set.univ : Set \u211d))\n    (hf : Differentiable \u211d f) :\n    Monotone (deriv f) := by\n  sorry\n", "prompt": null}

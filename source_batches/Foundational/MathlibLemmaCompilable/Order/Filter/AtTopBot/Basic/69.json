@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.eventually_atBot_of_subset {\u03b1}\n    [Preorder \u03b1] [IsDirected \u03b1 (\u00b7 \u2265 \u00b7)]\n    {s t : Set \u03b1}\n    (hst : s \u2286 t)\n    (hs : s \u2208 (Filter.atBot : Filter \u03b1)) :\n    t \u2208 (Filter.atBot : Filter \u03b1) := by\n  sorry\n", "prompt": null}

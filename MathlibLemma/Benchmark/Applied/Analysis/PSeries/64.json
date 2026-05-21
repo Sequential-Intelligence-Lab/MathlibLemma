@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.summable_one_div_nat_rpow_from {p : \u211d} (hp : 1 < p) (k : \u2115) :\n    Summable fun n : \u2115 => 1 / (n + k : \u211d) ^ p := by\n  sorry\n", "prompt": null}

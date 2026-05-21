@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.subset_image_subtype_val {\u03b1} (s : Finset \u03b1) :\n    s \u2286 (s : Set \u03b1).toFinset := by\n  sorry\n", "prompt": null}

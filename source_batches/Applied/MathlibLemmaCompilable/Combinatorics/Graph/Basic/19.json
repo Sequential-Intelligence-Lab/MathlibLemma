@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.IsLoopAt.of_inc_unique {G : Graph \u03b1 \u03b2}\n    (hx : G.Inc e x)\n    (huniq : \u2200 z, G.Inc e z \u2192 z = x) :\n    G.IsLoopAt e x := by\n  sorry\n", "prompt": null}

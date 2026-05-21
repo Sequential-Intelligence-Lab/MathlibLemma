@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.ssubset_of_injective_image {\u03b1 \u03b2} [DecidableEq \u03b1] [DecidableEq \u03b2]\n    {f : \u03b1 \u2192 \u03b2} (hf : Function.Injective f)\n    {s t : Finset \u03b1} (h : s.image f \u2282 t.image f) : s \u2282 t := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_piecewise_two (a b c : \u211d) :\n    \u222b x in a..b, (if x \u2264 c then (1 : \u211d) else 0) =\n      max (min b c) a - a := by\n  sorry\n", "prompt": null}

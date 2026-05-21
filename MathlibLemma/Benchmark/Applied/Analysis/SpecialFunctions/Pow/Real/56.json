@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_log (x : \u211d) (hx : 0 < x) : (Real.exp 1) ^ log x = x := by\n  sorry\n", "prompt": null}

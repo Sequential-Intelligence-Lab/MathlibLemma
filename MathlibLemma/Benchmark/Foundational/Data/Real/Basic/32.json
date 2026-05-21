@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.ofCauchy_injective :\n    Function.Injective (fun x : CauSeq.Completion.Cauchy (abs : \u211a \u2192 \u211a) => (\u27e8x\u27e9 : \u211d)) := by\n  sorry\n", "prompt": null}

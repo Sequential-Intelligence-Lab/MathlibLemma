@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_abs_pos {x : \u211d} (hx : |x| > 1) :\n    0 < Real.log |x| := by\n  sorry\n", "prompt": null}

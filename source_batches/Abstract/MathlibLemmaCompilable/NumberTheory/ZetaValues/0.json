@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_add_int (k : \u2115) (x : \u211d) (m : \u2124) :\n    bernoulliFun k (x + m) =\n      (bernoulliFun k x + (ite (k = 1) (m : \u211d) 0)) := by\n  sorry\n", "prompt": null}

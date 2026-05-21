@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_div_self (x : \u211d) (hx : 0 < x) :\n    \u221ax / \u221ax = 1 := by\n  sorry\n", "prompt": null}

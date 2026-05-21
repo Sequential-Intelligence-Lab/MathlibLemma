@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.inv_eq_iff_eq_inv {x y : \u211d} (hx : x \u2260 0) (hy : y \u2260 0) :\n    x\u207b\u00b9 = y\u207b\u00b9 \u2194 x = y := by\n  sorry\n", "prompt": null}

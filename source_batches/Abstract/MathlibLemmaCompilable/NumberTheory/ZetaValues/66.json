@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_measurable (k : \u2115) :\n    Measurable (fun x : \u211d => bernoulliFun k x) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.tendsto_comp_atTop_nat {\u03b1}\n    {f : \u2115 \u2192 \u2115} {g : \u2115 \u2192 \u03b1} {l : Filter \u03b1}\n    (hf : StrictMono f)\n    (hg : Filter.Tendsto g Filter.atTop l) :\n    Filter.Tendsto (fun n => g (f n)) Filter.atTop l := by\n  sorry\n", "prompt": null}

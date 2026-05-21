@@ -1,0 +1,5 @@
+import Mathlib
+
+lemma diagonal_isSymm [Zero α] [DecidableEq n] (d : n → α) :
+    Matrix.IsSymm (Matrix.diagonal d) := by
+  sorry

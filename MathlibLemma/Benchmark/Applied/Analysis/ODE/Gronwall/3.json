@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma gronwallBound_mono_in_x_of_nonnegK {\u03b4 K \u03b5 x\u2081 x\u2082 : \u211d} (hK : 0 \u2264 K) (hx : x\u2081 \u2264 x\u2082)\n    (h\u03b4 : 0 \u2264 \u03b4) (h\u03b5 : 0 \u2264 \u03b5) :\n    gronwallBound \u03b4 K \u03b5 x\u2081 \u2264 gronwallBound \u03b4 K \u03b5 x\u2082 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_natCast_mul (m n : \u2115) (hm : m \u2260 0) (hn : n \u2260 0) :\n    Real.log (m * n : \u211d) = Real.log (m : \u211d) + Real.log (n : \u211d) := by\n  sorry\n", "prompt": null}

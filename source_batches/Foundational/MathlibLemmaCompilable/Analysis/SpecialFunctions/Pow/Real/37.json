@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_natCast_strictMono_of_gt_one {x : \u211d} (hx : 1 < x) :\n    StrictMono fun n : \u2115 => x ^ (n : \u211d) := by\n  sorry\n", "prompt": null}

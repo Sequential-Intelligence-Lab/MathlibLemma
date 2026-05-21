@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_map_mul {E : Type*} [NormedAddCommGroup E] [NormedSpace \u2102 E]\n    (f : E \u2192 \u2102) (x : E) :\n    Complex.exp (f x) = (fun z => Complex.exp z) (f x) := by\n  sorry\n", "prompt": null}

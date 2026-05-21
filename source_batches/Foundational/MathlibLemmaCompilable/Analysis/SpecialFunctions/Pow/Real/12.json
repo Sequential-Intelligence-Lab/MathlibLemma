@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_abs_self {x y : \u211d} (hx : 0 \u2264 x) :\n    |x| ^ y = x ^ y := by\n  sorry\n", "prompt": null}

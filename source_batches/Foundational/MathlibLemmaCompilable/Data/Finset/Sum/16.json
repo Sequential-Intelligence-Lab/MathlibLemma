@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_image_inl {\u03b1 \u03b2} [DecidableEq (\u03b1 \u2295 \u03b2)] (s : Finset \u03b1) (t : Finset \u03b2) :\n    (s.image Sum.inl) \u222a (t.image Sum.inr) = s.disjSum t := by\n  sorry\n", "prompt": null}

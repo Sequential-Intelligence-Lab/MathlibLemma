@@ -1,0 +1,361 @@
+{
+  "stage": "judge",
+  "counts": {
+    "wrong": 11,
+    "correct": 77
+  },
+  "results": [
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/0.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/1.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/10.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/11.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/12.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/13.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/14.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/15.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/16.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/17.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/18.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/19.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/2.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/20.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/21.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/22.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/23.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/24.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/25.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/26.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/27.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/28.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/29.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/3.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/30.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/31.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/32.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/33.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/34.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/35.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/36.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/37.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/38.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/39.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/4.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/40.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/41.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/42.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/43.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/44.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/45.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/46.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/47.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/48.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/49.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/5.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/50.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/51.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/52.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/53.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/54.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/55.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/56.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/57.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/58.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/59.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/6.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/60.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/61.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/62.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/63.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/64.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/65.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/66.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/67.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/68.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/69.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/7.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/70.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/71.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/72.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/73.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/74.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/75.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/76.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/77.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/78.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/79.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/8.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/80.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/81.lean",
+      "status": "wrong"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/82.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/83.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/84.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/85.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/86.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/87.lean",
+      "status": "correct"
+    },
+    {
+      "file": "LinearAlgebra/Matrix/Gershgorin/9.lean",
+      "status": "correct"
+    }
+  ]
+}

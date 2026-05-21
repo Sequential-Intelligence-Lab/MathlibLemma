@@ -1,0 +1,10 @@
+import Mathlib
+
+
+/-! ### Brainstormed lemmas about `moment` -/
+lemma cgf_zero_of_mgf_one
+    {Ω : Type*} {m : MeasurableSpace Ω}
+    {μ : Measure Ω} {X : Ω → ℝ} {t : ℝ}
+    (h : ProbabilityTheory.mgf X μ t = 1) :
+    ProbabilityTheory.cgf X μ t = 0 := by
+  sorry

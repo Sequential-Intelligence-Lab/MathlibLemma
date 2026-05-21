@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.mem_of_eq_inter_left {\u03b1} (f : Filter \u03b1) {s t u : Set \u03b1}\n    (h : s \u2229 t = u) (hu : u \u2208 f) :\n    s \u2229 t \u2208 f := by\n  sorry\n", "prompt": null}

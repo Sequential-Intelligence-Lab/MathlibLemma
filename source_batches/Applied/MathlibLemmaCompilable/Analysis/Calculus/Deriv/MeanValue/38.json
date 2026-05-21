@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma hasDerivAt_eq_zero_of_const_on_open {f : \u211d \u2192 \u211d} {s : Set \u211d} {x : \u211d}\n    (hs : IsOpen s) (hx : x \u2208 s) (hconst : \u2200 y \u2208 s, f y = f x) :\n    HasDerivAt f 0 x := by\n  sorry\n", "prompt": null}

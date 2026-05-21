@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b9 \u03ba : Type*}\n\nopen Set Filter Bornology\nlemma Bornology.isBounded_interior [TopologicalSpace \u03b1] [Bornology \u03b1]\n    {s : Set \u03b1} (hs : IsBounded s) :\n    IsBounded (interior s) := by\n  sorry\n", "prompt": null}

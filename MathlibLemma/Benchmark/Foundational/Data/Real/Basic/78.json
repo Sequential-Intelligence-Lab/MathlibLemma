@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma IsPowMul.mul {R : Type*} [Monoid R]\n    {f g : R \u2192 \u211d} (hf : IsPowMul f) (hg : IsPowMul g) :\n    IsPowMul fun x => f x * g x := by\n  sorry\n", "prompt": null}

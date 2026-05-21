@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Real.analyticOn_exp_sub_const {c : \u211d} :\n    AnalyticOn \u211d (fun x => Real.exp (x - c)) s := by\n  sorry\n", "prompt": null}

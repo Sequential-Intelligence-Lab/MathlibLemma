@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.atTop_eq_comap_coe_Ioi_nat (n : \u2115) :\n    (Filter.atTop : Filter (Set.Ioi n)) =\n      Filter.comap (Subtype.val : Set.Ioi n \u2192 \u2115) Filter.atTop := by\n  sorry\n", "prompt": null}

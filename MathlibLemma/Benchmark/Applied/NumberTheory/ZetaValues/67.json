@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_intervalIntegrable (k : \u2115) (a b : \u211d) :\n    IntervalIntegrable (fun x : \u211d => bernoulliFun k x) MeasureTheory.volume a b := by\n  sorry\n", "prompt": null}

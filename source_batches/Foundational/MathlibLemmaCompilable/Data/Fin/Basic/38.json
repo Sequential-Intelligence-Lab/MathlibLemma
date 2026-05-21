@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.max_eq_right {n : \u2115} {i j : Fin n} (h : i \u2264 j) : max i j = j := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_pow (x : \u211d) (n : \u2115) (hx : 0 \u2264 x) :\n    \u221a(x ^ (2 * n)) = x ^ n := by\n  sorry\n", "prompt": null}

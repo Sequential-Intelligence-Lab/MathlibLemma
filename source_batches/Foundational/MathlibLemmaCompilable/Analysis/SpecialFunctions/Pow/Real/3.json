@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.sqrt_eq_rpow_two_inv (x : \u211d) (hx : 0 \u2264 x) : \u221ax = x ^ (2\u207b\u00b9 : \u211d) := by\n  sorry\n", "prompt": null}

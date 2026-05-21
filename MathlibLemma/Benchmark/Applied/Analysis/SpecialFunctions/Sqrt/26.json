@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_lt_sqrt_iff {x y : \u211d} :\n    \u221ax < \u221ay \u2194 0 \u2264 x \u2227 x < y := by\n  sorry\n", "prompt": null}

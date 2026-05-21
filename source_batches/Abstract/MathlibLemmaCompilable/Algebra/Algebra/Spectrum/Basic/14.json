@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.eq_singleton_of_isNilpotent\n    {R A : Type*} [Field R] [Ring A] [Algebra R A]\n    (a : A) (ha : IsNilpotent a) :\n    spectrum R a = {0} := by\n  sorry\n", "prompt": null}

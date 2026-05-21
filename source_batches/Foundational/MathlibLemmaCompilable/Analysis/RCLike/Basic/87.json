@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.normSq_le_iff_le (K : Type*) [RCLike K] (z w : K) :\n    RCLike.normSq z \u2264 RCLike.normSq w \u2194 \u2016z\u2016 \u2264 \u2016w\u2016 := by\n  sorry\n", "prompt": null}

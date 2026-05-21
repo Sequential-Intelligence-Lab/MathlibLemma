@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.exp_real_im (x y : \u211d) :\n    Complex.exp (x + Complex.I * y) =\n      Real.exp x * (Real.cos y + Complex.I * Real.sin y) := by\n  sorry\n", "prompt": null}

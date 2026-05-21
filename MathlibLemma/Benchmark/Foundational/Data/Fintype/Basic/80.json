@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.card_univ_sigma {\u03b1 : Type*} [Fintype \u03b1]\n    (\u03b2 : \u03b1 \u2192 Type*) [\u2200 a, Fintype (\u03b2 a)] :\n    (Finset.univ : Finset (Sigma \u03b2)).card =\n      \u2211 a, (Finset.univ : Finset (\u03b2 a)).card := by\n  sorry\n", "prompt": null}

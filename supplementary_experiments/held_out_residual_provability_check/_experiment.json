@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-03-30T15:29:15.134159",
+  "mathlib_root": "mathlib4/Mathlib",
+  "selected_topics_file": "mathlib4-lemma/Batch5/_selected_topics.json",
+  "selected_topic_entries": [
+    "LinearAlgebra/Matrix/Gershgorin.lean"
+  ],
+  "normalized_topic_files": [
+    "LinearAlgebra/Matrix/Gershgorin.lean"
+  ],
+  "directories": {
+    "batch_root": "mathlib4-lemma/Batch5",
+    "selected_topics": "mathlib4-lemma/Batch5/SelectedTopics",
+    "mathlib_lemma": "mathlib4-lemma/Batch5/MathlibLemma",
+    "split": "mathlib4-lemma/Batch5/MathlibLemmaSplit",
+    "correct": "mathlib4-lemma/Batch5/MathlibLemmaCorrect",
+    "compilable": "mathlib4-lemma/Batch5/MathlibLemmaCompilableCompleteConditions",
+    "proved": "mathlib4-lemma/Batch5/MathlibLemmaProvedGPT51"
+  }
+}

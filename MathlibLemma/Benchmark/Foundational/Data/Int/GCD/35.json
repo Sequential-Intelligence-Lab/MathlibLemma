@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Nat.gcdB_le (x y : \u2115) :\n    |Nat.gcdB x y| \u2264 Nat.gcd x y := by\n  sorry\n", "prompt": null}

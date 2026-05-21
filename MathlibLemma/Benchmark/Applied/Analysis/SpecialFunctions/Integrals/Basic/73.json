@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_pow_mul_exp (a b : \u211d) (n : \u2115) :\n    IntervalIntegrable (fun x : \u211d => x^n * Real.exp x) volume a b := by\n  sorry\n", "prompt": null}

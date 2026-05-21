@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma TensorProduct.lidIsometry_tmul_one\n    {\ud835\udd5c E : Type*} [RCLike \ud835\udd5c]\n    [NormedAddCommGroup E] [InnerProductSpace \ud835\udd5c E]\n    (x : E) :\n    TensorProduct.lidIsometry \ud835\udd5c E (1 \u2297\u209c[\ud835\udd5c] x) = x := by\n  sorry\n", "prompt": null}

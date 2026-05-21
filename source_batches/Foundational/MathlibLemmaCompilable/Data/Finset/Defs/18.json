@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Finset.subset_univ_setLike {\u03b1} (s : Finset \u03b1) :\n    (s : Set \u03b1) \u2286 (Set.univ : Set \u03b1) := by\n  sorry\n", "prompt": null}

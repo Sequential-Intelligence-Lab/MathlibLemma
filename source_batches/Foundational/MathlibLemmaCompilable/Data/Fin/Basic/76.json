@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.rev_strictMono {n : \u2115} : StrictAnti (@Fin.rev n) := by\n  sorry\n", "prompt": null}

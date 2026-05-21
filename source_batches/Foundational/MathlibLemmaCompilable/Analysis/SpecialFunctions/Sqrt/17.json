@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_inv (x : \u211d) (hx : 0 \u2264 x) :\n    \u221a(x\u207b\u00b9) = (\u221ax)\u207b\u00b9 := by\n  sorry\n", "prompt": null}

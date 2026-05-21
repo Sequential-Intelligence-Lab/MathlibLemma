@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcdA_unique (x y a : \u2124) :\n    (Int.gcd x y : \u2124) = x * a + y * Int.gcdB x y \u2192 a \u2261 Int.gcdA x y [ZMOD (y / Int.gcd x y)] := by\n  sorry\n", "prompt": null}

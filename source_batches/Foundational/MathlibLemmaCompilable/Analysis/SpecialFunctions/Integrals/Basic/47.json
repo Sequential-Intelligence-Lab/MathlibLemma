@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma integral_comp_affine_neg (a b c d : \u211d) (hc : c \u2260 0) (f : \u211d \u2192 \u211d)\n    (hf : IntervalIntegrable f volume (c * a + d) (c * b + d)) :\n    \u222b x in b..a, f (c * x + d) = (1 / c) * \u222b u in c * b + d..c * a + d, f u := by\n  sorry\n", "prompt": null}

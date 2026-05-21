@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The Kuratowski embedding of a compact metric space into `\u2113^\u221e(\u211d)` is injective. -/\nlemma kuratowskiEmbedding_injective\n    (X : Type*) [MetricSpace X] [CompactSpace X] :\n    Function.Injective (kuratowskiEmbedding X) := by\n  sorry\n", "prompt": null}

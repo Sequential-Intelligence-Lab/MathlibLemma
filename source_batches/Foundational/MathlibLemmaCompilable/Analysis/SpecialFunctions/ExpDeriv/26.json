@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.differentiableOn_exp : DifferentiableOn \u2102 Complex.exp s := by\n  sorry\n", "prompt": null}

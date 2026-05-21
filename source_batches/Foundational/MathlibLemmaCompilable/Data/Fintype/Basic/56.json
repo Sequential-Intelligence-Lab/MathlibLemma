@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Multiset.count_univ_eq_card [DecidableEq \u03b1] [Fintype \u03b1] :\n    (Finset.univ.val.count = fun a : \u03b1 => 1) := by\n  funext a; simpa using Multiset.count_univ (a := a)\n", "prompt": null}

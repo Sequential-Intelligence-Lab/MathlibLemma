@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_bound_on_unit_interval (k : \u2115) :\n    \u2203 C > 0, \u2200 x \u2208 Set.Icc (0:\u211d) 1, |bernoulliFun k x| \u2264 C := by\n  sorry\n", "prompt": null}

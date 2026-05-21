@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n@[simp]\nlemma LinearMap.trace_zero_of_subsingleton\n    {R M : Type*} [CommSemiring R] [Subsingleton M] [AddCommMonoid M] [Module R M] :\n    LinearMap.trace R M 0 = 0 := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,7 @@
+{
+  "status": "duplicate_declaration",
+  "input_file": "mathlib4-lemma/Batch5/MathlibLemmaCorrect/LinearAlgebra/Matrix/Gershgorin/25.lean",
+  "output_file": "mathlib4-lemma/Batch5/MathlibLemmaCompilableCompleteConditions/LinearAlgebra/Matrix/Gershgorin/25.lean",
+  "num_trials": -1,
+  "attempts": []
+}

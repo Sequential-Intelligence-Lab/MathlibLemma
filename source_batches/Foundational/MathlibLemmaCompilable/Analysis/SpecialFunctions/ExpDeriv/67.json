@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.hasDerivAt_exp_log {z : \u2102} (hz : z \u2260 0) :\n    HasDerivAt (fun w => Complex.exp (Complex.log w)) (1 : \u2102) z := by\n  sorry\n", "prompt": null}

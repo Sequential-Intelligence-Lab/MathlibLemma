@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem HilbertBasis.repr_eq_iff\n    {\u03b9 \ud835\udd5c : Type*} [RCLike \ud835\udd5c]\n    {E : Type*}\n    [NormedAddCommGroup E] [InnerProductSpace \ud835\udd5c E] [CompleteSpace E]\n    (b : HilbertBasis \u03b9 \ud835\udd5c E) (x y : E) :\n    b.repr x = b.repr y \u2194 x = y := by\n  sorry\n", "prompt": null}

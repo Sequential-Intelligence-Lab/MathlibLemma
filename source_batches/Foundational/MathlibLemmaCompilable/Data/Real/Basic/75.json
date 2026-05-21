@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.nonneg_of_sq_eq_self {x : \u211d} (h : x ^ 2 = x) : 0 \u2264 x := by\n  sorry\n", "prompt": null}

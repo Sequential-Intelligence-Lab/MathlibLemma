@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma continuous_sqrt :\n    Continuous Real.sqrt := by\n  sorry\n", "prompt": null}

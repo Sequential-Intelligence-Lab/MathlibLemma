@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma sqrt_le_add (x y : \u211d) :\n    \u221ax \u2264 \u221a(x + y) + \u221ay := by\n  sorry\n", "prompt": null}

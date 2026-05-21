@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma SuccDiffBounded_of_ge_one {C : \u2115} {u : \u2115 \u2192 \u2115}\n    (h : \u2200 n, 1 \u2264 u (n + 2) - u (n + 1))\n    (hC : \u2200 n, u (n + 2) - u (n + 1) \u2264 C * (u (n + 1) - u n)) :\n    SuccDiffBounded C u := by\n  sorry\n", "prompt": null}

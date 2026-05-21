@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.lt_last_iff_ne_last' {n : \u2115} (i : Fin (n + 1)) : i < Fin.last n \u2194 i \u2260 Fin.last n := by\n  sorry\n", "prompt": null}

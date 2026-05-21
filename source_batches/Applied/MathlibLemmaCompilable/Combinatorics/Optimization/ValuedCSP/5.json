@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 \u03b9 \u03ba D C R S : Type*}\nvariable [DecidableEq \u03b1] [DecidableEq \u03b2]\n\n/-! ### Order / lattice related lemmas -/\nlemma le_of_ne_of_lt [PartialOrder \u03b1] {a b : \u03b1} (h\u2081 : a \u2260 b) (h\u2082 : a < b) : a \u2264 b := by\n  sorry\n", "prompt": null}

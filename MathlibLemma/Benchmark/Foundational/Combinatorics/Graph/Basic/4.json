@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.IsLoopAt_iff_isLink_eq {G : Graph \u03b1 \u03b2} :\n    G.IsLoopAt e x \u2194 G.IsLink e x x := by\n  sorry\n", "prompt": null}

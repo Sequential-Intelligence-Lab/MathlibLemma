@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.eq_univ_iff\n    {R A : Type*} [CommRing R] [Ring A] [Algebra R A]\n    (a : A) :\n    spectrum R a = Set.univ \u2194 \u2200 r : R, \u00ac IsUnit (algebraMap R A r - a) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": -2, "lemma_proof": null, "prompt": "\n import Mathlib\n\ndef Fin.orderIso_cast {m n : \u2115} (h : m = n) : Fin m \u2243o Fin n :=\n  Fin.castIso h \n [{'severity': 'error', 'pos': {'line': 4, 'column': 2}, 'endPos': {'line': 4, 'column': 13}, 'data': 'Unknown constant `Fin.castIso`'}] \n"}

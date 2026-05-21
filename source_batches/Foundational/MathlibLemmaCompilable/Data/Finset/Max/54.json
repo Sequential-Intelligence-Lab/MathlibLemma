@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Finset.max'_mem_filter_ge {\u03b1} [LinearOrder \u03b1] {s : Finset \u03b1}\n    (hs : s.Nonempty) :\n    s.max' hs \u2208 s.filter (fun x \u21a6 s.min' hs \u2264 x) := by\n  sorry\n", "prompt": null}

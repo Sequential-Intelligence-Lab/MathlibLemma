@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 \u03b4 : Type _}\n\nopen Stream'\nopen Stream'.Seq\n\n/-\nLemmas about length, length', Terminates, TerminatedAt\n-/\nlemma Seq1.map_injective\n    {f : \u03b1 \u2192 \u03b2} (hf : Function.Injective f) :\n    Function.Injective (Seq1.map f) := by\n  sorry\n", "prompt": null}

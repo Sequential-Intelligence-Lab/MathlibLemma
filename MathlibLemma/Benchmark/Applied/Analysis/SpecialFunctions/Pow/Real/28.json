@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_eq_one_iff_of_pos {x y : \u211d} (hx : 0 < x) :\n    x ^ y = 1 \u2194 y = 0 \u2228 x = 1 := by\n  sorry\n", "prompt": null}

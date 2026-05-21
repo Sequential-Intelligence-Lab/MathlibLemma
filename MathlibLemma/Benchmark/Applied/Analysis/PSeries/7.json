@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma SuccDiffBounded.succDiff_nonneg {C : \u2115} {u : \u2115 \u2192 \u2115}\n    (h : SuccDiffBounded C u) (hu : Monotone u) :\n    \u2200 n, u (n + 1) - u n \u2260 0 \u2192 0 < u (n + 1) - u n := by\n  sorry\n", "prompt": null}

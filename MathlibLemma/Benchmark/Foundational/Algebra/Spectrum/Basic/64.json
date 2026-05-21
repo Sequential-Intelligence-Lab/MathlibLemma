@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_twoPoint\n    {\ud835\udd5c A : Type*} [Field \ud835\udd5c] [Ring A] [Algebra \ud835\udd5c A]\n    (a : A) (p q : \ud835\udd5c)\n    (h : \u2200 r \u2208 spectrum \ud835\udd5c a, r = p \u2228 r = q) :\n    spectrum \ud835\udd5c a \u2286 {p, q} := by\n  sorry\n", "prompt": null}

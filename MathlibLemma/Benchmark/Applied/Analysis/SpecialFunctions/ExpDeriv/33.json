@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.deriv_const_mul_exp (c : \u2102) :\n    deriv (fun z => c * Complex.exp z) = fun z => c * Complex.exp z := by\n  sorry\n", "prompt": null}

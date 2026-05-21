@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Asymptotic decay of `x^q * exp(-x^p)` at `+\u221e`. -/\nlemma Real.isLittleO_rpow_mul_exp_neg_rpow_atTop\n    {p q : \u211d} (hp : 0 < p) :\n    (fun x : \u211d => x ^ q * Real.exp (-(x ^ p))) =o[Filter.atTop]\n      (fun x => Real.exp (-(x ^ (p / 2)))) := by\n  sorry\n", "prompt": null}

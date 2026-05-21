@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.not_summable_one_div_nat_pow_le_one {p : \u2115} (hp : p \u2264 1) :\n    \u00ac Summable (fun n : \u2115 => 1 / (n : \u211d) ^ p) := by\n  sorry\n", "prompt": null}

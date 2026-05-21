@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.norm_eq_sqrt_normSq (K : Type*) [RCLike K] (z : K) :\n    \u2016z\u2016 = Real.sqrt (RCLike.normSq z) := by\n  sorry\n", "prompt": null}

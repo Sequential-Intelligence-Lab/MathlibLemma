@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.mul_add_one_le_add_one_pow' {a : \u211d} (ha : 0 \u2264 a) (b : \u2115) :\n    (a * b + 1 : \u211d) \u2264 (a + 1) ^ b := by\n  sorry\n", "prompt": null}

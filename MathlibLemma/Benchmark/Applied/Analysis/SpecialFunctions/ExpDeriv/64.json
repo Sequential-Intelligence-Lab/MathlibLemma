@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\ntheorem Complex.hasDerivAt_exp_comp {f : \u2102 \u2192 \u2102} {f' : \u2102} {x : \u2102}\n    (hf : HasDerivAt f f' x) :\n    HasDerivAt (fun z => Complex.exp (f z)) (Complex.exp (f x) * f') x := by\n  sorry\n", "prompt": null}

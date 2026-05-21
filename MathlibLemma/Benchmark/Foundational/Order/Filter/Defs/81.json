@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.bind_pure {\u03b1 \u03b2} (f : Filter \u03b1) (g : \u03b1 \u2192 \u03b2) :\n    Filter.bind f (fun a => pure (g a)) = Filter.map g f := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- General complex Gaussian moment integral. -/\nlemma Complex.integral_norm_rpow_exp_neg_norm_sq\n    {q : \u211d} (hq : -2 < q) :\n    \u222b z : \u2102, \u2016z\u2016 ^ q * Real.exp (-\u2016z\u2016 ^ 2) =\n      Real.pi * Real.Gamma ((q + 2) / 2) := by\n  sorry\n", "prompt": null}

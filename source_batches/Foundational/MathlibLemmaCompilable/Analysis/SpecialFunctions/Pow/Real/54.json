@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_rpow_natCast {x : \u211d} (hx : 0 < x) (n : \u2115) :\n    log (x ^ (n : \u211d)) = (n : \u211d) * log x := by\n  sorry\n", "prompt": null}

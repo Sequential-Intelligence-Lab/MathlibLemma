@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.ker_eq_ker {\u03b1} {f g : Filter \u03b1} (h : f = g) :\n    f.ker = g.ker := by\n  sorry\n", "prompt": null}

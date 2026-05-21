@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Multiset.map_univ_val_injective {\u03b1 \u03b2} [Fintype \u03b1] [Fintype \u03b2]\n    (f : \u03b1 \u2192 \u03b2) (hf : Function.Injective f) :\n    Multiset.map f (Finset.univ : Finset \u03b1).val =\n      (Finset.univ : Finset \u03b1).val.map f := by\n  sorry\n", "prompt": null}

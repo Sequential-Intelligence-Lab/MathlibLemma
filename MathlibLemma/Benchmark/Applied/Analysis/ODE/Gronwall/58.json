@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma gronwallBound_add_bound\n    {\u03b4 K \u03b5 x : \u211d} :\n    gronwallBound \u03b4 K \u03b5 x \u2264 gronwallBound \u03b4 K 0 x + gronwallBound 0 K \u03b5 x := by\n  sorry\n", "prompt": null}

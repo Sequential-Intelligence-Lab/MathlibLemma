@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_conj'_id\n    {R : Type*} [CommSemiring R]\n    {M : Type*} [AddCommMonoid M] [Module R M]\n    (f : M \u2192\u2097[R] M) :\n    LinearMap.trace R M ((LinearEquiv.refl R M).conj f) = LinearMap.trace R M f := by\n  sorry\n", "prompt": null}

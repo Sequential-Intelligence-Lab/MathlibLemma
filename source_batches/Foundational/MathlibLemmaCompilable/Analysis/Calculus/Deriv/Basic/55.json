@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma derivWithin_comp_id'\n    {\ud835\udd5c : Type*} [NontriviallyNormedField \ud835\udd5c]\n    (f : \ud835\udd5c \u2192 \ud835\udd5c) (s : Set \ud835\udd5c) (x : \ud835\udd5c) :\n    derivWithin (fun y => f y) s x = derivWithin f s x := by\n  sorry\n", "prompt": null}

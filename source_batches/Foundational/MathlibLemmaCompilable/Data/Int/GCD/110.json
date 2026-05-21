@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma exists_mul_emod_eq_gcd' {k n : \u2115} (hk : Nat.gcd n k < k) :\n    \u2203 m : \u2124, (n : \u2124) * m % k = Nat.gcd n k := by\n  sorry\n", "prompt": null}

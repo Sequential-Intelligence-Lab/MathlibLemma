@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- The Kuratowski embedding of a compact metric space has closed range in `\u2113^\u221e(\u211d)`. -/\nlemma kuratowskiEmbedding_isClosed_range\n    (X : Type*) [MetricSpace X] [CompactSpace X] :\n    IsClosed (Set.range (kuratowskiEmbedding X)) := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\n/-\nInvariant and forward invariant sets\n-/\nlemma IsInvariant.inter {\u03c4 \u03b1} (\u03d5 : \u03c4 \u2192 \u03b1 \u2192 \u03b1) (s t : Set \u03b1)\n    (hs : IsInvariant \u03d5 s) (ht : IsInvariant \u03d5 t) :\n    IsInvariant \u03d5 (s \u2229 t) := by\n  sorry\n", "prompt": null}

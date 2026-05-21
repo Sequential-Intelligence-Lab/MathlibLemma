@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n\nvariable {\u03b1 \u03b2 \u03b3 : Type*} {x y z u v w : \u03b1} {e f g : \u03b2}\n\nopen Set\nlemma Graph.IsLink.ends_eq_iff {G : Graph \u03b1 \u03b2}\n    (h : G.IsLink e x y) (h' : G.IsLink e z w) :\n    (x = z \u2227 y = w) \u2228 (x = w \u2227 y = z) := by\n  sorry\n", "prompt": null}

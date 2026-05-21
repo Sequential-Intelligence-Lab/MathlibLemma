@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Int.gcd_mul_self_left (a b : \u2124) :\n    Int.gcd (a * b) a = |a| := by\n  sorry\n", "prompt": null}

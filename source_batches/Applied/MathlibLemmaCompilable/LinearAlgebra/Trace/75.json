@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_mul_commute_pow\n    {R : Type*} [CommRing R]\n    {M : Type*} [AddCommGroup M] [Module R M]\n    (f g : M \u2192\u2097[R] M)\n    (h : Commute f g) (n : \u2115) :\n    LinearMap.trace R M (f * g ^ n) =\n      LinearMap.trace R M (g ^ n * f) := by\n  sorry\n", "prompt": null}

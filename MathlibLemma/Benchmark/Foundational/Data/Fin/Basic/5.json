@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.eq_of_le_of_not_lt {n : \u2115} {i j : Fin n} (h\u2081 : i \u2264 j) (h\u2082 : \u00ac i < j) : i = j := by\n  sorry\n", "prompt": null}

@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma spectrum.subset_of_compact_resolventSet\n    {R A : Type*} [TopologicalSpace R] [T1Space R]\n    [CommRing R] [Ring A] [Algebra R A]\n    (a : A) (hcompact : IsCompact (resolventSet R a)) :\n    spectrum R a \u2286 closure (spectrum R a) := by\n  sorry\n", "prompt": null}

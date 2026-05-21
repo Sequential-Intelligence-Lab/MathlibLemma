@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.cauchy_inj {x y : \u211d} : x.cauchy = y.cauchy \u2192 x = y := by\n  sorry\n", "prompt": null}

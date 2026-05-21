@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- A lemma stating that the mixed embedding of a number field is injective. -/\nlemma mixedEmbedding_injective\n    (K : Type*) [Field K] [NumberField K] :\n    Function.Injective (NumberField.mixedEmbedding K) := by\n  sorry\n", "prompt": null}

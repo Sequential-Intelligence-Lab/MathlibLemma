@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma dotProduct_pair [NonUnitalNonAssocSemiring \u03b1]\n    (v w : Fin 2 \u2192 \u03b1) :\n    v \u2b1d\u1d65 w = v \u27e80, by decide\u27e9 * w \u27e80, by decide\u27e9\n      + v \u27e81, by decide\u27e9 * w \u27e81, by decide\u27e9 := by\n  sorry\n", "prompt": null}

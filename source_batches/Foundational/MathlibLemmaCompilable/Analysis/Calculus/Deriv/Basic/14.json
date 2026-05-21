@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma deriv_smul_const'\n    {\ud835\udd5c : Type*} [NontriviallyNormedField \ud835\udd5c]\n    {F : Type*} [NormedAddCommGroup F] [NormedSpace \ud835\udd5c F]\n    (f : \ud835\udd5c \u2192 \ud835\udd5c) (c : F) :\n    deriv (fun x => f x \u2022 c) = fun x => deriv f x \u2022 c := by\n  sorry\n", "prompt": null}

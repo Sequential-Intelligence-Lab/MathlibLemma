@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_mem_Icc_of_mem_Icc {x : \u211d} (hx : x \u2208 Set.Icc 0 1) (y : \u211d) (hy : 0 \u2264 y) :\n    x ^ y \u2208 Set.Icc 0 1 := by\n  sorry\n", "prompt": null}

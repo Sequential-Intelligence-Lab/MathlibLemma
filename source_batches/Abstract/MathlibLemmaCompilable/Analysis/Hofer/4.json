@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- If a sequence in a metric space has summable successive distances,\nthen it is a Cauchy sequence. -/\nlemma CauchySeq_of_summable_dist_succ {X : Type*} [MetricSpace X]\n    (u : \u2115 \u2192 X)\n    (h : Summable (fun n => dist (u n) (u (n+1)))) :\n    CauchySeq u := by\n  sorry\n", "prompt": null}

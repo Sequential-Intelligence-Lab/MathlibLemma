@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.log_div_self' {x : \u211d} (hx : x \u2260 0) :\n    Real.log (x / x) = 0 := by\n  sorry\n", "prompt": null}

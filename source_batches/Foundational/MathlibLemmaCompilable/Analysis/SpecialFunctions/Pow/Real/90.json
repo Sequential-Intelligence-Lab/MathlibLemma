@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.rpow_log_rpow' (x y : \u211d) (hx : 0 < x) (hy : y \u2260 0) :\n    (x ^ y) ^ (y\u207b\u00b9) = x := by\n  sorry\n", "prompt": null}

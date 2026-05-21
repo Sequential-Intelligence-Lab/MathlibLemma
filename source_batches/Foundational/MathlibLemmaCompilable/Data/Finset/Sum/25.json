@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma disjSum_eq_singleton_iff {\u03b1 \u03b2} {s : Finset \u03b1} {t : Finset \u03b2} {x : \u03b1 \u2295 \u03b2} :\n    s.disjSum t = {x} \u2194\n      (\u2203 a, x = .inl a \u2227 s = {a} \u2227 t = \u2205) \u2228\n      \u2203 b, x = .inr b \u2227 s = \u2205 \u2227 t = {b} := by\n  sorry\n", "prompt": null}

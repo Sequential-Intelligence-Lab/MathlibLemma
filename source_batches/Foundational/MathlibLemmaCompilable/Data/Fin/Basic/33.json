@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.zero_lt_iff_ne_zero {n : \u2115} [NeZero n] (i : Fin n) : 0 < i \u2194 i \u2260 0 := by\n  sorry\n", "prompt": null}

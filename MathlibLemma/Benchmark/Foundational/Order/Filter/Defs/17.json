@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Filter.sInf_le {\u03b1} (S : Set (Filter \u03b1)) (f : Filter \u03b1) (hf : f \u2208 S) :\n    sInf S \u2264 f := by\n  sorry\n", "prompt": null}

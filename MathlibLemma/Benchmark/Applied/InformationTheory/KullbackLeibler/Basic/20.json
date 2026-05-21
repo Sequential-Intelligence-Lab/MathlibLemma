@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n/-- Nonnegativity of `klFun`. -/\nlemma InformationTheory.klFun_nonneg' (x : \u211d) (hx : 0 \u2264 x) :\n    0 \u2264 InformationTheory.klFun x := by\n  sorry\n", "prompt": null}

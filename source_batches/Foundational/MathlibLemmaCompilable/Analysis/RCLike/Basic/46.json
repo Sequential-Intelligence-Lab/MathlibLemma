@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma RCLike.im_div (K : Type*) [RCLike K] (z w : K) :\n    RCLike.im (z / w) =\n      (RCLike.im z * RCLike.re w - RCLike.re z * RCLike.im w) / RCLike.normSq w := by\n  sorry\n", "prompt": null}

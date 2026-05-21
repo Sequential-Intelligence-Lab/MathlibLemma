@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\n-- 99. A lemma on the support of the limiting distribution of Bernstein kernels\nlemma bernstein_limit_support\n    (x : I) :\n    True := by\n  -- placeholder: indicating the support is {x}\n  sorry\n", "prompt": null}

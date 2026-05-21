@@ -1,0 +1,8 @@
+{
+  "status": "already_compilable",
+  "input_file": "mathlib4-lemma/Batch5/MathlibLemmaCorrect/LinearAlgebra/Matrix/Gershgorin/6.lean",
+  "output_file": "mathlib4-lemma/Batch5/MathlibLemmaCompilableCompleteConditions/LinearAlgebra/Matrix/Gershgorin/6.lean",
+  "num_trials": 0,
+  "compilable_statement": "import Mathlib\n\n\nvariable {α β γ ι κ K R E F G M n m : Type*}\n\n--------------------------------------------------------------------------------\n-- Basic norm / metric / topological lemmas\n--------------------------------------------------------------------------------\n\nvariable [NormedField K]\nlemma closedBall_image_scalarmult_subset\n    {E : Type*} [NormedAddCommGroup E] [NormedSpace K E]\n    (a : K) (x : E) (r : ℝ) :\n    (fun y => a • y) '' (Metric.closedBall x r) ⊆\n      Metric.closedBall (a • x) (‖a‖ * r) := by\n  sorry\n",
+  "attempts": []
+}

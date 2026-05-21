@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFun_hasCompactsupport_iff_false (k : \u2115) :\n    (HasCompactSupport (bernoulliFun k)) \u2194 False := by\n  sorry\n", "prompt": null}

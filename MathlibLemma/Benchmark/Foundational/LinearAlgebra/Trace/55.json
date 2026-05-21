@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma LinearMap.trace_mul_scalarMatrix\n    {R : Type*} [CommRing R]\n    {n : Type*} [Fintype n] [DecidableEq n]\n    (r : R) :\n    ((r \u2022 (1 : Matrix n n R))).trace = (Fintype.card n : R) * r := by\n  sorry\n", "prompt": null}

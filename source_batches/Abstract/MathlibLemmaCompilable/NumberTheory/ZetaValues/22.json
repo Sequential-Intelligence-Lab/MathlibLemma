@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma bernoulliFourierCoeff_decay (k : \u2115) :\n    \u2203 C, \u2200 n : \u2124, n \u2260 0 \u2192 \u2016bernoulliFourierCoeff k n\u2016 \u2264 C / (\u2016(n:\u2102)\u2016^k) := by\n  sorry\n", "prompt": null}

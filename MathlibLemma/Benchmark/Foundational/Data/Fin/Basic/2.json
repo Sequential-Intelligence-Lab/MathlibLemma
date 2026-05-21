@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Fin.ext_val_iff {n : \u2115} {i j : Fin n} : i.val = j.val \u2194 i = j := by\n  sorry\n", "prompt": null}

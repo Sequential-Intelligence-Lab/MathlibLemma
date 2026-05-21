@@ -1,0 +1,1 @@
+{"num_trials": 0, "compilable_statement": "import Mathlib\n\nlemma Real.arith_mean_le_geom_mean_lim\n    (w z : \u03b9 \u2192 \u211d) (hw : \u2200 i \u2208 s, 0 \u2264 w i) (hw' : \u2211 i \u2208 s, w i = 1)\n    (hz : \u2200 i \u2208 s, 0 < z i) :\n    (\u2211 i \u2208 s, w i * z i) \u2265\n    Real.exp (\u2211 i \u2208 s, w i * Real.log (z i)) := by\n  sorry\n", "prompt": null}
